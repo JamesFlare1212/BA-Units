@@ -1,5 +1,11 @@
 # BA-Units
 
+**分版本游戏数据** · [版本索引](versions/index.json) · [离线查询与更新规范](VERSIONS.md)
+
+历史数据表、回放实测装配价格、Steam 平衡调整和来源记录位于 `versions/`。下文的 `output/` 保留上游 1.3.0 导出。
+
+## 上游说明
+
 以 JSON 格式提取 **游戏《[断箭 (Broken Arrow)](https://store.steampowered.com/app/644960/Broken_Arrow/)》的单位数据**
 
 **当前版本: 1.3.0**

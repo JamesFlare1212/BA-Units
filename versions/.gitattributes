@@ -1,0 +1,6 @@
+*.json text eol=lf
+*/tables/*.json linguist-generated=true
+*/localization/*.json linguist-generated=true
+*/observed-loadouts.json linguist-generated=true
+*/catalog.json linguist-generated=true
+*/replay-tables.json linguist-generated=true

@@ -1,0 +1,2070 @@
+{
+  "version": "1.5.0.1",
+  "source": "Official replay UnitInfos",
+  "matches": 2,
+  "loadouts": [
+    {
+      "UnitId": 2,
+      "Options": [],
+      "Cost": 260
+    },
+    {
+      "UnitId": 3,
+      "Options": [
+        471,
+        472
+      ],
+      "Cost": 110
+    },
+    {
+      "UnitId": 7,
+      "Options": [
+        249
+      ],
+      "Cost": 70
+    },
+    {
+      "UnitId": 7,
+      "Options": [
+        1447
+      ],
+      "Cost": 120
+    },
+    {
+      "UnitId": 8,
+      "Options": [
+        346,
+        351
+      ],
+      "Cost": 235
+    },
+    {
+      "UnitId": 11,
+      "Options": [
+        1603,
+        104
+      ],
+      "Cost": 225
+    },
+    {
+      "UnitId": 11,
+      "Options": [
+        1603,
+        105
+      ],
+      "Cost": 235
+    },
+    {
+      "UnitId": 11,
+      "Options": [
+        110,
+        105
+      ],
+      "Cost": 275
+    },
+    {
+      "UnitId": 12,
+      "Options": [
+        3112
+      ],
+      "Cost": 170
+    },
+    {
+      "UnitId": 12,
+      "Options": [
+        3111
+      ],
+      "Cost": 250
+    },
+    {
+      "UnitId": 13,
+      "Options": [
+        1969,
+        1980
+      ],
+      "Cost": 400
+    },
+    {
+      "UnitId": 17,
+      "Options": [
+        736
+      ],
+      "Cost": 110
+    },
+    {
+      "UnitId": 21,
+      "Options": [
+        1897,
+        50
+      ],
+      "Cost": 140
+    },
+    {
+      "UnitId": 21,
+      "Options": [
+        1897,
+        1898
+      ],
+      "Cost": 180
+    },
+    {
+      "UnitId": 22,
+      "Options": [
+        15,
+        8
+      ],
+      "Cost": 80
+    },
+    {
+      "UnitId": 22,
+      "Options": [
+        15,
+        1894
+      ],
+      "Cost": 105
+    },
+    {
+      "UnitId": 26,
+      "Options": [
+        1759,
+        48,
+        1758
+      ],
+      "Cost": 105
+    },
+    {
+      "UnitId": 27,
+      "Options": [
+        17,
+        1781,
+        1967
+      ],
+      "Cost": 165
+    },
+    {
+      "UnitId": 29,
+      "Options": [
+        19
+      ],
+      "Cost": 70
+    },
+    {
+      "UnitId": 31,
+      "Options": [
+        371
+      ],
+      "Cost": 150
+    },
+    {
+      "UnitId": 31,
+      "Options": [
+        372
+      ],
+      "Cost": 200
+    },
+    {
+      "UnitId": 33,
+      "Options": [
+        31,
+        42
+      ],
+      "Cost": 60
+    },
+    {
+      "UnitId": 34,
+      "Options": [
+        2037,
+        27
+      ],
+      "Cost": 160
+    },
+    {
+      "UnitId": 37,
+      "Options": [
+        1764,
+        1766,
+        1768
+      ],
+      "Cost": 145
+    },
+    {
+      "UnitId": 41,
+      "Options": [
+        63,
+        2082
+      ],
+      "Cost": 115
+    },
+    {
+      "UnitId": 44,
+      "Options": [
+        1101,
+        1110
+      ],
+      "Cost": 335
+    },
+    {
+      "UnitId": 44,
+      "Options": [
+        1103,
+        1112
+      ],
+      "Cost": 385
+    },
+    {
+      "UnitId": 44,
+      "Options": [
+        1106,
+        1112
+      ],
+      "Cost": 395
+    },
+    {
+      "UnitId": 47,
+      "Options": [
+        1855,
+        90
+      ],
+      "Cost": 30
+    },
+    {
+      "UnitId": 50,
+      "Options": [
+        2102,
+        86
+      ],
+      "Cost": 80
+    },
+    {
+      "UnitId": 51,
+      "Options": [
+        751,
+        93,
+        1989
+      ],
+      "Cost": 65
+    },
+    {
+      "UnitId": 52,
+      "Options": [
+        1952,
+        107
+      ],
+      "Cost": 40
+    },
+    {
+      "UnitId": 53,
+      "Options": [
+        117,
+        1470
+      ],
+      "Cost": 225
+    },
+    {
+      "UnitId": 54,
+      "Options": [
+        119,
+        1468
+      ],
+      "Cost": 280
+    },
+    {
+      "UnitId": 57,
+      "Options": [
+        3345
+      ],
+      "Cost": 50
+    },
+    {
+      "UnitId": 61,
+      "Options": [
+        1476
+      ],
+      "Cost": 70
+    },
+    {
+      "UnitId": 62,
+      "Options": [
+        3316
+      ],
+      "Cost": 90
+    },
+    {
+      "UnitId": 65,
+      "Options": [],
+      "Cost": 85
+    },
+    {
+      "UnitId": 66,
+      "Options": [],
+      "Cost": 125
+    },
+    {
+      "UnitId": 68,
+      "Options": [
+        1474
+      ],
+      "Cost": 75
+    },
+    {
+      "UnitId": 69,
+      "Options": [],
+      "Cost": 90
+    },
+    {
+      "UnitId": 70,
+      "Options": [
+        1520
+      ],
+      "Cost": 120
+    },
+    {
+      "UnitId": 72,
+      "Options": [
+        1845
+      ],
+      "Cost": 90
+    },
+    {
+      "UnitId": 72,
+      "Options": [
+        1846
+      ],
+      "Cost": 95
+    },
+    {
+      "UnitId": 73,
+      "Options": [
+        1852
+      ],
+      "Cost": 100
+    },
+    {
+      "UnitId": 73,
+      "Options": [
+        1856
+      ],
+      "Cost": 110
+    },
+    {
+      "UnitId": 74,
+      "Options": [
+        1848
+      ],
+      "Cost": 100
+    },
+    {
+      "UnitId": 76,
+      "Options": [
+        1482
+      ],
+      "Cost": 90
+    },
+    {
+      "UnitId": 77,
+      "Options": [
+        1480
+      ],
+      "Cost": 80
+    },
+    {
+      "UnitId": 77,
+      "Options": [
+        1481
+      ],
+      "Cost": 80
+    },
+    {
+      "UnitId": 78,
+      "Options": [
+        1834
+      ],
+      "Cost": 70
+    },
+    {
+      "UnitId": 79,
+      "Options": [
+        235
+      ],
+      "Cost": 30
+    },
+    {
+      "UnitId": 79,
+      "Options": [
+        236
+      ],
+      "Cost": 35
+    },
+    {
+      "UnitId": 80,
+      "Options": [
+        365
+      ],
+      "Cost": 100
+    },
+    {
+      "UnitId": 81,
+      "Options": [
+        1862
+      ],
+      "Cost": 80
+    },
+    {
+      "UnitId": 84,
+      "Options": [
+        159,
+        151
+      ],
+      "Cost": 65
+    },
+    {
+      "UnitId": 87,
+      "Options": [
+        173,
+        323
+      ],
+      "Cost": 155
+    },
+    {
+      "UnitId": 95,
+      "Options": [
+        188
+      ],
+      "Cost": 85
+    },
+    {
+      "UnitId": 96,
+      "Options": [
+        3013
+      ],
+      "Cost": 45
+    },
+    {
+      "UnitId": 96,
+      "Options": [
+        1452
+      ],
+      "Cost": 55
+    },
+    {
+      "UnitId": 96,
+      "Options": [
+        1453
+      ],
+      "Cost": 60
+    },
+    {
+      "UnitId": 97,
+      "Options": [
+        190,
+        3017
+      ],
+      "Cost": 175
+    },
+    {
+      "UnitId": 97,
+      "Options": [
+        191,
+        3017
+      ],
+      "Cost": 175
+    },
+    {
+      "UnitId": 97,
+      "Options": [
+        3018,
+        3016
+      ],
+      "Cost": 305
+    },
+    {
+      "UnitId": 99,
+      "Options": [
+        194
+      ],
+      "Cost": 55
+    },
+    {
+      "UnitId": 105,
+      "Options": [
+        3337,
+        3051,
+        3040,
+        3043
+      ],
+      "Cost": 195
+    },
+    {
+      "UnitId": 105,
+      "Options": [
+        3337,
+        3051,
+        3041,
+        3043
+      ],
+      "Cost": 205
+    },
+    {
+      "UnitId": 105,
+      "Options": [
+        3337,
+        204,
+        3040,
+        3043
+      ],
+      "Cost": 245
+    },
+    {
+      "UnitId": 106,
+      "Options": [
+        1522,
+        216
+      ],
+      "Cost": 35
+    },
+    {
+      "UnitId": 106,
+      "Options": [
+        1525,
+        219
+      ],
+      "Cost": 50
+    },
+    {
+      "UnitId": 106,
+      "Options": [
+        1525,
+        1527
+      ],
+      "Cost": 65
+    },
+    {
+      "UnitId": 108,
+      "Options": [
+        3128
+      ],
+      "Cost": 60
+    },
+    {
+      "UnitId": 108,
+      "Options": [
+        3129
+      ],
+      "Cost": 60
+    },
+    {
+      "UnitId": 108,
+      "Options": [
+        3301
+      ],
+      "Cost": 60
+    },
+    {
+      "UnitId": 109,
+      "Options": [],
+      "Cost": 70
+    },
+    {
+      "UnitId": 110,
+      "Options": [
+        1508
+      ],
+      "Cost": 90
+    },
+    {
+      "UnitId": 110,
+      "Options": [
+        1509
+      ],
+      "Cost": 120
+    },
+    {
+      "UnitId": 111,
+      "Options": [],
+      "Cost": 80
+    },
+    {
+      "UnitId": 112,
+      "Options": [],
+      "Cost": 50
+    },
+    {
+      "UnitId": 114,
+      "Options": [],
+      "Cost": 70
+    },
+    {
+      "UnitId": 115,
+      "Options": [
+        1500
+      ],
+      "Cost": 95
+    },
+    {
+      "UnitId": 116,
+      "Options": [
+        1502
+      ],
+      "Cost": 70
+    },
+    {
+      "UnitId": 116,
+      "Options": [
+        1503
+      ],
+      "Cost": 70
+    },
+    {
+      "UnitId": 117,
+      "Options": [
+        2030
+      ],
+      "Cost": 70
+    },
+    {
+      "UnitId": 117,
+      "Options": [
+        2031
+      ],
+      "Cost": 70
+    },
+    {
+      "UnitId": 123,
+      "Options": [],
+      "Cost": 65
+    },
+    {
+      "UnitId": 124,
+      "Options": [
+        1498
+      ],
+      "Cost": 75
+    },
+    {
+      "UnitId": 129,
+      "Options": [
+        3025
+      ],
+      "Cost": 60
+    },
+    {
+      "UnitId": 129,
+      "Options": [
+        3026
+      ],
+      "Cost": 80
+    },
+    {
+      "UnitId": 131,
+      "Options": [
+        1510
+      ],
+      "Cost": 115
+    },
+    {
+      "UnitId": 131,
+      "Options": [
+        1511
+      ],
+      "Cost": 140
+    },
+    {
+      "UnitId": 132,
+      "Options": [
+        1956
+      ],
+      "Cost": 75
+    },
+    {
+      "UnitId": 133,
+      "Options": [],
+      "Cost": 75
+    },
+    {
+      "UnitId": 134,
+      "Options": [],
+      "Cost": 75
+    },
+    {
+      "UnitId": 135,
+      "Options": [
+        3054
+      ],
+      "Cost": 40
+    },
+    {
+      "UnitId": 135,
+      "Options": [
+        3055
+      ],
+      "Cost": 40
+    },
+    {
+      "UnitId": 136,
+      "Options": [
+        3038
+      ],
+      "Cost": 90
+    },
+    {
+      "UnitId": 136,
+      "Options": [
+        1493
+      ],
+      "Cost": 100
+    },
+    {
+      "UnitId": 137,
+      "Options": [
+        1494
+      ],
+      "Cost": 100
+    },
+    {
+      "UnitId": 137,
+      "Options": [
+        3039
+      ],
+      "Cost": 120
+    },
+    {
+      "UnitId": 142,
+      "Options": [
+        1430,
+        2092
+      ],
+      "Cost": 65
+    },
+    {
+      "UnitId": 142,
+      "Options": [
+        1431,
+        2092
+      ],
+      "Cost": 75
+    },
+    {
+      "UnitId": 142,
+      "Options": [
+        1432,
+        2092
+      ],
+      "Cost": 80
+    },
+    {
+      "UnitId": 142,
+      "Options": [
+        1433,
+        2092
+      ],
+      "Cost": 110
+    },
+    {
+      "UnitId": 143,
+      "Options": [
+        3312,
+        257,
+        3315,
+        3102
+      ],
+      "Cost": 175
+    },
+    {
+      "UnitId": 143,
+      "Options": [
+        3312,
+        257,
+        256,
+        3103
+      ],
+      "Cost": 185
+    },
+    {
+      "UnitId": 143,
+      "Options": [
+        3312,
+        257,
+        3315,
+        3103
+      ],
+      "Cost": 195
+    },
+    {
+      "UnitId": 144,
+      "Options": [
+        260,
+        1986
+      ],
+      "Cost": 95
+    },
+    {
+      "UnitId": 144,
+      "Options": [
+        261,
+        1986
+      ],
+      "Cost": 135
+    },
+    {
+      "UnitId": 146,
+      "Options": [
+        3347
+      ],
+      "Cost": 55
+    },
+    {
+      "UnitId": 149,
+      "Options": [],
+      "Cost": 50
+    },
+    {
+      "UnitId": 150,
+      "Options": [
+        1850
+      ],
+      "Cost": 105
+    },
+    {
+      "UnitId": 150,
+      "Options": [
+        1849
+      ],
+      "Cost": 115
+    },
+    {
+      "UnitId": 154,
+      "Options": [
+        2039,
+        280
+      ],
+      "Cost": 75
+    },
+    {
+      "UnitId": 155,
+      "Options": [
+        1567
+      ],
+      "Cost": 40
+    },
+    {
+      "UnitId": 156,
+      "Options": [
+        517
+      ],
+      "Cost": 175
+    },
+    {
+      "UnitId": 162,
+      "Options": [
+        305,
+        306
+      ],
+      "Cost": 310
+    },
+    {
+      "UnitId": 163,
+      "Options": [
+        324,
+        370,
+        308
+      ],
+      "Cost": 145
+    },
+    {
+      "UnitId": 166,
+      "Options": [],
+      "Cost": 40
+    },
+    {
+      "UnitId": 168,
+      "Options": [
+        1984,
+        1155,
+        2004,
+        1135
+      ],
+      "Cost": 365
+    },
+    {
+      "UnitId": 169,
+      "Options": [
+        2000,
+        1129,
+        1118
+      ],
+      "Cost": 335
+    },
+    {
+      "UnitId": 169,
+      "Options": [
+        1133,
+        1129,
+        1118
+      ],
+      "Cost": 355
+    },
+    {
+      "UnitId": 169,
+      "Options": [
+        2000,
+        1129,
+        1119
+      ],
+      "Cost": 370
+    },
+    {
+      "UnitId": 169,
+      "Options": [
+        2000,
+        1129,
+        1120
+      ],
+      "Cost": 370
+    },
+    {
+      "UnitId": 177,
+      "Options": [
+        1486
+      ],
+      "Cost": 65
+    },
+    {
+      "UnitId": 177,
+      "Options": [
+        2053
+      ],
+      "Cost": 90
+    },
+    {
+      "UnitId": 180,
+      "Options": [
+        377,
+        1958
+      ],
+      "Cost": 60
+    },
+    {
+      "UnitId": 182,
+      "Options": [
+        1620
+      ],
+      "Cost": 75
+    },
+    {
+      "UnitId": 183,
+      "Options": [
+        381,
+        383
+      ],
+      "Cost": 170
+    },
+    {
+      "UnitId": 183,
+      "Options": [
+        381,
+        1462
+      ],
+      "Cost": 190
+    },
+    {
+      "UnitId": 184,
+      "Options": [
+        384
+      ],
+      "Cost": 45
+    },
+    {
+      "UnitId": 185,
+      "Options": [
+        387,
+        390
+      ],
+      "Cost": 40
+    },
+    {
+      "UnitId": 185,
+      "Options": [
+        388,
+        390
+      ],
+      "Cost": 40
+    },
+    {
+      "UnitId": 189,
+      "Options": [
+        1597,
+        405,
+        407
+      ],
+      "Cost": 85
+    },
+    {
+      "UnitId": 190,
+      "Options": [
+        1604
+      ],
+      "Cost": 275
+    },
+    {
+      "UnitId": 191,
+      "Options": [
+        413
+      ],
+      "Cost": 350
+    },
+    {
+      "UnitId": 191,
+      "Options": [
+        415
+      ],
+      "Cost": 385
+    },
+    {
+      "UnitId": 194,
+      "Options": [
+        418,
+        423,
+        419
+      ],
+      "Cost": 35
+    },
+    {
+      "UnitId": 194,
+      "Options": [
+        418,
+        423,
+        420
+      ],
+      "Cost": 45
+    },
+    {
+      "UnitId": 194,
+      "Options": [
+        422,
+        424,
+        420
+      ],
+      "Cost": 60
+    },
+    {
+      "UnitId": 197,
+      "Options": [
+        433,
+        436,
+        3015
+      ],
+      "Cost": 135
+    },
+    {
+      "UnitId": 198,
+      "Options": [
+        437,
+        440
+      ],
+      "Cost": 245
+    },
+    {
+      "UnitId": 198,
+      "Options": [
+        438,
+        439
+      ],
+      "Cost": 250
+    },
+    {
+      "UnitId": 199,
+      "Options": [
+        445,
+        447
+      ],
+      "Cost": 75
+    },
+    {
+      "UnitId": 209,
+      "Options": [
+        1708,
+        1710
+      ],
+      "Cost": 155
+    },
+    {
+      "UnitId": 211,
+      "Options": [
+        482
+      ],
+      "Cost": 130
+    },
+    {
+      "UnitId": 214,
+      "Options": [
+        493,
+        495
+      ],
+      "Cost": 85
+    },
+    {
+      "UnitId": 215,
+      "Options": [
+        1713,
+        496
+      ],
+      "Cost": 60
+    },
+    {
+      "UnitId": 219,
+      "Options": [
+        513
+      ],
+      "Cost": 45
+    },
+    {
+      "UnitId": 219,
+      "Options": [
+        3022
+      ],
+      "Cost": 65
+    },
+    {
+      "UnitId": 220,
+      "Options": [
+        1459
+      ],
+      "Cost": 110
+    },
+    {
+      "UnitId": 223,
+      "Options": [
+        525
+      ],
+      "Cost": 265
+    },
+    {
+      "UnitId": 224,
+      "Options": [],
+      "Cost": 280
+    },
+    {
+      "UnitId": 227,
+      "Options": [
+        530
+      ],
+      "Cost": 325
+    },
+    {
+      "UnitId": 231,
+      "Options": [
+        543
+      ],
+      "Cost": 170
+    },
+    {
+      "UnitId": 235,
+      "Options": [
+        552,
+        1783
+      ],
+      "Cost": 65
+    },
+    {
+      "UnitId": 235,
+      "Options": [
+        552,
+        1784
+      ],
+      "Cost": 75
+    },
+    {
+      "UnitId": 237,
+      "Options": [
+        556,
+        557
+      ],
+      "Cost": 255
+    },
+    {
+      "UnitId": 237,
+      "Options": [
+        555,
+        558
+      ],
+      "Cost": 270
+    },
+    {
+      "UnitId": 238,
+      "Options": [
+        560,
+        1635
+      ],
+      "Cost": 340
+    },
+    {
+      "UnitId": 240,
+      "Options": [
+        573,
+        575
+      ],
+      "Cost": 220
+    },
+    {
+      "UnitId": 241,
+      "Options": [
+        576,
+        580
+      ],
+      "Cost": 40
+    },
+    {
+      "UnitId": 242,
+      "Options": [
+        582,
+        586
+      ],
+      "Cost": 75
+    },
+    {
+      "UnitId": 243,
+      "Options": [
+        590
+      ],
+      "Cost": 280
+    },
+    {
+      "UnitId": 245,
+      "Options": [
+        598
+      ],
+      "Cost": 235
+    },
+    {
+      "UnitId": 246,
+      "Options": [
+        600
+      ],
+      "Cost": 30
+    },
+    {
+      "UnitId": 247,
+      "Options": [
+        1601
+      ],
+      "Cost": 160
+    },
+    {
+      "UnitId": 251,
+      "Options": [
+        749,
+        614,
+        618
+      ],
+      "Cost": 180
+    },
+    {
+      "UnitId": 251,
+      "Options": [
+        749,
+        614,
+        619
+      ],
+      "Cost": 185
+    },
+    {
+      "UnitId": 254,
+      "Options": [
+        643,
+        645
+      ],
+      "Cost": 150
+    },
+    {
+      "UnitId": 257,
+      "Options": [
+        656
+      ],
+      "Cost": 65
+    },
+    {
+      "UnitId": 258,
+      "Options": [
+        3027
+      ],
+      "Cost": 30
+    },
+    {
+      "UnitId": 258,
+      "Options": [
+        3028
+      ],
+      "Cost": 30
+    },
+    {
+      "UnitId": 259,
+      "Options": [
+        663
+      ],
+      "Cost": 100
+    },
+    {
+      "UnitId": 260,
+      "Options": [],
+      "Cost": 110
+    },
+    {
+      "UnitId": 261,
+      "Options": [],
+      "Cost": 110
+    },
+    {
+      "UnitId": 263,
+      "Options": [
+        668,
+        674,
+        1669,
+        1626
+      ],
+      "Cost": 190
+    },
+    {
+      "UnitId": 264,
+      "Options": [],
+      "Cost": 150
+    },
+    {
+      "UnitId": 267,
+      "Options": [
+        682,
+        686,
+        691
+      ],
+      "Cost": 80
+    },
+    {
+      "UnitId": 267,
+      "Options": [
+        683,
+        687,
+        691
+      ],
+      "Cost": 90
+    },
+    {
+      "UnitId": 267,
+      "Options": [
+        685,
+        689,
+        691
+      ],
+      "Cost": 140
+    },
+    {
+      "UnitId": 269,
+      "Options": [
+        692,
+        694,
+        1830
+      ],
+      "Cost": 135
+    },
+    {
+      "UnitId": 270,
+      "Options": [
+        699,
+        705,
+        708
+      ],
+      "Cost": 280
+    },
+    {
+      "UnitId": 270,
+      "Options": [
+        700,
+        705,
+        708
+      ],
+      "Cost": 300
+    },
+    {
+      "UnitId": 272,
+      "Options": [
+        723,
+        2094
+      ],
+      "Cost": 230
+    },
+    {
+      "UnitId": 274,
+      "Options": [
+        739,
+        742,
+        1953
+      ],
+      "Cost": 120
+    },
+    {
+      "UnitId": 274,
+      "Options": [
+        739,
+        742,
+        1954
+      ],
+      "Cost": 145
+    },
+    {
+      "UnitId": 276,
+      "Options": [
+        1488
+      ],
+      "Cost": 70
+    },
+    {
+      "UnitId": 276,
+      "Options": [
+        1489
+      ],
+      "Cost": 80
+    },
+    {
+      "UnitId": 277,
+      "Options": [],
+      "Cost": 60
+    },
+    {
+      "UnitId": 278,
+      "Options": [
+        1484
+      ],
+      "Cost": 85
+    },
+    {
+      "UnitId": 282,
+      "Options": [
+        817,
+        2057,
+        809,
+        1923
+      ],
+      "Cost": 155
+    },
+    {
+      "UnitId": 283,
+      "Options": [
+        831,
+        824,
+        832
+      ],
+      "Cost": 250
+    },
+    {
+      "UnitId": 283,
+      "Options": [
+        831,
+        825,
+        832
+      ],
+      "Cost": 265
+    },
+    {
+      "UnitId": 283,
+      "Options": [
+        831,
+        825,
+        834
+      ],
+      "Cost": 285
+    },
+    {
+      "UnitId": 285,
+      "Options": [
+        867,
+        862,
+        854,
+        873
+      ],
+      "Cost": 285
+    },
+    {
+      "UnitId": 285,
+      "Options": [
+        871,
+        866,
+        856,
+        872
+      ],
+      "Cost": 305
+    },
+    {
+      "UnitId": 286,
+      "Options": [
+        882,
+        875
+      ],
+      "Cost": 320
+    },
+    {
+      "UnitId": 287,
+      "Options": [
+        900,
+        899,
+        888,
+        883,
+        1930
+      ],
+      "Cost": 380
+    },
+    {
+      "UnitId": 287,
+      "Options": [
+        900,
+        2061,
+        891,
+        883,
+        1929
+      ],
+      "Cost": 415
+    },
+    {
+      "UnitId": 288,
+      "Options": [
+        952,
+        942,
+        937,
+        934
+      ],
+      "Cost": 205
+    },
+    {
+      "UnitId": 289,
+      "Options": [
+        2029,
+        962,
+        959,
+        1902
+      ],
+      "Cost": 435
+    },
+    {
+      "UnitId": 289,
+      "Options": [
+        2063,
+        1900,
+        2106,
+        1902
+      ],
+      "Cost": 485
+    },
+    {
+      "UnitId": 289,
+      "Options": [
+        973,
+        1900,
+        2104,
+        1902
+      ],
+      "Cost": 530
+    },
+    {
+      "UnitId": 289,
+      "Options": [
+        2029,
+        1900,
+        2106,
+        1902
+      ],
+      "Cost": 570
+    },
+    {
+      "UnitId": 294,
+      "Options": [
+        1029,
+        1889
+      ],
+      "Cost": 360
+    },
+    {
+      "UnitId": 294,
+      "Options": [
+        1029,
+        1034
+      ],
+      "Cost": 390
+    },
+    {
+      "UnitId": 297,
+      "Options": [
+        1977,
+        1978
+      ],
+      "Cost": 395
+    },
+    {
+      "UnitId": 298,
+      "Options": [
+        1427
+      ],
+      "Cost": 270
+    },
+    {
+      "UnitId": 309,
+      "Options": [
+        1263,
+        1254,
+        1248
+      ],
+      "Cost": 360
+    },
+    {
+      "UnitId": 309,
+      "Options": [
+        1263,
+        1256,
+        1249
+      ],
+      "Cost": 360
+    },
+    {
+      "UnitId": 309,
+      "Options": [
+        1262,
+        1255,
+        1248
+      ],
+      "Cost": 370
+    },
+    {
+      "UnitId": 314,
+      "Options": [
+        3021,
+        1358,
+        1348,
+        1346
+      ],
+      "Cost": 205
+    },
+    {
+      "UnitId": 315,
+      "Options": [
+        1378,
+        1373,
+        1366,
+        3089
+      ],
+      "Cost": 355
+    },
+    {
+      "UnitId": 315,
+      "Options": [
+        1379,
+        1372,
+        1366,
+        3089
+      ],
+      "Cost": 370
+    },
+    {
+      "UnitId": 315,
+      "Options": [
+        1379,
+        1373,
+        1369,
+        3089
+      ],
+      "Cost": 430
+    },
+    {
+      "UnitId": 315,
+      "Options": [
+        1381,
+        1371,
+        1366,
+        3089
+      ],
+      "Cost": 495
+    },
+    {
+      "UnitId": 331,
+      "Options": [
+        3093,
+        3090
+      ],
+      "Cost": 250
+    },
+    {
+      "UnitId": 350,
+      "Options": [
+        3126
+      ],
+      "Cost": 65
+    },
+    {
+      "UnitId": 350,
+      "Options": [
+        3127
+      ],
+      "Cost": 65
+    },
+    {
+      "UnitId": 351,
+      "Options": [
+        2069
+      ],
+      "Cost": 80
+    },
+    {
+      "UnitId": 351,
+      "Options": [
+        2070
+      ],
+      "Cost": 90
+    },
+    {
+      "UnitId": 364,
+      "Options": [
+        1577,
+        1578,
+        1570,
+        1572
+      ],
+      "Cost": 250
+    },
+    {
+      "UnitId": 371,
+      "Options": [
+        3331
+      ],
+      "Cost": 60
+    },
+    {
+      "UnitId": 376,
+      "Options": [
+        1676
+      ],
+      "Cost": 240
+    },
+    {
+      "UnitId": 377,
+      "Options": [
+        1680,
+        1681
+      ],
+      "Cost": 260
+    },
+    {
+      "UnitId": 380,
+      "Options": [
+        1721,
+        1722
+      ],
+      "Cost": 215
+    },
+    {
+      "UnitId": 380,
+      "Options": [
+        1721,
+        1728
+      ],
+      "Cost": 315
+    },
+    {
+      "UnitId": 388,
+      "Options": [
+        2055,
+        1786
+      ],
+      "Cost": 250
+    },
+    {
+      "UnitId": 389,
+      "Options": [
+        1796,
+        1793
+      ],
+      "Cost": 150
+    },
+    {
+      "UnitId": 389,
+      "Options": [
+        1796,
+        1794
+      ],
+      "Cost": 160
+    },
+    {
+      "UnitId": 390,
+      "Options": [
+        1803,
+        1801
+      ],
+      "Cost": 55
+    },
+    {
+      "UnitId": 392,
+      "Options": [
+        1809
+      ],
+      "Cost": 40
+    },
+    {
+      "UnitId": 395,
+      "Options": [],
+      "Cost": 180
+    },
+    {
+      "UnitId": 398,
+      "Options": [],
+      "Cost": 60
+    },
+    {
+      "UnitId": 399,
+      "Options": [
+        1838
+      ],
+      "Cost": 70
+    },
+    {
+      "UnitId": 413,
+      "Options": [
+        3334
+      ],
+      "Cost": 75
+    },
+    {
+      "UnitId": 447,
+      "Options": [],
+      "Cost": 50
+    },
+    {
+      "UnitId": 448,
+      "Options": [
+        1906,
+        1913,
+        1910
+      ],
+      "Cost": 175
+    },
+    {
+      "UnitId": 448,
+      "Options": [
+        1907,
+        1911,
+        1910
+      ],
+      "Cost": 235
+    },
+    {
+      "UnitId": 449,
+      "Options": [],
+      "Cost": 80
+    },
+    {
+      "UnitId": 453,
+      "Options": [
+        1948,
+        1951
+      ],
+      "Cost": 190
+    },
+    {
+      "UnitId": 465,
+      "Options": [
+        2024,
+        2018,
+        2013,
+        2010
+      ],
+      "Cost": 265
+    },
+    {
+      "UnitId": 476,
+      "Options": [],
+      "Cost": 30
+    },
+    {
+      "UnitId": 498,
+      "Options": [
+        2196,
+        2198
+      ],
+      "Cost": 140
+    },
+    {
+      "UnitId": 505,
+      "Options": [
+        2193
+      ],
+      "Cost": 45
+    },
+    {
+      "UnitId": 513,
+      "Options": [
+        2138
+      ],
+      "Cost": 70
+    },
+    {
+      "UnitId": 515,
+      "Options": [
+        2142
+      ],
+      "Cost": 35
+    },
+    {
+      "UnitId": 517,
+      "Options": [
+        2146
+      ],
+      "Cost": 100
+    },
+    {
+      "UnitId": 519,
+      "Options": [
+        2149
+      ],
+      "Cost": 100
+    },
+    {
+      "UnitId": 522,
+      "Options": [
+        2151
+      ],
+      "Cost": 80
+    },
+    {
+      "UnitId": 539,
+      "Options": [
+        2212
+      ],
+      "Cost": 270
+    },
+    {
+      "UnitId": 604,
+      "Options": [
+        3062
+      ],
+      "Cost": 35
+    },
+    {
+      "UnitId": 604,
+      "Options": [
+        3063
+      ],
+      "Cost": 35
+    },
+    {
+      "UnitId": 612,
+      "Options": [
+        3030
+      ],
+      "Cost": 75
+    },
+    {
+      "UnitId": 612,
+      "Options": [
+        3029
+      ],
+      "Cost": 100
+    },
+    {
+      "UnitId": 615,
+      "Options": [
+        3032,
+        3035
+      ],
+      "Cost": 120
+    },
+    {
+      "UnitId": 615,
+      "Options": [
+        3033,
+        3035
+      ],
+      "Cost": 140
+    },
+    {
+      "UnitId": 624,
+      "Options": [
+        3053
+      ],
+      "Cost": 50
+    },
+    {
+      "UnitId": 627,
+      "Options": [
+        3059
+      ],
+      "Cost": 40
+    },
+    {
+      "UnitId": 628,
+      "Options": [
+        3069,
+        3071
+      ],
+      "Cost": 80
+    },
+    {
+      "UnitId": 628,
+      "Options": [
+        3068,
+        3072
+      ],
+      "Cost": 95
+    },
+    {
+      "UnitId": 632,
+      "Options": [
+        3073
+      ],
+      "Cost": 65
+    },
+    {
+      "UnitId": 632,
+      "Options": [
+        3074
+      ],
+      "Cost": 65
+    },
+    {
+      "UnitId": 632,
+      "Options": [
+        3076
+      ],
+      "Cost": 65
+    },
+    {
+      "UnitId": 633,
+      "Options": [
+        3078,
+        3079
+      ],
+      "Cost": 250
+    },
+    {
+      "UnitId": 633,
+      "Options": [
+        3080,
+        3081
+      ],
+      "Cost": 260
+    },
+    {
+      "UnitId": 635,
+      "Options": [
+        3335
+      ],
+      "Cost": 90
+    },
+    {
+      "UnitId": 635,
+      "Options": [
+        3336
+      ],
+      "Cost": 140
+    },
+    {
+      "UnitId": 636,
+      "Options": [
+        3114
+      ],
+      "Cost": 270
+    }
+  ]
+}

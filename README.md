@@ -1,5 +1,11 @@
 # BA-Units
 
+**Versioned game data** · [Version index](versions/index.json) · [Offline queries and update rules](VERSIONS.md)
+
+Read `versions/` for historical tables, replay prices, Steam balance changes and source metadata. The original `output/` below is the upstream 1.3.0 export.
+
+## Upstream overview
+
 Extract clean, readable JSON of **unit data from the game [Broken Arrow](https://store.steampowered.com/app/644960/Broken_Arrow/)**.
 
 **Current Build: 1.3.0**

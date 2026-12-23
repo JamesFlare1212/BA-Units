@@ -1,0 +1,17 @@
+{
+  "basis": "1.2.2.1",
+  "source": "https://steamcommunity.com/games/1604270/announcements/detail/690901203842763213",
+  "coverage": "Rocket supply costs confirmed in both complete exports",
+  "changes": [
+    {"table":"Ammunitions","ids":[66,73,431,432],"field":"SupplyCost","before":60,"after":85},
+    {"table":"Ammunitions","ids":[67,428,930,931,932,933],"field":"SupplyCost","before":125,"after":660},
+    {"table":"Ammunitions","ids":[429,430,934,935],"field":"SupplyCost","before":165,"after":750},
+    {"table":"Ammunitions","ids":[214],"field":"SupplyCost","before":110,"after":300},
+    {"table":"Ammunitions","ids":[178],"field":"SupplyCost","before":100,"after":265},
+    {"table":"Ammunitions","ids":[179],"field":"SupplyCost","before":125,"after":330},
+    {"table":"Ammunitions","ids":[215],"field":"SupplyCost","before":165,"after":330},
+    {"table":"Ammunitions","ids":[443,444],"field":"SupplyCost","before":125,"after":580},
+    {"table":"Ammunitions","ids":[15,38,928,929],"field":"SupplyCost","before":165,"after":660},
+    {"table":"Ammunitions","ids":[466],"field":"SupplyCost","before":180,"after":265}
+  ]
+}
