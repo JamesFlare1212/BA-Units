@@ -6,10 +6,10 @@
 
 ## 安装与使用
 
-使用 Node.js 22.12+ 和 pnpm。建议安装 GitHub Release 中的预编译包，避免下载原始档案。本地开发也可以运行 `pnpm pack` 后安装生成的 tgz。
+使用 Node.js 22.12+ 和 pnpm。从 GitHub 安装后，通过包名 `@ba/units` 导入。
 
 ```sh
-pnpm add https://github.com/JamesFlare1212/BA-Units/releases/download/v1.4.0/ba-units-1.4.0.tgz
+pnpm add github:JamesFlare1212/BA-Units
 ```
 
 ```ts
@@ -90,6 +90,8 @@ export function App() {
 `icon` 可为 `null`。`name` 是 BA-icons 组件名，`key` 是该库的素材键。`match` 区分素材、具体型号、属性、挂载武器、弹药和通用占位。只接受精确映射时可筛选 `asset` 和 `model`。使用不同版图标库时用其 `isIconName` 校验。包内不含图片或图标渲染器。
 
 ## 复现与更新
+
+维护时请使用 `git clone` 获取完整的 `raw/`。GitHub 下载归档省略原始数据。提交源代码或数据变更时，请一并提交 `pnpm build` 更新的 `dist/`，供消费项目直接导入。
 
 ```sh
 pnpm install --frozen-lockfile

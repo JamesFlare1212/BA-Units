@@ -35,7 +35,7 @@
     "analyze:fallback": "pnpm run build && node scripts/analyze-fallback.mjs",
     "sync:icons": "node scripts/sync-icons.mjs",
     "build": "node scripts/generate.mjs && tsc -p tsconfig.json && tsc -p tsconfig.json --module commonjs --outDir dist/cjs",
-    "prepare": "pnpm run build",
+    "prepack": "pnpm run build",
     "test": "pnpm run build && node --test tests/library.test.mjs && pnpm run check:data",
     "test:raw": "python -m unittest discover -s tests"
   },

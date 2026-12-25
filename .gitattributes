@@ -4,6 +4,8 @@
 *.json text eol=lf
 pnpm-lock.yaml text eol=lf
 LICENSE text eol=lf
+dist/** text eol=lf linguist-generated=true
+raw export-ignore
 raw/**/*.json text eol=lf linguist-generated=true
 raw/icons/**/*.png binary linguist-generated=true
 raw/icons/**/*.ico binary linguist-generated=true

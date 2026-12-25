@@ -6,10 +6,10 @@
 
 ## Installation
 
-Use Node.js 22.12+ and pnpm. Install the prebuilt GitHub Release package to skip downloading the raw archive. For local development, install the tarball produced by `pnpm pack`.
+Use Node.js 22.12+ and pnpm. Install from GitHub and import the package as `@ba/units`.
 
 ```sh
-pnpm add https://github.com/JamesFlare1212/BA-Units/releases/download/v1.4.0/ba-units-1.4.0.tgz
+pnpm add github:JamesFlare1212/BA-Units
 ```
 
 ```ts
@@ -90,6 +90,8 @@ For SSR, preload with `loadVersion` from `@ba/units/core` and pass `<UnitsProvid
 An icon reference may be `null`. Its `name` is a BA-icons component name and `key` is the corresponding asset key. Use `match` to distinguish an asset, model, attribute, mounted weapon, ammunition or generic fallback. Filter to `asset` and `model` for direct matches. Check `isIconName` when using another BA-icons version. The package contains no images or renderer.
 
 ## Reproduction and updates
+
+Use `git clone` for maintenance. GitHub download archives omit `raw/`. Commit the `dist/` files updated by `pnpm build` alongside source or data changes so consumers can import the package directly.
 
 ```sh
 pnpm install --frozen-lockfile
