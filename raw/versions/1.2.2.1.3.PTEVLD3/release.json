@@ -1,0 +1,14 @@
+{
+  "releaseDate": "2026-12-03",
+  "steam": "https://steamcommunity.com/games/1604270/announcements/detail/690901838557348436",
+  "source": "Steam app 1604270, build 27097349, depot 1604271, manifest 9017110905823635487",
+  "evidence": {
+    "level": "A",
+    "method": "releaseSnapshot",
+    "referenceVersion": "1.2.2.1.3.PTEVLD3"
+  },
+  "steamBuildId": 27097349,
+  "channel": "openbeta",
+  "clientVersion": "1.2.2.1.3.PTEVLD3",
+  "testSeries": "PTE V.3"
+}

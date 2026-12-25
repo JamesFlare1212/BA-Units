@@ -26,7 +26,7 @@ the decryption key.
 
 Usage:
     python tools/extract_database.py
-    python tools/extract_database.py --asset path/to/DataBaseCompiled.asset --out output
+    python tools/extract_database.py --asset path/to/DataBaseCompiled.asset --out raw/staging
     python tools/extract_database.py --key 09234... --marker fhk3s0g3
 """
 from __future__ import annotations
@@ -50,7 +50,7 @@ except ImportError:
 DEFAULT_KEY = "09234237536700238099172758697347"   # AES-256 key (UTF-8 bytes)
 DEFAULT_MARKER = "fhk3s0g3"
 DEFAULT_ASSET = "ExportedProject/Assets/Resources/DataBaseCompiled.asset"
-DEFAULT_OUT = "output"
+DEFAULT_OUT = "raw/staging"
 
 
 def read_asset_fields(asset_path: Path) -> dict[str, str]:

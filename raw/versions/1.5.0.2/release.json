@@ -1,0 +1,13 @@
+{
+  "releaseDate": "2026-12-21",
+  "steam": "https://steamcommunity.com/games/1604270/announcements/detail/391413824907903469",
+  "source": "Local Broken Arrow Steam client 1.5.0.2 (AppID 1604270, build 27569374)",
+  "balance": "No numeric adjustments announced",
+  "observationSource": "Official replay UnitInfos",
+  "evidence": {
+    "level": "A",
+    "method": "releaseSnapshot",
+    "referenceVersion": "1.5.0.2"
+  },
+  "steamBuildId": 27569374
+}

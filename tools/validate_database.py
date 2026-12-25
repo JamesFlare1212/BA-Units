@@ -11,6 +11,7 @@ from table_schema import FIELD_TO_TABLE
 
 REFERENCES = {
     "Units": {"CountryId": "Countries"},
+    "Abilities": {"SmokeAmmunitionId": "Ammunitions"},
     "UnitArmors": {"UnitId": "Units", "ArmorId": "Armors"},
     "UnitPropulsions": {"UnitId": "Units", "MobilityId": "Mobility"},
     "SensorUnits": {"UnitId": "Units", "SensorId": "Sensors"},
@@ -57,6 +58,21 @@ def validate(out: Path, asset: Path | None = None) -> tuple[int, int]:
                 # 0 and -1 are the game's unset/clear-override sentinels.
                 if value is not None and value > 0 and value not in ids[target]:
                     raise ValueError(f"{name}[{row['Id']}].{column}={value} is missing from {target}")
+    observed = out / "observed-loadouts.json"
+    if observed.is_file():
+        owners = {row["Id"]: row["UnitId"] for row in tables["Modifications"]}
+        slots = {row["Id"]: row["ModificationId"] for row in tables["Options"]}
+        seen = set()
+        for record in json.loads(observed.read_bytes())["loadouts"]:
+            unit, choices, cost = record["UnitId"], record["Options"], record["Cost"]
+            if (not isinstance(choices, list) or any(type(n) is not int or n < 0 for n in [unit, cost, *choices])
+                    or unit not in ids["Units"] or any(owners.get(slots.get(id_)) != unit for id_ in choices)
+                    or len({slots[id_] for id_ in choices}) != len(choices)):
+                raise ValueError("Invalid observed loadout")
+            key = unit, tuple(sorted(choices))
+            if key in seen:
+                raise ValueError("Duplicate observed loadout")
+            seen.add(key)
     manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
     counts = {name: len(rows) for name, rows in tables.items()}
     if manifest.get("row_counts") != counts or manifest.get("tables") != len(counts) or manifest.get("total_rows") != sum(counts.values()):
@@ -75,7 +91,7 @@ def validate(out: Path, asset: Path | None = None) -> tuple[int, int]:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--out", type=Path, default=Path("output"))
+    parser.add_argument("--out", type=Path, default=Path("raw/staging"))
     parser.add_argument("--asset", type=Path)
     args = parser.parse_args()
     try:

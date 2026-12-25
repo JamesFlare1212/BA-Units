@@ -1,0 +1,83 @@
+{
+  "version": "1.1.0.3",
+  "level": "A",
+  "method": "releaseSnapshot",
+  "releaseNotes": "https://steamcommunity.com/games/1604270/announcements/detail/671746950739004897",
+  "manifest": "manifest.json",
+  "source": "Steam app 1604270, build 24001070, depot 1604271, manifest 315839940243265953",
+  "observedLoadouts": null,
+  "steamBuild": {
+    "appId": 1604270,
+    "buildId": 24001070,
+    "depotId": 1604271,
+    "manifestId": "315839940243265953",
+    "buildSource": "https://steamdb.info/patchnotes/24001070/",
+    "manifestSource": "Steam content log, mounted depot"
+  },
+  "steamVerification": {
+    "version": "1.1.0.3",
+    "verifiedAt": "2026-12-24T00:00:58+00:00",
+    "playerSettings": {
+      "pathId": 1,
+      "version": "1.1.0.3",
+      "sha256": "0cf911a5211d34f1b6df8466fd29492835d29c61d719bc3dca21f3f7dc7da9fc"
+    },
+    "unityVersion": "2022.3.62f3",
+    "archive": "BrokenArrow_Data/data.unity3d",
+    "archiveManifestSha1": "25904cfd836a4d85f9023b605c9219d1c2e504bc",
+    "verifiedChunks": [
+      {
+        "offset": 0,
+        "size": 1048576,
+        "sha1": "1171daa27e0405b4c3132b4238b049169b2383e6"
+      },
+      {
+        "offset": 5085062812,
+        "size": 1048576,
+        "sha1": "cf9df0c80e55ed05ebd6b71fc18e2aac82a00702"
+      },
+      {
+        "offset": 5260175004,
+        "size": 1048576,
+        "sha1": "13d9ba540293af7c6530de01f1db18d7dc265c2f"
+      },
+      {
+        "offset": 5261223580,
+        "size": 1048576,
+        "sha1": "bdfbb055b299b6da8e1e033f9169a86d34fa9e14"
+      },
+      {
+        "offset": 5262272156,
+        "size": 1048576,
+        "sha1": "55604486e186876c1b3c3f163f626002fe3f548f"
+      },
+      {
+        "offset": 5263320732,
+        "size": 1048576,
+        "sha1": "d5350f343527a54625877f2ad89713a03824500f"
+      },
+      {
+        "offset": 5264369308,
+        "size": 1048576,
+        "sha1": "e73098f398a27ed2a5126839a23959128d859788"
+      },
+      {
+        "offset": 5265417884,
+        "size": 1048576,
+        "sha1": "961e4d3676f9d2c9fa2678627109414f85946762"
+      },
+      {
+        "offset": 5266466460,
+        "size": 1048576,
+        "sha1": "60ee864b42cd9c6c85f3d4445e1b2246b8d2211f"
+      }
+    ],
+    "resource": "data.unity3d globalgamemanagers ResourceManager: databasecompiled -> resources.assets path ID 15820",
+    "objectSha256": "c1b56b5f063deb7db02ccd9cedb444c602c4f4f1106fda0e2050e8f4eecb0a6c",
+    "exportSha256": "ed01c679d7054e2441a42760049516b4f3cbc83e0e22f0ee6e1dc484b3f96600",
+    "localizationBundle": "StreamingAssets/aa/PC/localization_assets_all_e5b3c3631b3e9e1eabe3ddb5bb4fc18c.bundle",
+    "localizationSha1": "7bef66859bcb885d9a88477f2ddffcb977921e18",
+    "localizationSha256": "1638e699625b1381c80590cbf2393b3a5233fb5939c11639054d8e3724dabb45",
+    "localizationKeys": 4940
+  }
+}

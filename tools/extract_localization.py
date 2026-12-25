@@ -14,7 +14,7 @@ text through the produced map.
 
 Usage:
     python tools/extract_localization.py
-    python tools/extract_localization.py --lang ger --out output
+    python tools/extract_localization.py --lang ger --out raw/staging
     python tools/extract_localization.py --all
 """
 from __future__ import annotations
@@ -25,7 +25,7 @@ import sys
 from pathlib import Path
 
 DEFAULT_TEXT_DIR = "ExportedProject/Assets/TextAsset"
-DEFAULT_OUT = "output/localization"
+DEFAULT_OUT = "raw/staging/localization"
 LANGS = ["eng", "rus", "ger", "chi", "spa", "fre", "jap", "por", "ita", "kor", "pol", "tur", "ukr"]
 
 

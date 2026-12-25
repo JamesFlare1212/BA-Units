@@ -1,0 +1,12 @@
+{
+  "releaseDate": "2026-12-16",
+  "steam": "https://steamcommunity.com/games/1604270/announcements/detail/703288005436113090",
+  "source": "Steam app 1604270, build 27387233, depot 1604271, manifest 4639852046420158490",
+  "observationSource": "Official replay UnitInfos",
+  "evidence": {
+    "level": "A",
+    "method": "releaseSnapshot",
+    "referenceVersion": "1.5.0"
+  },
+  "steamBuildId": 27387233
+}

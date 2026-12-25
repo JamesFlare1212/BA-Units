@@ -1,0 +1,11 @@
+{
+  "releaseDate": "2026-10-29",
+  "steam": "https://steamcommunity.com/games/1604270/announcements/detail/690898727962935388",
+  "source": "Steam app 1604270, build 26273833, depot 1604271, manifest 1674479716449997226",
+  "evidence": {
+    "level": "A",
+    "method": "releaseSnapshot",
+    "referenceVersion": "1.2.2"
+  },
+  "steamBuildId": 26273833
+}

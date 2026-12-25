@@ -1,0 +1,18 @@
+{
+  "releaseDate": "2026-12-17",
+  "steam": "https://steamcommunity.com/games/1604270/announcements/detail/391413824907903304",
+  "source": "Steam app 1604270, build 27471703, depot 1604271, manifest 4893057503916803076",
+  "sources": {
+    "catalog.json": "bax-core/src/unit-catalog/1.5.0.1.json",
+    "replay-tables.json": "bax-engine/src/replay-tables.json"
+  },
+  "balance": "No numeric adjustments announced",
+  "observationSource": "Official replay UnitInfos",
+  "evidence": {
+    "level": "A",
+    "method": "releaseSnapshot",
+    "referenceVersion": "1.5.0.1"
+  },
+  "steamBuildId": 27471703,
+  "catalogSource": "https://github.com/JohnJinHM/BAX/tree/f1aca730d7646dd027421289a11034a2172761b0/crates"
+}

@@ -71,18 +71,18 @@ EXPORTS = [
         "Run the database, localization and manifest extractors from one export folder.",
         [
             Field("--root", "ExportedProject folder", DIR, "ExportedProject"),
-            Field("--out", "Output folder", DIR, "output"),
+            Field("--out", "Output folder", DIR, "raw/staging"),
         ],
         plan=_extract_all,
     ),
     Export(
         "Unit Database",
         "extract_database.py",
-        "Decrypt DataBaseCompiled.asset → output/tables/*.json.",
+        "Decrypt DataBaseCompiled.asset → raw/staging/tables/*.json.",
         [
             Field("--asset", "Encrypted unit DB", FILE,
                   "ExportedProject/Assets/Resources/DataBaseCompiled.asset", "*.asset"),
-            Field("--out", "Output folder", DIR, "output"),
+            Field("--out", "Output folder", DIR, "raw/staging"),
             Field("--key", "AES key", TEXT, "09234237536700238099172758697347"),
             Field("--marker", "Marker", TEXT, "fhk3s0g3"),
             Field("--indent", "JSON indent (0 = compact)", INT, "2"),
@@ -96,7 +96,7 @@ EXPORTS = [
         [
             Field("--text-dir", "Folder with keys.json + <lang>.json", DIR,
                   "ExportedProject/Assets/TextAsset"),
-            Field("--out", "Output folder", DIR, "output/localization"),
+            Field("--out", "Output folder", DIR, "raw/staging/localization"),
             Field("--lang", "Language code", TEXT, "eng"),
             Field("--all", "Export every available language", FLAG, False),
         ],
@@ -107,7 +107,7 @@ EXPORTS = [
         "Read build provenance (version, Unity, source hash) from ProjectSettings.",
         [
             Field("--root", "ExportedProject folder", DIR, "ExportedProject"),
-            Field("--out", "Output folder", DIR, "output"),
+            Field("--out", "Output folder", DIR, "raw/staging"),
             Field("--game-version", "Game version override (optional)", TEXT),
         ],
     ),

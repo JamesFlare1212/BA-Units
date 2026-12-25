@@ -1,0 +1,3676 @@
+{
+  "package": "@ba/unit-icons",
+  "version": "3.1.1",
+  "hashes": {
+    "package.json": "d022895742742c794f974a1619a59f52e38f8d4256b43d608b5b62bd2d0b931e",
+    "icons.json": "dfc86f56c298a4cdf0a09868b8a409c5d0050e7bed3479291a64c388128c4b78",
+    "metadata/icons.json": "c6203dca531a1d69881d200fc58eb972e353ccd8da76f74efe5e6243d6774e98"
+  },
+  "names": {
+    "BALLOON-Label": "BalloonIcon",
+    "BALT_LEO2A7-Label": "BaltLeo2A7Icon",
+    "BALT_LEO2A7_TRAIN-Label": "BaltLeo2A7TrainIcon",
+    "BLT_CV9035-Label": "BltCv9035Icon",
+    "BLT_EST_SCOUTS-Label": "BltEstScoutsIcon",
+    "BLT_GELEZINIS-Label": "BltGelezinisIcon",
+    "BLT_JAGER-Label": "BltJagerIcon",
+    "BLT_JALAVAE-Label": "BltJalavaeIcon",
+    "BLT_MEHANIZETIE-Label": "BltMehanizetieIcon",
+    "BLT_PZH2000-Label": "BltPzh2000Icon",
+    "BLT_RARDEN-Label": "BltRardenIcon",
+    "BLT_RESERVISTS-Label": "BltReservistsIcon",
+    "BLT_SNIPER-Label": "BltSniperIcon",
+    "BLT_SPIKE-Label": "BltSpikeIcon",
+    "BLT_SPIKE_SR-Label": "BltSpikeSrIcon",
+    "BLT_UNIMOG-Label": "BltUnimogIcon",
+    "BLT_VILKAS-Label": "BltVilkasIcon",
+    "BLT_XA180-Label": "BltXa180Icon",
+    "DLC2_AS360-label": "Dlc2As360Icon",
+    "DLC2_C27J_SPARTAN-label": "Dlc2C27JSpartanIcon",
+    "DLC2_CV9035-label": "Dlc2Cv9035Icon",
+    "DLC2_CV9035_SPIKE-Label": "Dlc2Cv9035SpikeIcon",
+    "DLC2_ESTSOF-label": "Dlc2EstsofIcon",
+    "DLC2_EST_SCOUTS-label": "Dlc2EstScoutsIcon",
+    "DLC2_GELEZINIS-label": "Dlc2GelezinisIcon",
+    "DLC2_GMG-label": "Dlc2GmgIcon",
+    "DLC2_GROM-label": "Dlc2GromIcon",
+    "DLC2_GWAGEN_AT-label": "Dlc2GwagenAtIcon",
+    "DLC2_HUMVEE-label": "Dlc2HumveeIcon",
+    "DLC2_IRIST-label": "Dlc2IristIcon",
+    "DLC2_JAGER-label": "Dlc2JagerIcon",
+    "DLC2_JALAVAE-label": "Dlc2JalavaeIcon",
+    "DLC2_JAVELIN-label": "Dlc2JavelinIcon",
+    "DLC2_K9EST-label": "Dlc2K9EstIcon",
+    "DLC2_KAITSELIIT-label": "Dlc2KaitseliitIcon",
+    "DLC2_KASP-label": "Dlc2KaspIcon",
+    "DLC2_KNT-label": "Dlc2KntIcon",
+    "DLC2_L39_ALBATROS-label": "Dlc2L39AlbatrosIcon",
+    "DLC2_LAND_ROVER-label": "Dlc2LandRoverIcon",
+    "DLC2_LEO2A8-label": "Dlc2Leo2A8Icon",
+    "DLC2_M109O-label": "Dlc2M109OIcon",
+    "DLC2_M113_PANZERMORSER-label": "Dlc2M113PanzermorserIcon",
+    "DLC2_M2-label": "Dlc2M2Icon",
+    "DLC2_M2_GMG-label": "Dlc2M2GmgIcon",
+    "DLC2_MEHANIZETIE-label": "Dlc2MehanizetieIcon",
+    "DLC2_MILAN_ER-label": "Dlc2MilanErIcon",
+    "DLC2_MRCV-label": "Dlc2MrcvIcon",
+    "DLC2_MRCV_BUSHMASTER2-Label": "Dlc2MrcvBushmaster2Icon",
+    "DLC2_MRCV_JAVELIN-Label": "Dlc2MrcvJavelinIcon",
+    "DLC2_NASAMS-label": "Dlc2NasamsIcon",
+    "DLC2_PIORUN-label": "Dlc2PiorunIcon",
+    "DLC2_PZH2000-label": "Dlc2Pzh2000Icon",
+    "DLC2_RARDEN-label": "Dlc2RardenIcon",
+    "DLC2_RBS70-label": "Dlc2Rbs70Icon",
+    "DLC2_SISU_E13TP-label": "Dlc2SisuE13TpIcon",
+    "DLC2_SNAIPERU_KOMANDA-label": "Dlc2SnaiperuKomandaIcon",
+    "DLC2_SNAIPRID-label": "Dlc2SnaipridIcon",
+    "DLC2_SPARTAN": "Dlc2SpartanIcon",
+    "DLC2_SPARTAN_SPIKE-Label": "Dlc2SpartanSpikeIcon",
+    "DLC2_SPIKE_LR-label": "Dlc2SpikeLrIcon",
+    "DLC2_SPIKE_SR-label": "Dlc2SpikeSrIcon",
+    "DLC2_SUV-label": "Dlc2SuvIcon",
+    "DLC2_TGB_1111-label": "Dlc2Tgb1111Icon",
+    "DLC2_TGB_RBS-Label": "Dlc2TgbRbsIcon",
+    "DLC2_UH60M-label": "Dlc2Uh60MIcon",
+    "DLC2_UNIMOG-label": "Dlc2UnimogIcon",
+    "DLC2_UNIMOG_MISTRAL-label": "Dlc2UnimogMistralIcon",
+    "DLC2_UNIMOG_ZU_23_2-label": "Dlc2UnimogZu232Icon",
+    "DLC2_VILKAS-label": "Dlc2VilkasIcon",
+    "DLC2_XA180-label": "Dlc2Xa180Icon",
+    "DLC2_ZALIUKAI-label": "Dlc2ZaliukaiIcon",
+    "DLC2_ZEMESSARDZE-label": "Dlc2ZemessardzeIcon",
+    "DLC3_AN26-Label": "Dlc3An26Icon",
+    "DLC3_BARS-Label": "Dlc3BarsIcon",
+    "DLC3_BARS_ANTI_MATERIAL-Label": "Dlc3BarsAntiMaterialIcon",
+    "DLC3_BARS_IGLA-Label": "Dlc3BarsIglaIcon",
+    "DLC3_BARS_KORNET-Label": "Dlc3BarsKornetIcon",
+    "DLC3_BMPT_GADUKA-Label": "Dlc3BmptGadukaIcon",
+    "DLC3_BPM97_2A72-Label": "Dlc3Bpm972A72Icon",
+    "DLC3_BPM97_GSCH30_IGLA-Label": "Dlc3Bpm97Gsch30IglaIcon",
+    "DLC3_BPM97_KORD-Label": "Dlc3Bpm97KordIcon",
+    "DLC3_BPM97_SPITSA-Label": "Dlc3Bpm97SpitsaIcon",
+    "DLC3_BPM97_SPITSA_ATGM-Label": "Dlc3Bpm97SpitsaAtgmIcon",
+    "DLC3_BPM97_STRELA10-Label": "Dlc3Bpm97Strela10Icon",
+    "DLC3_CHABORZ_AGS-Label": "Dlc3ChaborzAgsIcon",
+    "DLC3_CHABORZ_GSHG-Label": "Dlc3ChaborzGshgIcon",
+    "DLC3_CHABORZ_KORD-Label": "Dlc3ChaborzKordIcon",
+    "DLC3_CHABORZ_KORNET-Label": "Dlc3ChaborzKornetIcon",
+    "DLC3_CHABORZ_SPG9-Label": "Dlc3ChaborzSpg9Icon",
+    "DLC3_FLOKS-Label": "Dlc3FloksIcon",
+    "DLC3_FSB_SNIPER-Label": "Dlc3FsbSniperIcon",
+    "DLC3_FSB_SNIPER_OSV96-Label": "Dlc3FsbSniperOsv96Icon",
+    "DLC3_GIATSINT_K-Label": "Dlc3GiatsintKIcon",
+    "DLC3_KA226T-Label": "Dlc3Ka226TIcon",
+    "DLC3_KA226T_CARGO-Label": "Dlc3Ka226TCargoIcon",
+    "DLC3_KA50-Label": "Dlc3Ka50Icon",
+    "DLC3_KA60-Label": "Dlc3Ka60Icon",
+    "DLC3_KAMA-Label": "Dlc3KamaIcon",
+    "DLC3_KAMAZ_6560-Label": "Dlc3Kamaz6560Icon",
+    "DLC3_KAMAZ_PANTSIR-Label": "Dlc3KamazPantsirIcon",
+    "DLC3_KAMAZ_TOR-Label": "Dlc3KamazTorIcon",
+    "DLC3_KORD-Label": "Dlc3KordIcon",
+    "DLC3_KPVT-Label": "Dlc3KpvtIcon",
+    "DLC3_MALVA-Label": "Dlc3MalvaIcon",
+    "DLC3_MDP_01-Label": "Dlc3Mdp01Icon",
+    "DLC3_MI8_AMTSH_VN-Label": "Dlc3Mi8AmtshVnIcon",
+    "DLC3_MIG31_BM-Label": "Dlc3Mig31BmIcon",
+    "DLC3_MIG31_K-Label": "Dlc3Mig31KIcon",
+    "DLC3_MIG31_NUKE-Label": "Dlc3Mig31NukeIcon",
+    "DLC3_POGRANICHNIKI-Label": "Dlc3PogranichnikiIcon",
+    "DLC3_POGRANICHNIKI_SV98-Label": "Dlc3PogranichnikiSv98Icon",
+    "DLC3_RESERVISTI_MEH-Label": "Dlc3ReservistiMehIcon",
+    "DLC3_RESERVISTI_MOTO-Label": "Dlc3ReservistiMotoIcon",
+    "DLC3_ROSGVARDIA-Label": "Dlc3RosgvardiaIcon",
+    "DLC3_ROSGVARDIA_CQC-Label": "Dlc3RosgvardiaCqcIcon",
+    "DLC3_S400_X16-Label": "Dlc3S400X16Icon",
+    "DLC3_S400_X4-Label": "Dlc3S400X4Icon",
+    "DLC3_S70-Label": "Dlc3S70Icon",
+    "DLC3_SHCHUKA-Label": "Dlc3ShchukaIcon",
+    "DLC3_SPECNAZ_ALPHA-Label": "Dlc3SpecnazAlphaIcon",
+    "DLC3_SPECNAZ_ALPHA_AK107-Label": "Dlc3SpecnazAlphaAk107Icon",
+    "DLC3_SPECNAZ_VYMPEL-Label": "Dlc3SpecnazVympelIcon",
+    "DLC3_SPECNAZ_VYMPEL_AEK999-Label": "Dlc3SpecnazVympelAek999Icon",
+    "DLC3_SPECNAZ_VYMPEL_RPO-Label": "Dlc3SpecnazVympelRpoIcon",
+    "DLC3_Shchuka_KPVT-Label": "Dlc3ShchukaKpvtIcon",
+    "DLC3_Shchuka_ZU23-Label": "Dlc3ShchukaZu23Icon",
+    "DLC3_T62M-Label": "Dlc3T62MIcon",
+    "DLC3_T72A-Label": "Dlc3T72AIcon",
+    "DLC3_TIGR_AGS-Label": "Dlc3TigrAgsIcon",
+    "DLC3_TIGR_AP23-Label": "Dlc3TigrAp23Icon",
+    "DLC3_TIGR_BRSHM-Label": "Dlc3TigrBrshmIcon",
+    "DLC3_TIGR_IGLA-Label": "Dlc3TigrIglaIcon",
+    "DLC3_TIGR_KORD-Label": "Dlc3TigrKordIcon",
+    "DLC3_TIGR_KORNET-Label": "Dlc3TigrKornetIcon",
+    "DLC3_TIGR_KORNET_M-Label": "Dlc3TigrKornetMIcon",
+    "DLC3_TIGR_SBRM-Label": "Dlc3TigrSbrmIcon",
+    "DLC3_TOS2-Label": "Dlc3Tos2Icon",
+    "DLC3_TU95-Label": "Dlc3Tu95Icon",
+    "DLC3_TYPHOON_K-Label": "Dlc3TyphoonKIcon",
+    "DLC3_TYPHOON_K_AP23-Label": "Dlc3TyphoonKAp23Icon",
+    "DLC3_TYPHOON_K_KORD-Label": "Dlc3TyphoonKKordIcon",
+    "DLC3_URAGAN_M1_220MM-Label": "Dlc3UraganM1220MmIcon",
+    "DLC3_URAGAN_M1_300MM-Label": "Dlc3UraganM1300MmIcon",
+    "DLC3_URAN9-Label": "Dlc3Uran9Icon",
+    "DLC3_YAK130-Label": "Dlc3Yak130Icon",
+    "DLC4_CRRC-Label": "Dlc4CrrcIcon",
+    "GENERIC_INFANTRY-Label": "GenericInfantryIcon",
+    "GENERIC_RECON-Label": "GenericReconIcon",
+    "GENERIC_RIFLEMEN-Label": "GenericRiflemenIcon",
+    "GENERIC_SNIPER-Label": "GenericSniperIcon",
+    "HEMMT_PATRIOT-Label": "HemmtPatriotIcon",
+    "OFFICER-Label": "OfficerIcon",
+    "PLACEHOLDER-Label": "PlaceholderIcon",
+    "RU_2S1_GVOZDIKA-Label": "Ru2S1GvozdikaIcon",
+    "RU_2S3_AKACIYA-Label": "Ru2S3AkaciyaIcon",
+    "RU_2S41_DROK-Label": "Ru2S41DrokIcon",
+    "RU_A222-Label": "RuA222Icon",
+    "RU_AGS_17-Label": "RuAgs17Icon",
+    "RU_AGS_30-Label": "RuAgs30Icon",
+    "RU_AGS_40-Label": "RuAgs40Icon",
+    "RU_AGS_AK-Label": "RuAgsAkIcon",
+    "RU_AN_72P-Label": "RuAn72PIcon",
+    "RU_BARBARIS_57MM-Label": "RuBarbaris57MmIcon",
+    "RU_BLACK_BERET-Label": "RuBlackBeretIcon",
+    "RU_BMD2_CMD-Label": "RuBmd2CmdIcon",
+    "RU_BMD2_KONKURS-Label": "RuBmd2KonkursIcon",
+    "RU_BMD2_KORNET-Label": "RuBmd2KornetIcon",
+    "RU_BMD4_CMD-Label": "RuBmd4CmdIcon",
+    "RU_BMD_2-Label": "RuBmd2Icon",
+    "RU_BMD_4-Label": "RuBmd4Icon",
+    "RU_BMO1-Label": "RuBmo1Icon",
+    "RU_BMO_T-Label": "RuBmoTIcon",
+    "RU_BMP1-Label": "RuBmp1Icon",
+    "RU_BMP1_2A72-Label": "RuBmp12A72Icon",
+    "RU_BMP1_KONKURS-Label": "RuBmp1KonkursIcon",
+    "RU_BMP2-Label": "RuBmp2Icon",
+    "RU_BMP2_KONKURS-Label": "RuBmp2KonkursIcon",
+    "RU_BMP2_KORNET-Label": "RuBmp2KornetIcon",
+    "RU_BMP3-Label": "RuBmp3Icon",
+    "RU_BMP3F-Label": "RuBmp3FIcon",
+    "RU_BMP3_EPOKHA-Label": "RuBmp3EpokhaIcon",
+    "RU_BMPT-Label": "RuBmptIcon",
+    "RU_BMP_KHRIZANTEMA-Label": "RuBmpKhrizantemaIcon",
+    "RU_BMP_KORNET-Label": "RuBmpKornetIcon",
+    "RU_BM_21-Label": "RuBm21Icon",
+    "RU_BM_30-Label": "RuBm30Icon",
+    "RU_BPM_STRELA-Label": "RuBpmStrelaIcon",
+    "RU_BRDM2-Label": "RuBrdm2Icon",
+    "RU_BRDM2_KORNET-Label": "RuBrdm2KornetIcon",
+    "RU_BRDM3-Label": "RuBrdm3Icon",
+    "RU_BRDM_KONKURS-Label": "RuBrdmKonkursIcon",
+    "RU_BRM_1K-Label": "RuBrm1KIcon",
+    "RU_BRM_1K_OBR21-Label": "RuBrm1KObr21Icon",
+    "RU_BRM_3K-Label": "RuBrm3KIcon",
+    "RU_BRM_3K_57-Label": "RuBrm3K57Icon",
+    "RU_BT3F-Label": "RuBt3FIcon",
+    "RU_BTO-Label": "RuBtoIcon",
+    "RU_BTR80-Label": "RuBtr80Icon",
+    "RU_BTR82-Label": "RuBtr82Icon",
+    "RU_BTR82_AT-Label": "RuBtr82AtIcon",
+    "RU_BTR90-Label": "RuBtr90Icon",
+    "RU_BTR90_100MM-Label": "RuBtr90100MmIcon",
+    "RU_BTR90_KORNET-Label": "RuBtr90KornetIcon",
+    "RU_BTR97_KORD-Label": "RuBtr97KordIcon",
+    "RU_BTRD-1-Label": "RuBtrd1Icon",
+    "RU_BTRD-Label": "RuBtrdIcon",
+    "RU_BTRD_KORD-Label": "RuBtrdKordIcon",
+    "RU_BTRD_ROBOT-Label": "RuBtrdRobotIcon",
+    "RU_BTRD_SKREZHET-Label": "RuBtrdSkrezhetIcon",
+    "RU_BTRD_SKREZHET_IGLA-Label": "RuBtrdSkrezhetIglaIcon",
+    "RU_BTR_MDM-Label": "RuBtrMdmIcon",
+    "RU_BTR_MDM_ZU23-Label": "RuBtrMdmZu23Icon",
+    "RU_BTR_MDM_ZU23_IGLA-Label": "RuBtrMdmZu23IglaIcon",
+    "RU_BUK_M2-Label": "RuBukM2Icon",
+    "RU_BUK_M3-Label": "RuBukM3Icon",
+    "RU_BUMERANG_KORD-Label": "RuBumerangKordIcon",
+    "RU_CHABORZ_M6-Label": "RuChaborzM6Icon",
+    "RU_DERIVACIYA_AA-Label": "RuDerivaciyaAaIcon",
+    "RU_DERIVACIYA_SOSNA-Label": "RuDerivaciyaSosnaIcon",
+    "RU_DIVERSANTI-Label": "RuDiversantiIcon",
+    "RU_DIVERSANTI_V1-Label": "RuDiversantiV1Icon",
+    "RU_DIVERSANTI_V2-Label": "RuDiversantiV2Icon",
+    "RU_DT30-Label": "RuDt30Icon",
+    "RU_FAGOT-Label": "RuFagotIcon",
+    "RU_FLAMETHROWER-Label": "RuFlamethrowerIcon",
+    "RU_FORPOST-Label": "RuForpostIcon",
+    "RU_FSB_SNIPER-Label": "RuFsbSniperIcon",
+    "RU_GAZ_GIBKA-Label": "RuGazGibkaIcon",
+    "RU_GAZ_KORNET-Label": "RuGazKornetIcon",
+    "RU_GAZ_SBRM-Label": "RuGazSbrmIcon",
+    "RU_GAZ_TIGR-Label": "RuGazTigrIcon",
+    "RU_GIAZINT-Label": "RuGiazintIcon",
+    "RU_GORNOSTRELKI-Label": "RuGornostrelkiIcon",
+    "RU_GV_MOTOSTRELKI-Label": "RuGvMotostrelkiIcon",
+    "RU_Giacint-Label": "RuGiacintIcon",
+    "RU_HMG_KORD-Label": "RuHmgKordIcon",
+    "RU_IGLA-Label": "RuIglaIcon",
+    "RU_IGLA_AK-Label": "RuIglaAkIcon",
+    "RU_IL76-Label": "RuIl76Icon",
+    "RU_INFORMERS-Label": "RuInformersIcon",
+    "RU_INGENERISTURM-Label": "RuIngeneristurmIcon",
+    "RU_ISKANDER_K-Label": "RuIskanderKIcon",
+    "RU_K16_BUMERANG-Label": "RuK16BumerangIcon",
+    "RU_KA226-Label": "RuKa226Icon",
+    "RU_KA29-Label": "RuKa29Icon",
+    "RU_KA50-Label": "RuKa50Icon",
+    "RU_KA52-Label": "RuKa52Icon",
+    "RU_KA52K-Label": "RuKa52KIcon",
+    "RU_KA60-Label": "RuKa60Icon",
+    "RU_KAMAZ_43501-Label": "RuKamaz43501Icon",
+    "RU_KAMAZ_6560-Label": "RuKamaz6560Icon",
+    "RU_KA_50-Label": "RuKa504B577BIcon",
+    "RU_KONKURS-Label": "RuKonkursIcon",
+    "RU_KONKURS_M-Label": "RuKonkursMIcon",
+    "RU_KORD_METIS-Label": "RuKordMetisIcon",
+    "RU_KORNET-Label": "RuKornetIcon",
+    "RU_KORNET_D1-Label": "RuKornetD1Icon",
+    "RU_KORNET_D1_X8-Label": "RuKornetD1X8Icon",
+    "RU_KORSAR-Label": "RuKorsarIcon",
+    "RU_KURGANETS-Label": "RuKurganetsIcon",
+    "RU_KURGANETS_KORD-Label": "RuKurganetsKordIcon",
+    "RU_KURGANETS_LSHO-Label": "RuKurganetsLshoIcon",
+    "RU_Kama-Label": "RuKamaIcon",
+    "RU_Koalitsiya-Label": "RuKoalitsiyaIcon",
+    "RU_MACHINA_S-Label": "RuMachinaSIcon",
+    "RU_MAGNOLIA-Label": "RuMagnoliaIcon",
+    "RU_MALKA-Label": "RuMalkaIcon",
+    "RU_MASHINA_S_MRU-Label": "RuMashinaSMruIcon",
+    "RU_METIS-1-Label": "RuMetis1Icon",
+    "RU_METIS-Label": "RuMetisIcon",
+    "RU_METIS_AK-Label": "RuMetisAkIcon",
+    "RU_MI24-Label": "RuMi24Icon",
+    "RU_MI24_K-Label": "RuMi24KIcon",
+    "RU_MI24_P-Label": "RuMi24PIcon",
+    "RU_MI24_PN-Label": "RuMi24PnIcon",
+    "RU_MI24_V-Label": "RuMi24VIcon",
+    "RU_MI24_VP-Label": "RuMi24VpIcon",
+    "RU_MI26-Label": "RuMi26Icon",
+    "RU_MI28N-Label": "RuMi28NIcon",
+    "RU_MI28NM-Label": "RuMi28NmIcon",
+    "RU_MI35M-Label": "RuMi35MIcon",
+    "RU_MI38T-Label": "RuMi38TIcon",
+    "RU_MI8_AMTSH-Label": "RuMi8AmtshIcon",
+    "RU_MI8_AMTSH_VN-Label": "RuMi8AmtshVnIcon",
+    "RU_MI8_CARGO-Label": "RuMi8CargoIcon",
+    "RU_MI8_MTV2-Label": "RuMi8Mtv2Icon",
+    "RU_MI8_MTV5-Label": "RuMi8Mtv5Icon",
+    "RU_MIG29-Label": "RuMig29Icon",
+    "RU_MIG31-Label": "RuMig31Icon",
+    "RU_MORSKAYA_PEHOTA-Label": "RuMorskayaPehotaIcon",
+    "RU_MORSKAYA_RAZVEDKA-Label": "RuMorskayaRazvedkaIcon",
+    "RU_MOTOSTRELKI-Label": "RuMotostrelkiIcon",
+    "RU_MOTOSTRELKI_BMP-Label": "RuMotostrelkiBmpIcon",
+    "RU_MSTA-Label": "RuMstaIcon",
+    "RU_MTLB-Label": "RuMtlbIcon",
+    "RU_MTLB_2A72-Label": "RuMtlb2A72Icon",
+    "RU_MTLB_30MM-Label": "RuMtlb30MmIcon",
+    "RU_MTLB_DEVA-Label": "RuMtlbDevaIcon",
+    "RU_MTLB_DILEMA-Label": "RuMtlbDilemaIcon",
+    "RU_MTLB_GSCH30_IGLA-Label": "RuMtlbGsch30IglaIcon",
+    "RU_MTLB_KPVT-Label": "RuMtlbKpvtIcon",
+    "RU_MTLB_LUCHNIK-Label": "RuMtlbLuchnikIcon",
+    "RU_MTLB_MORTAR-Label": "RuMtlbMortarIcon",
+    "RU_MTLB_SOSNA-Label": "RuMtlbSosnaIcon",
+    "RU_MTLB_ZU-Label": "RuMtlbZuIcon",
+    "RU_MTLB_ZU_23_2-Label": "RuMtlbZu232Icon",
+    "RU_MTSM-Label": "RuMtsmIcon",
+    "RU_Marksmen-Label": "RuMarksmenIcon",
+    "RU_NAPARNIK-Label": "RuNaparnikIcon",
+    "RU_NONA_S-Label": "RuNonaSIcon",
+    "RU_NONA_SVK-Label": "RuNonaSvkIcon",
+    "RU_NSV_PRG29-Label": "RuNsvPrg29Icon",
+    "RU_ORION-Label": "RuOrionIcon",
+    "RU_OSA_AKM-Label": "RuOsaAkmIcon",
+    "RU_PANTSIR-Label": "RuPantsirIcon",
+    "RU_PATSIR_M2DT-Label": "RuPatsirM2DtIcon",
+    "RU_PDSS-Label": "RuPdssIcon",
+    "RU_PILOT-Label": "RuPilotIcon",
+    "RU_PKP-Label": "RuPkpIcon",
+    "RU_POGRANICHNIKI-Label": "RuPogranichnikiIcon",
+    "RU_PRP4-Label": "RuPrp4Icon",
+    "RU_PRP5-Label": "RuPrp5Icon",
+    "RU_PRP_5G-Label": "RuPrp5GIcon",
+    "RU_PT76-Label": "RuPt76Icon",
+    "RU_PT76_2A72-Label": "RuPt762A72Icon",
+    "RU_PT76_AU220-Label": "RuPt76Au220Icon",
+    "RU_PTS4-Label": "RuPts4Icon",
+    "RU_Pantsir_SA-Label": "RuPantsirSaIcon",
+    "RU_REOSTAT-Label": "RuReostatIcon",
+    "RU_REOSTAT_UPGRADED-Label": "RuReostatUpgradedIcon",
+    "RU_RESERVIST-Label": "RuReservistIcon",
+    "RU_ROSGVARDIA-Label": "RuRosgvardiaIcon",
+    "RU_RPG29-Label": "RuRpg29Icon",
+    "RU_RPG29_TPD-Label": "RuRpg29TpdIcon",
+    "RU_Razvedka-Label": "RuRazvedkaIcon",
+    "RU_S300-Label": "RuS300Icon",
+    "RU_S300F-Label": "RuS300FIcon",
+    "RU_S300V-Label": "RuS300VIcon",
+    "RU_S350-Label": "RuS350Icon",
+    "RU_S400-Label": "RuS400Icon",
+    "RU_SAPERI-Label": "RuSaperiIcon",
+    "RU_SARMAT_2-Label": "RuSarmat2Icon",
+    "RU_SARMAT_2_AGS-Label": "RuSarmat2AgsIcon",
+    "RU_SARMAT_2_GSHG-Label": "RuSarmat2GshgIcon",
+    "RU_SARMAT_2_METIS-Label": "RuSarmat2MetisIcon",
+    "RU_SHILKA-Label": "RuShilkaIcon",
+    "RU_SNAIPERY_ASVK-Label": "RuSnaiperyAsvkIcon",
+    "RU_SNAIPERY_SV98-Label": "RuSnaiperySv98Icon",
+    "RU_SPECNAZ_ALPHA-Label": "RuSpecnazAlphaIcon",
+    "RU_SPECNAZ_GRU-Label": "RuSpecnazGruIcon",
+    "RU_SPECNAZ_VDV-Label": "RuSpecnazVdvIcon",
+    "RU_SPECNAZ_VDV_CQC-Label": "RuSpecnazVdvCqcIcon",
+    "RU_SPECNAZ_VMF-Label": "RuSpecnazVmfIcon",
+    "RU_SPECNAZ_VYMPEL-Label": "RuSpecnazVympelIcon",
+    "RU_SPEСNAZ_VMF_ASVK-Label": "RuSpecnazVmfAsvkIcon",
+    "RU_SPG9-Label": "RuSpg9Icon",
+    "RU_SPRUT_SD-Label": "RuSprutSdIcon",
+    "RU_SPRUT_SDM-Label": "RuSprutSdmIcon",
+    "RU_SSO-Label": "RuSsoIcon",
+    "RU_SSO_CQC-Label": "RuSsoCqcIcon",
+    "RU_STRELA10M-Label": "RuStrela10MIcon",
+    "RU_STURMOVIKI-Label": "RuSturmovikiIcon",
+    "RU_STURM_S-Label": "RuSturmSIcon",
+    "RU_SU24-Label": "RuSu24Icon",
+    "RU_SU24M2-Label": "RuSu24M2Icon",
+    "RU_SU25-Label": "RuSu25Icon",
+    "RU_SU25SM-Label": "RuSu25SmIcon",
+    "RU_SU27SM-Label": "RuSu27SmIcon",
+    "RU_SU30SM-Label": "RuSu30SmIcon",
+    "RU_SU33-Label": "RuSu33Icon",
+    "RU_SU34-Label": "RuSu34Icon",
+    "RU_SU35S-Label": "RuSu35SIcon",
+    "RU_SU35_S-Label": "RuSu35S4Df2B3Icon",
+    "RU_SU57-Label": "RuSu57Icon",
+    "RU_T14-Label": "RuT14Icon",
+    "RU_T15-Label": "RuT15Icon",
+    "RU_T72B-Label": "RuT72BIcon",
+    "RU_T72B3-Label": "RuT72B3Icon",
+    "RU_T80_BVM-Label": "RuT80BvmIcon",
+    "RU_T90A-Label": "RuT90AIcon",
+    "RU_T90A_CMD-Label": "RuT90ACmdIcon",
+    "RU_T90M-Label": "RuT90MIcon",
+    "RU_T90M_Recon-Label": "RuT90MReconIcon",
+    "RU_TANK_CREW-Label": "RuTankCrewIcon",
+    "RU_TOCHKA-Label": "RuTochkaIcon",
+    "RU_TOR-Label": "RuTorIcon",
+    "RU_TOROS-Label": "RuTorosIcon",
+    "RU_TOROS_RAPIRA-Label": "RuTorosRapiraIcon",
+    "RU_TOROS_S60-Label": "RuTorosS60Icon",
+    "RU_TOR_M2DT-Label": "RuTorM2DtIcon",
+    "RU_TOS-Label": "RuTosIcon",
+    "RU_TOSOCHKA-Label": "RuTosochkaIcon",
+    "RU_TU160-Label": "RuTu160Icon",
+    "RU_TU160_NUKE-Label": "RuTu160NukeIcon",
+    "RU_TU22M3-Label": "RuTu22M3Icon",
+    "RU_TU95MS-Label": "RuTu95MsIcon",
+    "RU_TUNGUSKA-Label": "RuTunguskaIcon",
+    "RU_TUNGUSKA_PANTSIR-Label": "RuTunguskaPantsirIcon",
+    "RU_TYPHOON_K-Label": "RuTyphoonKIcon",
+    "RU_TYPHOON_VDV_KORD-Label": "RuTyphoonVdvKordIcon",
+    "RU_Tyulpan-Label": "RuTyulpanIcon",
+    "RU_UAZ-Label": "RuUazIcon",
+    "RU_UAZ_FAGOT_M-Label": "RuUazFagotMIcon",
+    "RU_UAZ_SPG9-Label": "RuUazSpg9Icon",
+    "RU_UR77-Label": "RuUr77Icon",
+    "RU_URAGAN_1M-Label": "RuUragan1MIcon",
+    "RU_URAL_4320-Label": "RuUral4320Icon",
+    "RU_URAL_5323-Label": "RuUral5323Icon",
+    "RU_URAL_ZU-Label": "RuUralZuIcon",
+    "RU_URAL_ZU_IGLA-Label": "RuUralZuIglaIcon",
+    "RU_URAL_ZU_S60-Label": "RuUralZuS60Icon",
+    "RU_VDV_ASAULT-Label": "RuVdvAsaultIcon",
+    "RU_VDV_METIS_PKP-Label": "RuVdvMetisPkpIcon",
+    "RU_VDV_PARA-Label": "RuVdvParaIcon",
+    "RU_VDV_PKPM-Label": "RuVdvPkpmIcon",
+    "RU_VDV_RAZVEDKA-Label": "RuVdvRazvedkaIcon",
+    "RU_VDV_SNIPER-Label": "RuVdvSniperIcon",
+    "RU_VDV_SNIPER_DVL10-Label": "RuVdvSniperDvl10Icon",
+    "RU_VDV_SNIPER_T5000-Label": "RuVdvSniperT5000Icon",
+    "RU_VDV_TBG-Label": "RuVdvTbgIcon",
+    "RU_VENA-Label": "RuVenaIcon",
+    "RU_VERBA-Label": "RuVerbaIcon",
+    "RU_YAK130-Label": "RuYak130Icon",
+    "RU_YAK38-Label": "RuYak38Icon",
+    "RU_ZSU_23_4-Label": "RuZsu234Icon",
+    "RU_ZSU_23_4_IGLA-Label": "RuZsu234IglaIcon",
+    "RU_ZSU_23_4_NO_RADAR-Label": "RuZsu234NoRadarIcon",
+    "RU_ZUBR-Label": "RuZubrIcon",
+    "RU_Т25-Label": "RuT25Icon",
+    "RU_Т62М-Label": "RuT62MIcon",
+    "US_A10-Label": "UsA10Icon",
+    "US_AAVP-Label": "UsAavpIcon",
+    "US_ABRAMS-Label": "UsAbramsIcon",
+    "US_AC130_GUNSHIP-Label": "UsAc130GunshipIcon",
+    "US_ACV-Label": "UsAcvIcon",
+    "US_ACV_BUSHMASTER-Label": "UsAcvBushmasterIcon",
+    "US_AH6-Label": "UsAh6Icon",
+    "US_AH64-Label": "UsAh64Icon",
+    "US_AH64_APACHE-Label": "UsAh64ApacheIcon",
+    "US_AH64_LONGBOW-Label": "UsAh64LongbowIcon",
+    "US_AH_1W-Label": "UsAh1WIcon",
+    "US_AH_1Z-Label": "UsAh1ZIcon",
+    "US_AIRBORNE-Label": "UsAirborneIcon",
+    "US_AIRBORNE_RECCE-Label": "UsAirborneRecceIcon",
+    "US_AIRBORNE_RECCE_M107-Label": "UsAirborneRecceM107Icon",
+    "US_AIRBORNE_SAPPERS-Label": "UsAirborneSappersIcon",
+    "US_ALREIGHT_BURK-Label": "UsAlreightBurkIcon",
+    "US_AMPV-Label": "UsAmpvIcon",
+    "US_AMPV_BUSHMASTER-Label": "UsAmpvBushmasterIcon",
+    "US_AMPV_MC-Label": "UsAmpvMcIcon",
+    "US_ARMY_SNIPERS-Label": "UsArmySnipersIcon",
+    "US_ARMY_SNIPERS_M107-Label": "UsArmySnipersM107Icon",
+    "US_ASSAULT_ENGINEERS-Label": "UsAssaultEngineersIcon",
+    "US_AV8B _Harrier_2-Label": "UsAv8BHarrier2Icon",
+    "US_AV8B_NA-Label": "UsAv8BNaIcon",
+    "US_AV8B_PLUS-Label": "UsAv8BPlusIcon",
+    "US_B1B-Label": "UsB1BIcon",
+    "US_B1_NUKE-Label": "UsB1NukeIcon",
+    "US_B2-Label": "UsB2Icon",
+    "US_B2_NUKE-Label": "UsB2NukeIcon",
+    "US_B52-Label": "UsB52Icon",
+    "US_BOOKER-Label": "UsBookerIcon",
+    "US_BOOKER_50MM-Label": "UsBooker50MmIcon",
+    "US_BRADLEY_A2-Label": "UsBradleyA2Icon",
+    "US_BRADLEY_A3-Label": "UsBradleyA3Icon",
+    "US_BRADLEY_FIST-1-Label": "UsBradleyFist1Icon",
+    "US_BRADLEY_FIST-2-Label": "UsBradleyFist2Icon",
+    "US_BRADLEY_FIST-Label": "UsBradleyFistIcon",
+    "US_BRADLEY_LINEBACKER-1-Label": "UsBradleyLinebacker1Icon",
+    "US_BRADLEY_LINEBACKER-Label": "UsBradleyLinebackerIcon",
+    "US_BRUTUS-Label": "UsBrutusIcon",
+    "US_C130-Label": "UsC130Icon",
+    "US_C17-Label": "UsC17Icon",
+    "US_CAAT_JAVELIN-Label": "UsCaatJavelinIcon",
+    "US_CAAT_TOW-Label": "UsCaatTowIcon",
+    "US_CATFAE-Label": "UsCatfaeIcon",
+    "US_CAVALRY_SCOUTS-Label": "UsCavalryScoutsIcon",
+    "US_CAV_AA-Label": "UsCavAaIcon",
+    "US_CAV_RIFLEMEN-Label": "UsCavRiflemenIcon",
+    "US_CH47-Label": "UsCh47Icon",
+    "US_CH53-Label": "UsCh53Icon",
+    "US_CH53K-Label": "UsCh53KIcon",
+    "US_CHINOOK-Label": "UsChinookIcon",
+    "US_COMBAT_ENGINEERS-Label": "UsCombatEngineersIcon",
+    "US_CRAM-Label": "UsCramIcon",
+    "US_DELTA_FORCE-Label": "UsDeltaForceIcon",
+    "US_DELTA_FORCE_LR-Label": "UsDeltaForceLrIcon",
+    "US_DRAGON-Label": "UsDragonIcon",
+    "US_E6-Label": "UsE6Icon",
+    "US_EA6B-Label": "UsEa6BIcon",
+    "US_ENGINEERS-Label": "UsEngineersIcon",
+    "US_F117-Label": "UsF117Icon",
+    "US_F14D-Label": "UsF14DIcon",
+    "US_F15C-Label": "UsF15CIcon",
+    "US_F15E-Label": "UsF15EIcon",
+    "US_F16CJ-Label": "UsF16CjIcon",
+    "US_F16_BLOCK52-Label": "UsF16Block52Icon",
+    "US_F16_BLOCK70-Label": "UsF16Block70Icon",
+    "US_F22-Label": "UsF22Icon",
+    "US_F35-Label": "UsF35Icon",
+    "US_FA18C-Label": "UsFa18CIcon",
+    "US_FA18D-Label": "UsFa18DIcon",
+    "US_FA18_F-Label": "UsFa18FIcon",
+    "US_FIRE_TEAM-Label": "UsFireTeamIcon",
+    "US_FORCE_RECON-Label": "UsForceReconIcon",
+    "US_GREEN_BERETS-Label": "UsGreenBeretsIcon",
+    "US_HEMTT-Label": "UsHemttIcon",
+    "US_HIMARS-Label": "UsHimarsIcon",
+    "US_HUMVEE-Label": "UsHumveeIcon",
+    "US_HUMVEE_AVENGER-Label": "UsHumveeAvengerIcon",
+    "US_HUMVEE_GMV-Label": "UsHumveeGmvIcon",
+    "US_HUMVEE_HAWKEYE-Label": "UsHumveeHawkeyeIcon",
+    "US_HUMVEE_LRAS3-Label": "UsHumveeLras3Icon",
+    "US_HUMVEE_PATROL-Label": "UsHumveePatrolIcon",
+    "US_HUMVEE_TOW-Label": "UsHumveeTowIcon",
+    "US_ICV_DRAGON-Label": "UsIcvDragonIcon",
+    "US_IFAV_AGL-Label": "UsIfavAglIcon",
+    "US_IFAV_M2-Label": "UsIfavM2Icon",
+    "US_IFAV_TOW-Label": "UsIfavTowIcon",
+    "US_JAVELIN-Label": "UsJavelinIcon",
+    "US_JLTV-Label": "UsJltvIcon",
+    "US_JLTV_FSV-Label": "UsJltvFsvIcon",
+    "US_JLTV_MADIS-Label": "UsJltvMadisIcon",
+    "US_JLTV_RV-Label": "UsJltvRvIcon",
+    "US_JLTV_TOW-Label": "UsJltvTowIcon",
+    "US_KNIGHTHAWK-Label": "UsKnighthawkIcon",
+    "US_LAV25-Label": "UsLav25Icon",
+    "US_LAV_AD-Label": "UsLavAdIcon",
+    "US_LAV_AT-Label": "UsLavAtIcon",
+    "US_LAV_L-Label": "UsLavLIcon",
+    "US_LAV_M-Label": "UsLavMIcon",
+    "US_LAV_M_DRAGONFIRE-Label": "UsLavMDragonfireIcon",
+    "US_LCAC-Label": "UsLcacIcon",
+    "US_LHA_SHIP-Label": "UsLhaShipIcon",
+    "US_LMTV-Label": "UsLmtvIcon",
+    "US_LMTV_PIG-Label": "UsLmtvPigIcon",
+    "US_LSV-Label": "UsLsvIcon",
+    "US_LVSR-Label": "UsLvsrIcon",
+    "US_M106A3-Label": "UsM106A3Icon",
+    "US_M1075A1_PLS-Label": "UsM1075A1PlsIcon",
+    "US_M109_IRON_THUNDER-Label": "UsM109IronThunderIcon",
+    "US_M109_PALADIN-Label": "UsM109PaladinIcon",
+    "US_M1117-Label": "UsM1117Icon",
+    "US_M1117_AGL_M2-Label": "UsM1117AglM2Icon",
+    "US_M1117_AK-Label": "UsM1117AkIcon",
+    "US_M1120A4_HEMMT-Label": "UsM1120A4HemmtIcon",
+    "US_M113A3-Label": "UsM113A3Icon",
+    "US_M1150-Label": "UsM1150Icon",
+    "US_M1200-Label": "UsM1200Icon",
+    "US_M1288GMV-Label": "UsM1288GmvIcon",
+    "US_M1288_GMV-Label": "UsM1288Gmv5D8910Icon",
+    "US_M1297-Label": "UsM1297Icon",
+    "US_M1A1_FEP-Label": "UsM1A1FepIcon",
+    "US_M1A1_HC-Label": "UsM1A1HcIcon",
+    "US_M1A2-Label": "UsM1A2Icon",
+    "US_M1A2_SEP-Label": "UsM1A2SepIcon",
+    "US_M1A2_SEPV2-Label": "UsM1A2Sepv2Icon",
+    "US_M1A2_SEPV3-Label": "UsM1A2Sepv3Icon",
+    "US_M1A2_TUA-Label": "UsM1A2TuaIcon",
+    "US_M2-Label": "UsM2Icon",
+    "US_M240L_TPD-Label": "UsM240LTpdIcon",
+    "US_M240_JAVELIN-Label": "UsM240JavelinIcon",
+    "US_M270A1-Label": "UsM270A1Icon",
+    "US_M270A2-Label": "UsM270A2Icon",
+    "US_M2A2_ESV-Label": "UsM2A2EsvIcon",
+    "US_M3A2_CFV-Label": "UsM3A2CfvIcon",
+    "US_M3A3_CFV-Label": "UsM3A3CfvIcon",
+    "US_M3A3_ESV-Label": "UsM3A3EsvIcon",
+    "US_M548A3-Label": "UsM548A3Icon",
+    "US_M551A1-Label": "UsM551A1Icon",
+    "US_M60-Label": "UsM60Icon",
+    "US_M60_CEV-Label": "UsM60CevIcon",
+    "US_M8AGS-Label": "UsM8AgsIcon",
+    "US_M901A3-Label": "UsM901A3Icon",
+    "US_M981_FIST-Label": "UsM981FistIcon",
+    "US_M985-Label": "UsM985Icon",
+    "US_MADIS-Label": "UsMadisIcon",
+    "US_MARINES-Label": "UsMarinesIcon",
+    "US_MARINE_RAIDERS-Label": "UsMarineRaidersIcon",
+    "US_MARINE_SRAW-Label": "UsMarineSrawIcon",
+    "US_MATV-Label": "UsMatvIcon",
+    "US_MECH_AA-Label": "UsMechAaIcon",
+    "US_MECH_MMG-Label": "UsMechMmgIcon",
+    "US_MECH_RIFLEMEN-Label": "UsMechRiflemenIcon",
+    "US_MEH_DRAGON-Label": "UsMehDragonIcon",
+    "US_MH47_SOAR-Label": "UsMh47SoarIcon",
+    "US_MH6-Label": "UsMh6Icon",
+    "US_MH60-Label": "UsMh60Icon",
+    "US_MH60M_DAP-Label": "UsMh60MDapIcon",
+    "US_MH60M_SOAR-Label": "UsMh60MSoarIcon",
+    "US_MH60X-Label": "UsMh60XIcon",
+    "US_MICLIC-Label": "UsMiclicIcon",
+    "US_MK19-Label": "UsMk19Icon",
+    "US_MK47-Label": "UsMk47Icon",
+    "US_MML-Label": "UsMmlIcon",
+    "US_MQ4C_TRITON-Label": "UsMq4CTritonIcon",
+    "US_MQ4_GLOBAL_HAWK-Label": "UsMq4GlobalHawkIcon",
+    "US_MQ_8-Label": "UsMq8Icon",
+    "US_MQ_9-Label": "UsMq9Icon",
+    "US_MTV-Label": "UsMtvIcon",
+    "US_MTVR-Label": "UsMtvrIcon",
+    "US_MV22-Label": "UsMv22Icon",
+    "US_NAVY_SEALS-Label": "UsNavySealsIcon",
+    "US_NEMESIS-Label": "UsNemesisIcon",
+    "US_OFFICER_EST-Label": "UsOfficerEstIcon",
+    "US_OFFICER_USMC-Label": "UsOfficerUsmcIcon",
+    "US_OH58_KIOWA-Label": "UsOh58KiowaIcon",
+    "US_PARARESCUEMEN-Label": "UsPararescuemenIcon",
+    "US_PARATROOPERS-Label": "UsParatroopersIcon",
+    "US_PARATROOPERS_BASIC-Label": "UsParatroopersBasicIcon",
+    "US_PATRIOT_MSE-Label": "UsPatriotMseIcon",
+    "US_PATRIOT_PAC2-Label": "UsPatriotPac2Icon",
+    "US_PATRIOT_PAC3-Label": "UsPatriotPac3Icon",
+    "US_PILOT-Label": "UsPilotIcon",
+    "US_PIVADS-Label": "UsPivadsIcon",
+    "US_PLS-Label": "UsPlsIcon",
+    "US_RAH66-Label": "UsRah66Icon",
+    "US_RANGER-Label": "UsRangerIcon",
+    "US_RANGERS-Label": "UsRangersIcon",
+    "US_RANGERS_CARL-Label": "UsRangersCarlIcon",
+    "US_RANGERS_CGM3-Label": "UsRangersCgm3Icon",
+    "US_RANGERS_CGM4-Label": "UsRangersCgm4Icon",
+    "US_RANGERS_CQC-Label": "UsRangersCqcIcon",
+    "US_RANGERS_M240-Label": "UsRangersM240Icon",
+    "US_RANGERS_MGL-Label": "UsRangersMglIcon",
+    "US_RANGERS_SNIPER_M107-Label": "UsRangersSniperM107Icon",
+    "US_RANGERS_SNIPER_M2010-Label": "UsRangersSniperM2010Icon",
+    "US_RANGERS_STINGER-Label": "UsRangersStingerIcon",
+    "US_RANGER_JAVELIN-Label": "UsRangerJavelinIcon",
+    "US_RANGER_RRC-Label": "UsRangerRrcIcon",
+    "US_RQ170-Label": "UsRq170Icon",
+    "US_RQ7-Label": "UsRq7Icon",
+    "US_RSOV-Label": "UsRsovIcon",
+    "US_SCOUTS-Label": "UsScoutsIcon",
+    "US_SCOUT_SNIPERS-Label": "UsScoutSnipersIcon",
+    "US_SCOUT_SNIPERS_M107-Label": "UsScoutSnipersM107Icon",
+    "US_SEAHAWK-Label": "UsSeahawkIcon",
+    "US_SEARAM-Label": "UsSearamIcon",
+    "US_SHERIDAN-Label": "UsSheridanIcon",
+    "US_SLAMRAAM-Label": "UsSlamraamIcon",
+    "US_SMAW_TEAM-Label": "UsSmawTeamIcon",
+    "US_SNIPER-Label": "UsSniperIcon",
+    "US_STINGER-Label": "UsStingerIcon",
+    "US_STINGER_F-Label": "UsStingerFIcon",
+    "US_STINGER_J-Label": "UsStingerJIcon",
+    "US_STRYKER_ATGM-Label": "UsStrykerAtgmIcon",
+    "US_STRYKER_ESV-Label": "UsStrykerEsvIcon",
+    "US_STRYKER_ICV-Label": "UsStrykerIcvIcon",
+    "US_STRYKER_MC-Label": "UsStrykerMcIcon",
+    "US_STRYKER_MGS-Label": "UsStrykerMgsIcon",
+    "US_STRYKER_MSI-Label": "UsStrykerMsiIcon",
+    "US_STRYKER_RV-Label": "UsStrykerRvIcon",
+    "US_STRYKER_RV_BUSHMASTER-Label": "UsStrykerRvBushmasterIcon",
+    "US_STRYKER_SHORAD-Label": "UsStrykerShoradIcon",
+    "US_STT-Label": "UsSttIcon",
+    "US_STYKER_SPH-Label": "UsStykerSphIcon",
+    "US_THAAD-Label": "UsThaadIcon",
+    "US_TOMAHAWK_STRIKE-Label": "UsTomahawkStrikeIcon",
+    "US_TOW2-Label": "UsTow2Icon",
+    "US_UH1Y_VENOM-Label": "UsUh1YVenomIcon",
+    "US_UH60-Label": "UsUh60Icon",
+    "US_UH60M-Label": "UsUh60MIcon",
+    "US_USMC_RESERVE-Label": "UsUsmcReserveIcon",
+    "VIP-Label": "VipIcon",
+    "WOMAN_SNIPER-Label": "WomanSniperIcon",
+    "ZMB_ARMORED-Label": "ZmbArmoredIcon",
+    "ZMB_BOOMER-Label": "ZmbBoomerIcon",
+    "ZMB_CIVILIANS-Label": "ZmbCiviliansIcon",
+    "ZMB_POLICE-Label": "ZmbPoliceIcon",
+    "ZMB_RUNNER-Label": "ZmbRunnerIcon",
+    "ZMB_SMOKER-Label": "ZmbSmokerIcon",
+    "ZMB_SPITTER-Label": "ZmbSpitterIcon",
+    "ZMB_SUV-Label": "ZmbSuvIcon",
+    "ZMB_SWARM": "ZmbSwarmIcon",
+    "ZMB_THROWER-Label": "ZmbThrowerIcon",
+    "ZMB_WALKER-Label": "ZmbWalkerIcon",
+    "outline/DLC2_GMG-label": "OutlineDlc2GmgIcon",
+    "supply-Label": "SupplyIcon",
+    "ammo/AMMO_40MM_GRENADE": "Ammo40MmGrenadeIcon",
+    "ammo/AMMO_AGM86": "AmmoAgm86Icon",
+    "ammo/AMMO_AIM120_ER": "AmmoAim120ErIcon",
+    "ammo/AMMO_AIM9M": "AmmoAim9MIcon",
+    "ammo/AMMO_AMRAAM": "AmmoAmraamIcon",
+    "ammo/AMMO_APKWS": "AmmoApkwsIcon",
+    "ammo/AMMO_AT4": "AmmoAt4Icon",
+    "ammo/AMMO_AT4_TANDEM": "AmmoAt4TandemIcon",
+    "ammo/AMMO_ATAKA": "AmmoAtakaIcon",
+    "ammo/AMMO_ATCAMS": "AmmoAtcamsIcon",
+    "ammo/AMMO_AUTOCANNON_AP": "AmmoAutocannonApIcon",
+    "ammo/AMMO_AUTOCANNON_HE": "AmmoAutocannonHeIcon",
+    "ammo/AMMO_BUK_M2": "AmmoBukM2Icon",
+    "ammo/AMMO_BUK_M3": "AmmoBukM3Icon",
+    "ammo/AMMO_BULAT": "AmmoBulatIcon",
+    "ammo/AMMO_BULLET_LONG": "AmmoBulletLongIcon",
+    "ammo/AMMO_BULLET_SHORT": "AmmoBulletShortIcon",
+    "ammo/AMMO_BULLET_SNIPER": "AmmoBulletSniperIcon",
+    "ammo/AMMO_BUR": "AmmoBurIcon",
+    "ammo/AMMO_CATFAE": "AmmoCatfaeIcon",
+    "ammo/AMMO_CG_M3": "AmmoCgM3Icon",
+    "ammo/AMMO_CG_M4": "AmmoCgM4Icon",
+    "ammo/AMMO_DRAGON3": "AmmoDragon3Icon",
+    "ammo/AMMO_FAGOT": "AmmoFagotIcon",
+    "ammo/AMMO_FLASHBANG": "AmmoFlashbangIcon",
+    "ammo/AMMO_GRAD": "AmmoGradIcon",
+    "ammo/AMMO_GRAD_LASER": "AmmoGradLaserIcon",
+    "ammo/AMMO_GRENADES": "AmmoGrenadesIcon",
+    "ammo/AMMO_GRIFFIN": "AmmoGriffinIcon",
+    "ammo/AMMO_HELLFIRE_2": "AmmoHellfire2Icon",
+    "ammo/AMMO_HELLFIRE_L": "AmmoHellfireLIcon",
+    "ammo/AMMO_HERMES_A": "AmmoHermesAIcon",
+    "ammo/AMMO_HIMARS": "AmmoHimarsIcon",
+    "ammo/AMMO_HYDRA": "AmmoHydraIcon",
+    "ammo/AMMO_ISCANDER_9M723": "AmmoIscander9M723Icon",
+    "ammo/AMMO_ISCANDER_R500": "AmmoIscanderR500Icon",
+    "ammo/AMMO_ISKANDER_K": "AmmoIskanderKIcon",
+    "ammo/AMMO_ISKANDER_M": "AmmoIskanderMIcon",
+    "ammo/AMMO_JAGM": "AmmoJagmIcon",
+    "ammo/AMMO_JAVELIN": "AmmoJavelinIcon",
+    "ammo/AMMO_KALIBR": "AmmoKalibrIcon",
+    "ammo/AMMO_KH25ML": "AmmoKh25MlIcon",
+    "ammo/AMMO_KH31": "AmmoKh31Icon",
+    "ammo/AMMO_KH35U": "AmmoKh35UIcon",
+    "ammo/AMMO_KHRIZANTEMA": "AmmoKhrizantemaIcon",
+    "ammo/AMMO_KONKURS": "AmmoKonkursIcon",
+    "ammo/AMMO_KONKURS_M": "AmmoKonkursMIcon",
+    "ammo/AMMO_KORNET": "AmmoKornetIcon",
+    "ammo/AMMO_LMUR": "AmmoLmurIcon",
+    "ammo/AMMO_M72": "AmmoM72Icon",
+    "ammo/AMMO_METIS_M": "AmmoMetisMIcon",
+    "ammo/AMMO_MICLIC": "AmmoMiclicIcon",
+    "ammo/AMMO_NONA_HE": "AmmoNonaHeIcon",
+    "ammo/AMMO_NONA_LASER": "AmmoNonaLaserIcon",
+    "ammo/AMMO_NO_WEAPON": "AmmoNoWeaponIcon",
+    "ammo/AMMO_OG_7V": "AmmoOg7VIcon",
+    "ammo/AMMO_OSA_AKM": "AmmoOsaAkmIcon",
+    "ammo/AMMO_PANCIR_S1": "AmmoPancirS1Icon",
+    "ammo/AMMO_PATRIOT_MSE": "AmmoPatriotMseIcon",
+    "ammo/AMMO_PATRIOT_PAC2": "AmmoPatriotPac2Icon",
+    "ammo/AMMO_PATRIOT_PAC3": "AmmoPatriotPac3Icon",
+    "ammo/AMMO_PG_7L": "AmmoPg7LIcon",
+    "ammo/AMMO_PG_7VR": "AmmoPg7VrIcon",
+    "ammo/AMMO_PRSM": "AmmoPrsmIcon",
+    "ammo/AMMO_PT76_AP": "AmmoPt76ApIcon",
+    "ammo/AMMO_PT76_HE": "AmmoPt76HeIcon",
+    "ammo/AMMO_R60": "AmmoR60Icon",
+    "ammo/AMMO_RPG16": "AmmoRpg16Icon",
+    "ammo/AMMO_RPG26": "AmmoRpg26Icon",
+    "ammo/AMMO_RPG27": "AmmoRpg27Icon",
+    "ammo/AMMO_RPG30": "AmmoRpg30Icon",
+    "ammo/AMMO_RPO": "AmmoRpoIcon",
+    "ammo/AMMO_RSHG_2": "AmmoRshg2Icon",
+    "ammo/AMMO_RU_ARTILLERY_122": "AmmoRuArtillery122Icon",
+    "ammo/AMMO_RU_ARTILLERY_122_LASER": "AmmoRuArtillery122LaserIcon",
+    "ammo/AMMO_RU_ARTILLERY_122_SMOKE": "AmmoRuArtillery122SmokeIcon",
+    "ammo/AMMO_RU_ARTILLERY_152_LASER": "AmmoRuArtillery152LaserIcon",
+    "ammo/AMMO_RU_ARTILLERY_152_SMOKE": "AmmoRuArtillery152SmokeIcon",
+    "ammo/AMMO_RU_ARTILLERY_152mm": "AmmoRuArtillery152MmIcon",
+    "ammo/AMMO_RU_ARTILLERY_203mm": "AmmoRuArtillery203MmIcon",
+    "ammo/AMMO_RU_BMP_100_ATGM": "AmmoRuBmp100AtgmIcon",
+    "ammo/AMMO_RU_BMP_100_HE": "AmmoRuBmp100HeIcon",
+    "ammo/AMMO_RU_MORTAR_120": "AmmoRuMortar120Icon",
+    "ammo/AMMO_RU_MORTAR_120_SMOKE": "AmmoRuMortar120SmokeIcon",
+    "ammo/AMMO_RU_MORTAR_240": "AmmoRuMortar240Icon",
+    "ammo/AMMO_RU_MORTAR_240_LASER": "AmmoRuMortar240LaserIcon",
+    "ammo/AMMO_RU_TANK_115_AP": "AmmoRuTank115ApIcon",
+    "ammo/AMMO_RU_TANK_115_ATGM": "AmmoRuTank115AtgmIcon",
+    "ammo/AMMO_RU_TANK_115_HE": "AmmoRuTank115HeIcon",
+    "ammo/AMMO_RU_TANK_115_HEAT": "AmmoRuTank115HeatIcon",
+    "ammo/AMMO_RU_TANK_125_AP": "AmmoRuTank125ApIcon",
+    "ammo/AMMO_RU_TANK_125_ATGM": "AmmoRuTank125AtgmIcon",
+    "ammo/AMMO_RU_TANK_125_HE": "AmmoRuTank125HeIcon",
+    "ammo/AMMO_RU_TANK_125_HEAT": "AmmoRuTank125HeatIcon",
+    "ammo/AMMO_S13": "AmmoS13Icon",
+    "ammo/AMMO_S24": "AmmoS24Icon",
+    "ammo/AMMO_S25": "AmmoS25Icon",
+    "ammo/AMMO_S300": "AmmoS300Icon",
+    "ammo/AMMO_S300_BIG": "AmmoS300BigIcon",
+    "ammo/AMMO_S300_SMALL": "AmmoS300SmallIcon",
+    "ammo/AMMO_S350": "AmmoS350Icon",
+    "ammo/AMMO_S350_96M": "AmmoS35096MIcon",
+    "ammo/AMMO_S5": "AmmoS5Icon",
+    "ammo/AMMO_S8": "AmmoS8Icon",
+    "ammo/AMMO_SHILLELAGH": "AmmoShillelaghIcon",
+    "ammo/AMMO_SHTURM_B": "AmmoShturmBIcon",
+    "ammo/AMMO_SIDEARM": "AmmoSidearmIcon",
+    "ammo/AMMO_SM6": "AmmoSm6Icon",
+    "ammo/AMMO_SMAW_HEAA": "AmmoSmawHeaaIcon",
+    "ammo/AMMO_SMAW_HEDP": "AmmoSmawHedpIcon",
+    "ammo/AMMO_SMERCH": "AmmoSmerchIcon",
+    "ammo/AMMO_SRAW": "AmmoSrawIcon",
+    "ammo/AMMO_STINGER": "AmmoStingerIcon",
+    "ammo/AMMO_TBG": "AmmoTbgIcon",
+    "ammo/AMMO_TBG_7L": "AmmoTbg7LIcon",
+    "ammo/AMMO_TOCHKA_U": "AmmoTochkaUIcon",
+    "ammo/AMMO_TOMAHAWK": "AmmoTomahawkIcon",
+    "ammo/AMMO_TOR": "AmmoTorIcon",
+    "ammo/AMMO_TOR_M2": "AmmoTorM2Icon",
+    "ammo/AMMO_TOR_M3": "AmmoTorM3Icon",
+    "ammo/AMMO_TOS": "AmmoTosIcon",
+    "ammo/AMMO_TOW_2A": "AmmoTow2AIcon",
+    "ammo/AMMO_TOW_2B": "AmmoTow2BIcon",
+    "ammo/AMMO_TOW_BB": "AmmoTowBbIcon",
+    "ammo/AMMO_TUNGUSKA_M1": "AmmoTunguskaM1Icon",
+    "ammo/AMMO_URAGAN": "AmmoUraganIcon",
+    "ammo/AMMO_US_ARTILLERY_105": "AmmoUsArtillery105Icon",
+    "ammo/AMMO_US_ARTILLERY_105_SMOKE": "AmmoUsArtillery105SmokeIcon",
+    "ammo/AMMO_US_ARTILLERY_155": "AmmoUsArtillery155Icon",
+    "ammo/AMMO_US_ARTILLERY_155_LASER_EXCALIBUR": "AmmoUsArtillery155LaserExcaliburIcon",
+    "ammo/AMMO_US_ARTILLERY_155_LASER_XM1155": "AmmoUsArtillery155LaserXm1155Icon",
+    "ammo/AMMO_US_ARTILLERY_155_SMOKE": "AmmoUsArtillery155SmokeIcon",
+    "ammo/AMMO_US_ARTILLERY_M712": "AmmoUsArtilleryM712Icon",
+    "ammo/AMMO_US_MORTAR_120": "AmmoUsMortar120Icon",
+    "ammo/AMMO_US_MORTAR_120_LASER": "AmmoUsMortar120LaserIcon",
+    "ammo/AMMO_US_MORTAR_120_SMOKE": "AmmoUsMortar120SmokeIcon",
+    "ammo/AMMO_US_TANK_105_AP": "AmmoUsTank105ApIcon",
+    "ammo/AMMO_US_TANK_105_HE": "AmmoUsTank105HeIcon",
+    "ammo/AMMO_US_TANK_105_HEAT": "AmmoUsTank105HeatIcon",
+    "ammo/AMMO_US_TANK_120_AP": "AmmoUsTank120ApIcon",
+    "ammo/AMMO_US_TANK_120_HE": "AmmoUsTank120HeIcon",
+    "ammo/AMMO_US_TANK_120_HEAT": "AmmoUsTank120HeatIcon",
+    "ammo/AMMO_VERBA": "AmmoVerbaIcon",
+    "ammo/AMMO_VIHR": "AmmoVihrIcon",
+    "ammo/AMMO_ZMB_ACID": "AmmoZmbAcidIcon",
+    "ammo/AMMO_ZMB_CARS": "AmmoZmbCarsIcon",
+    "ammo/AMMO_ZMB_HAND": "AmmoZmbHandIcon",
+    "ammo/AMMO_ZMB_SMOKE": "AmmoZmbSmokeIcon",
+    "ammo/AMMO_ZMB_TEETH": "AmmoZmbTeethIcon",
+    "ammo/AMMO_ZUNI": "AmmoZuniIcon",
+    "chrome/Accuracy Icon": "ChromeAccuracyIcon",
+    "chrome/Ammo Info Expansion Arrow Down": "ChromeAmmoInfoExpansionArrowDownIcon",
+    "chrome/Ammo Info Expansion Arrow Up": "ChromeAmmoInfoExpansionArrowUpIcon",
+    "chrome/Damage Icon": "ChromeDamageIcon",
+    "chrome/Deck Fill Icon": "ChromeDeckFillIcon",
+    "chrome/Deck Icon": "ChromeDeckIcon",
+    "chrome/Deck Outline Icon": "ChromeDeckOutlineIcon",
+    "chrome/On Foot Icon": "ChromeOnFootIcon",
+    "chrome/Penetration Icon": "ChromePenetrationIcon",
+    "chrome/Skin (Paint) Icon": "ChromeSkinPaintIcon",
+    "chrome/Skin Icon WIP": "ChromeSkinWipIcon",
+    "chrome/Stats Diff Down Icon": "ChromeStatsDiffDownIcon",
+    "chrome/Stats Diff Up Icon": "ChromeStatsDiffUpIcon",
+    "chrome/photocard_mode_blur": "ChromePhotocardModeBlurIcon",
+    "chrome/photocard_mode_blur_alt": "ChromePhotocardModeBlurAltIcon",
+    "chrome/photocard_mode_in": "ChromePhotocardModeInIcon",
+    "chrome/photocard_mode_out": "ChromePhotocardModeOutIcon",
+    "flags/flag": "FlagBlankIcon",
+    "flags/mixed flag": "FlagMixedIcon",
+    "flags/random flag": "FlagRandomIcon",
+    "flags/rus flag 2": "FlagRusWavingIcon",
+    "flags/rus flag": "FlagRusIcon",
+    "flags/usa flag": "FlagUsaIcon",
+    "icons/APS": "UiApsIcon",
+    "icons/Ability_Radar": "UiAbilityRadarIcon",
+    "icons/Afterburner": "UiAfterburnerIcon",
+    "icons/Agility turn rate.air": "UiAgilityTurnRateAirIcon",
+    "icons/Agility turn rate.hel": "UiAgilityTurnRateHelIcon",
+    "icons/Amphibious": "UiAmphibiousIcon",
+    "icons/Anti-radar Icon": "UiAntiRadarIcon",
+    "icons/Anti_Radar_Icon": "UiAntiRadarCompactIcon",
+    "icons/Armor": "UiArmorIcon",
+    "icons/AutoFire": "UiAutoFireIcon",
+    "icons/AutoLoading": "UiAutoLoadingIcon",
+    "icons/CQC Icon": "UiCqcCompactIcon",
+    "icons/CQC": "UiCqcIcon",
+    "icons/CantShootOnTheMove": "UiCantShootOnTheMoveIcon",
+    "icons/Claster_Icon": "UiClusterCompactIcon",
+    "icons/Cluster Ammo Icon": "UiClusterAmmoIcon",
+    "icons/Countermeasures.air": "UiCountermeasuresAirIcon",
+    "icons/Countermeasures.hel": "UiCountermeasuresHelIcon",
+    "icons/Countermeasures": "UiCountermeasuresIcon",
+    "icons/DeathTimer": "UiDeathTimerIcon",
+    "icons/ECM": "UiEcmIcon",
+    "icons/Explosive charge": "UiExplosiveChargeIcon",
+    "icons/FF_Icon": "UiFfIcon",
+    "icons/FM_Ammo_Smoke": "UiFmAmmoSmokeIcon",
+    "icons/Forward speed.air": "UiForwardSpeedAirIcon",
+    "icons/Forward speed.car": "UiForwardSpeedCarIcon",
+    "icons/Forward speed.hel": "UiForwardSpeedHelIcon",
+    "icons/Forward speed.inf": "UiForwardSpeedInfIcon",
+    "icons/Fuel": "UiFuelIcon",
+    "icons/HEAT Armor Icon": "UiHeatArmorIcon",
+    "icons/HEAT": "UiHeatIcon",
+    "icons/Health points.car": "UiHealthPointsCarIcon",
+    "icons/Health points.inf": "UiHealthPointsInfIcon",
+    "icons/Kinetic Armor Icon": "UiKineticArmorIcon",
+    "icons/Kinetic": "UiKineticIcon",
+    "icons/Laser designation": "UiLaserDesignationIcon",
+    "icons/Laser_Icon": "UiLaserIcon",
+    "icons/Load capacity": "UiLoadCapacityIcon",
+    "icons/Loading Icon": "UiLoadingIcon",
+    "icons/Mini drone": "UiMiniDroneIcon",
+    "icons/Mobility Icon": "UiMobilityIcon",
+    "icons/Modification Armor Slot Icon": "UiModificationArmorSlotIcon",
+    "icons/Modification Icon": "UiModificationIcon",
+    "icons/Napalm Icon": "UiNapalmIcon",
+    "icons/Napalm_Icon": "UiNapalmCompactIcon",
+    "icons/Nuke_Icon": "UiNukeIcon",
+    "icons/Optics Icon": "UiOpticsCompactIcon",
+    "icons/Optics": "UiOpticsIcon",
+    "icons/Order_Stop": "UiOrderStopIcon",
+    "icons/Points Icon": "UiPointsIcon",
+    "icons/RefundTimer": "UiRefundTimerIcon",
+    "icons/Resupply": "UiResupplyIcon",
+    "icons/Resupply_Heal": "UiResupplyHealIcon",
+    "icons/Resupply_Rearm": "UiResupplyRearmIcon",
+    "icons/Resupply_Repair": "UiResupplyRepairIcon",
+    "icons/Seats": "UiSeatsIcon",
+    "icons/Semi_Active_Icon": "UiSemiActiveIcon",
+    "icons/Silent Icon": "UiSilentCompactIcon",
+    "icons/Silent": "UiSilentIcon",
+    "icons/Smoke screen": "UiSmokeScreenIcon",
+    "icons/Sneak": "UiSneakIcon",
+    "icons/Speed backwards.car": "UiSpeedBackwardsCarIcon",
+    "icons/Sprint": "UiSprintIcon",
+    "icons/Stay hidden": "UiStayHiddenIcon",
+    "icons/Stealth": "UiStealthIcon",
+    "icons/Target Type Aircrafts Icon": "UiTargetTypeAircraftsIcon",
+    "icons/Target Type Helicopters Icon": "UiTargetTypeHelicoptersIcon",
+    "icons/Target Type Infantry Icon": "UiTargetTypeInfantryIcon",
+    "icons/Target Type Missiles Icon": "UiTargetTypeMissilesIcon",
+    "icons/Target Type Vehicles Icon": "UiTargetTypeVehiclesIcon",
+    "icons/Targeting Icon": "UiTargetingIcon",
+    "icons/Terninal_Guidance_Icon": "UiTerminalGuidanceIcon",
+    "icons/Top Attack Type Icon": "UiTopAttackTypeIcon",
+    "icons/Top_Atack_Icon": "UiTopAttackCompactIcon",
+    "icons/Weight": "UiWeightIcon",
+    "icons/airdrop": "UiAirdropIcon",
+    "icons/ammo type": "UiAmmoTypeIcon",
+    "icons/anti-car": "UiAntiCarIcon",
+    "icons/anti-down.air": "UiAntiDownAirIcon",
+    "icons/anti-up.air": "UiAntiUpAirIcon",
+    "icons/collapse": "UiCollapseIcon",
+    "icons/damage": "UiDamageIcon",
+    "icons/deployment": "UiDeploymentIcon",
+    "icons/effective range": "UiEffectiveRangeIcon",
+    "icons/expand": "UiExpandIcon",
+    "icons/group": "UiGroupIcon",
+    "icons/penetration": "UiPenetrationIcon",
+    "icons/pin": "UiPinIcon",
+    "icons/pinned": "UiPinnedIcon",
+    "icons/reload": "UiReloadIcon",
+    "weapons/2A20": "Weapon2A20Icon",
+    "weapons/2A28_GROM": "Weapon2A28GromIcon",
+    "weapons/2A42": "Weapon2A42Icon",
+    "weapons/2A44_MALKA": "Weapon2A44MalkaIcon",
+    "weapons/2A46M": "Weapon2A46MIcon",
+    "weapons/2A64_MSTA": "Weapon2A64MstaIcon",
+    "weapons/2A70": "Weapon2A70Icon",
+    "weapons/2A72": "Weapon2A72Icon",
+    "weapons/2A80_VENA": "Weapon2A80VenaIcon",
+    "weapons/2A82_ARMATA": "Weapon2A82ArmataIcon",
+    "weapons/2A90_57MM": "Weapon2A9057MmIcon",
+    "weapons/2A91_57MM": "Weapon2A9157MmIcon",
+    "weapons/A127": "WeaponA127Icon",
+    "weapons/A22_OGON": "WeaponA22OgonIcon",
+    "weapons/AGM176_GRIFFIN": "WeaponAgm176GriffinIcon",
+    "weapons/AGM84_SLAM_ER": "WeaponAgm84SlamErIcon",
+    "weapons/AGM86_NUKE": "WeaponAgm86NukeIcon",
+    "weapons/AGM88_HARM": "WeaponAgm88HarmIcon",
+    "weapons/AGM_122": "WeaponAgm122Icon",
+    "weapons/AGM_181A_LRSO": "WeaponAgm181ALrsoIcon",
+    "weapons/AGM_65_MISSILE": "WeaponAgm65MissileIcon",
+    "weapons/AGM_86C": "WeaponAgm86CIcon",
+    "weapons/AGS30_VEH": "WeaponAgs30VehIcon",
+    "weapons/AGS_17": "WeaponAgs17Icon",
+    "weapons/AIM120ER": "WeaponAim120ErIcon",
+    "weapons/AIM174": "WeaponAim174Icon",
+    "weapons/AIM54": "WeaponAim54Icon",
+    "weapons/AIM7_MISSILE": "WeaponAim7MissileIcon",
+    "weapons/AIM9_PYLON": "WeaponAim9PylonIcon",
+    "weapons/AIM_9X_MISSILE": "WeaponAim9XMissileIcon",
+    "weapons/AK130_BEREG": "WeaponAk130BeregIcon",
+    "weapons/AK630M": "WeaponAk630MIcon",
+    "weapons/AKACIYA": "WeaponAkaciyaIcon",
+    "weapons/AMRAAM_MISSILE": "WeaponAmraamMissileIcon",
+    "weapons/AP23": "WeaponAp23Icon",
+    "weapons/AP30": "WeaponAp30Icon",
+    "weapons/ATACMS_MISSILE old": "WeaponAtacmsMissileOldIcon",
+    "weapons/ATACMS_MISSILE": "WeaponAtacmsMissileIcon",
+    "weapons/ATAKA": "WeaponAtakaIcon",
+    "weapons/ATAKA_X1": "WeaponAtakaX1Icon",
+    "weapons/AWP": "WeaponAwpIcon",
+    "weapons/AZP23": "WeaponAzp23Icon",
+    "weapons/B61_NUKE": "WeaponB61NukeIcon",
+    "weapons/BOFORS_L60": "WeaponBoforsL60Icon",
+    "weapons/BUK_M2": "WeaponBukM2Icon",
+    "weapons/BUK_M3": "WeaponBukM3Icon",
+    "weapons/BULAT": "WeaponBulatIcon",
+    "weapons/CATFAE": "WeaponCatfaeIcon",
+    "weapons/CBU_78": "WeaponCbu78Icon",
+    "weapons/CBU_87": "WeaponCbu87Icon",
+    "weapons/CIWS": "WeaponCiwsIcon",
+    "weapons/D56TS": "WeaponD56TsIcon",
+    "weapons/DAGR": "WeaponDagrIcon",
+    "weapons/DEVA": "WeaponDevaIcon",
+    "weapons/DILEMMA": "WeaponDilemmaIcon",
+    "weapons/DROK": "WeaponDrokIcon",
+    "weapons/Dragon_Fire": "WeaponDragonFireIcon",
+    "weapons/FAB_1500T": "WeaponFab1500TIcon",
+    "weapons/FAB_250": "WeaponFab250Icon",
+    "weapons/FAB_250SHL": "WeaponFab250ShlIcon",
+    "weapons/FAB_3000": "WeaponFab3000Icon",
+    "weapons/FAB_500": "WeaponFab500Icon",
+    "weapons/FAB_500SHL": "WeaponFab500ShlIcon",
+    "weapons/FAB_9000": "WeaponFab9000Icon",
+    "weapons/FLASHBANG": "WeaponFlashbangIcon",
+    "weapons/FLETCHER_X12": "WeaponFletcherX12Icon",
+    "weapons/FLETCHER_X4": "WeaponFletcherX4Icon",
+    "weapons/FLOKS": "WeaponFloksIcon",
+    "weapons/GAU12U_EQUALIZER": "WeaponGau12UEqualizerIcon",
+    "weapons/GAU19": "WeaponGau19Icon",
+    "weapons/GAU21": "WeaponGau21Icon",
+    "weapons/GAU21_POD": "WeaponGau21PodIcon",
+    "weapons/GAU8_AVENGER": "WeaponGau8AvengerIcon",
+    "weapons/GBU12_BOMB": "WeaponGbu12BombIcon",
+    "weapons/GBU24_BOMB": "WeaponGbu24BombIcon",
+    "weapons/GBU39_BOMB": "WeaponGbu39BombIcon",
+    "weapons/GBU53": "WeaponGbu53Icon",
+    "weapons/GBU54": "WeaponGbu54Icon",
+    "weapons/GBU55": "WeaponGbu55Icon",
+    "weapons/GBU56": "WeaponGbu56Icon",
+    "weapons/GBU57_MOB": "WeaponGbu57MobIcon",
+    "weapons/GERMES_A": "WeaponGermesAIcon",
+    "weapons/GIAZINT": "WeaponGiazintIcon",
+    "weapons/GRAD": "WeaponGradIcon",
+    "weapons/GSH23": "WeaponGsh23Icon",
+    "weapons/GSH23_PYLON": "WeaponGsh23PylonIcon",
+    "weapons/GSH30_1": "WeaponGsh301Icon",
+    "weapons/GSH30_2": "WeaponGsh302Icon",
+    "weapons/GSHG": "WeaponGshgIcon",
+    "weapons/GSH_30": "WeaponGsh30Icon",
+    "weapons/GSH_6_23": "WeaponGsh623Icon",
+    "weapons/GSh23_Il76": "WeaponGsh23Il76Icon",
+    "weapons/GVOZDIKA": "WeaponGvozdikaIcon",
+    "weapons/HAWKEYE": "WeaponHawkeyeIcon",
+    "weapons/HELLFIRE_SHORAD": "WeaponHellfireShoradIcon",
+    "weapons/HELLFIRE_X1": "WeaponHellfireX1Icon",
+    "weapons/HELLFIRE_X2": "WeaponHellfireX2Icon",
+    "weapons/HELLFIRE_X4": "WeaponHellfireX4Icon",
+    "weapons/HIMARS": "WeaponHimarsIcon",
+    "weapons/HOSTA": "WeaponHostaIcon",
+    "weapons/HYDRA_x19_PYLON": "WeaponHydraX19PylonIcon",
+    "weapons/HYDRA_x7_PYLON": "WeaponHydraX7PylonIcon",
+    "weapons/IGLAV_x2_PYLON": "WeaponIglavX2PylonIcon",
+    "weapons/IGLA_N_ZRK": "WeaponIglaNZrkIcon",
+    "weapons/INF_6P62": "WeaponInf6P62Icon",
+    "weapons/INF_ADS": "WeaponInfAdsIcon",
+    "weapons/INF_ADS_GP": "WeaponInfAdsGpIcon",
+    "weapons/INF_AEK545": "WeaponInfAek545Icon",
+    "weapons/INF_AEK762": "WeaponInfAek762Icon",
+    "weapons/INF_AEK999": "WeaponInfAek999Icon",
+    "weapons/INF_AGS17": "WeaponInfAgs17Icon",
+    "weapons/INF_AGS30": "WeaponInfAgs30Icon",
+    "weapons/INF_AGS40": "WeaponInfAgs40Icon",
+    "weapons/INF_AK103": "WeaponInfAk103Icon",
+    "weapons/INF_AK103_GP": "WeaponInfAk103GpIcon",
+    "weapons/INF_AK105": "WeaponInfAk105Icon",
+    "weapons/INF_AK105_SF": "WeaponInfAk105SfIcon",
+    "weapons/INF_AK107": "WeaponInfAk107Icon",
+    "weapons/INF_AK12": "WeaponInfAk12Icon",
+    "weapons/INF_AK12K": "WeaponInfAk12KIcon",
+    "weapons/INF_AK12_GP": "WeaponInfAk12GpIcon",
+    "weapons/INF_AK15": "WeaponInfAk15Icon",
+    "weapons/INF_AK15SK_PBS": "WeaponInfAk15SkPbsIcon",
+    "weapons/INF_AK15_GP": "WeaponInfAk15GpIcon",
+    "weapons/INF_AK22": "WeaponInfAk22Icon",
+    "weapons/INF_AK74M": "WeaponInfAk74MIcon",
+    "weapons/INF_AK74M_GP": "WeaponInfAk74MGpIcon",
+    "weapons/INF_AK74M_KASH": "WeaponInfAk74MKashIcon",
+    "weapons/INF_AK74M_KASH_GP": "WeaponInfAk74MKashGpIcon",
+    "weapons/INF_AK74RMO": "WeaponInfAk74RmoIcon",
+    "weapons/INF_AK74RMO_GP34": "WeaponInfAk74RmoGp34Icon",
+    "weapons/INF_AK74SSO": "WeaponInfAk74SsoIcon",
+    "weapons/INF_AK74SSO_GP": "WeaponInfAk74SsoGpIcon",
+    "weapons/INF_AKM": "WeaponInfAkmIcon",
+    "weapons/INF_AKM_GP": "WeaponInfAkmGpIcon",
+    "weapons/INF_AKM_PBS": "WeaponInfAkmPbsIcon",
+    "weapons/INF_AKS74U": "WeaponInfAks74UIcon",
+    "weapons/INF_AKS74U_GP25": "WeaponInfAks74UGp25Icon",
+    "weapons/INF_AK_74M": "WeaponInfAk74MAltIcon",
+    "weapons/INF_AN94": "WeaponInfAn94Icon",
+    "weapons/INF_AN94_GP": "WeaponInfAn94GpIcon",
+    "weapons/INF_AN94_PBS": "WeaponInfAn94PbsIcon",
+    "weapons/INF_ASVAL": "WeaponInfAsvalIcon",
+    "weapons/INF_ASVK": "WeaponInfAsvkIcon",
+    "weapons/INF_AT4": "WeaponInfAt4Icon",
+    "weapons/INF_AWP": "WeaponInfAwpIcon",
+    "weapons/INF_AXMC": "WeaponInfAxmcIcon",
+    "weapons/INF_B300": "WeaponInfB300Icon",
+    "weapons/INF_C90_CR": "WeaponInfC90CrIcon",
+    "weapons/INF_CARL_GUSTAF_M2": "WeaponInfCarlGustafM2Icon",
+    "weapons/INF_CQBR": "WeaponInfCqbrIcon",
+    "weapons/INF_CQBR_SUP": "WeaponInfCqbrSupIcon",
+    "weapons/INF_Carl_M3": "WeaponInfCarlM3Icon",
+    "weapons/INF_Carl_M4": "WeaponInfCarlM4Icon",
+    "weapons/INF_DP64": "WeaponInfDp64Icon",
+    "weapons/INF_DRAGON": "WeaponInfDragonIcon",
+    "weapons/INF_DVL10": "WeaponInfDvl10Icon",
+    "weapons/INF_DXL4": "WeaponInfDxl4Icon",
+    "weapons/INF_FAGOT": "WeaponInfFagotIcon",
+    "weapons/INF_FN_MAG": "WeaponInfFnMagIcon",
+    "weapons/INF_FN_MINIMI": "WeaponInfFnMinimiIcon",
+    "weapons/INF_G3": "WeaponInfG3Icon",
+    "weapons/INF_G36": "WeaponInfG36Icon",
+    "weapons/INF_G36K_SUP": "WeaponInfG36KSupIcon",
+    "weapons/INF_G36_AG36": "WeaponInfG36Ag36Icon",
+    "weapons/INF_G3_HK79N": "WeaponInfG3Hk79NIcon",
+    "weapons/INF_GALIL": "WeaponInfGalilIcon",
+    "weapons/INF_GALIL_SNIPER": "WeaponInfGalilSniperIcon",
+    "weapons/INF_GM94": "WeaponInfGm94Icon",
+    "weapons/INF_GMG": "WeaponInfGmgIcon",
+    "weapons/INF_GROM": "WeaponInfGromIcon",
+    "weapons/INF_HECATE": "WeaponInfHecateIcon",
+    "weapons/INF_HK416A5": "WeaponInfHk416A5Icon",
+    "weapons/INF_HK416A5_SUP": "WeaponInfHk416A5SupIcon",
+    "weapons/INF_HK416_D10RS": "WeaponInfHk416D10RsIcon",
+    "weapons/INF_HMG_KORD": "WeaponInfHmgKordIcon",
+    "weapons/INF_IGLA": "WeaponInfIglaIcon",
+    "weapons/INF_JAVELIN": "WeaponInfJavelinIcon",
+    "weapons/INF_KAC_AMG": "WeaponInfKacAmgIcon",
+    "weapons/INF_KONKURS": "WeaponInfKonkursIcon",
+    "weapons/INF_KONKURS_M": "WeaponInfKonkursMIcon",
+    "weapons/INF_KORNET": "WeaponInfKornetIcon",
+    "weapons/INF_KORNET_M": "WeaponInfKornetMIcon",
+    "weapons/INF_KPVT": "WeaponInfKpvtIcon",
+    "weapons/INF_KS23": "WeaponInfKs23Icon",
+    "weapons/INF_KSK": "WeaponInfKskIcon",
+    "weapons/INF_LAW": "WeaponInfLawIcon",
+    "weapons/INF_M1014": "WeaponInfM1014Icon",
+    "weapons/INF_M107": "WeaponInfM107Icon",
+    "weapons/INF_M107A1": "WeaponInfM107A1Icon",
+    "weapons/INF_M110": "WeaponInfM110Icon",
+    "weapons/INF_M110_SUP": "WeaponInfM110SupIcon",
+    "weapons/INF_M141": "WeaponInfM141Icon",
+    "weapons/INF_M16A4": "WeaponInfM16A4Icon",
+    "weapons/INF_M16A4_M320": "WeaponInfM16A4M320Icon",
+    "weapons/INF_M2": "WeaponInfM2Icon",
+    "weapons/INF_M2010": "WeaponInfM2010Icon",
+    "weapons/INF_M202": "WeaponInfM202Icon",
+    "weapons/INF_M240L": "WeaponInfM240LIcon",
+    "weapons/INF_M240L_TPD": "WeaponInfM240LTpdIcon",
+    "weapons/INF_M249": "WeaponInfM249Icon",
+    "weapons/INF_M249E3": "WeaponInfM249E3Icon",
+    "weapons/INF_M26_MASS": "WeaponInfM26MassIcon",
+    "weapons/INF_M27": "WeaponInfM27Icon",
+    "weapons/INF_M27_M320": "WeaponInfM27M320Icon",
+    "weapons/INF_M32": "WeaponInfM32Icon",
+    "weapons/INF_M320": "WeaponInfM320Icon",
+    "weapons/INF_M38": "WeaponInfM38Icon",
+    "weapons/INF_M40A5": "WeaponInfM40A5Icon",
+    "weapons/INF_M4A1": "WeaponInfM4A1Icon",
+    "weapons/INF_M4A1_M203": "WeaponInfM4A1M203Icon",
+    "weapons/INF_M4A1_M320": "WeaponInfM4A1M320Icon",
+    "weapons/INF_M4A1_URGI": "WeaponInfM4A1UrgiIcon",
+    "weapons/INF_M4_MOD2": "WeaponInfM4Mod2Icon",
+    "weapons/INF_M4_MOD2_M320": "WeaponInfM4Mod2M320Icon",
+    "weapons/INF_M4_MOD2_SUP": "WeaponInfM4Mod2SupIcon",
+    "weapons/INF_M590A1": "WeaponInfM590A1Icon",
+    "weapons/INF_M5_SPEAR": "WeaponInfM5SpearIcon",
+    "weapons/INF_METIS": "WeaponInfMetisIcon",
+    "weapons/INF_MG3": "WeaponInfMg3Icon",
+    "weapons/INF_MG4": "WeaponInfMg4Icon",
+    "weapons/INF_MGK_BUR": "WeaponInfMgkBurIcon",
+    "weapons/INF_MILAN_ER": "WeaponInfMilanErIcon",
+    "weapons/INF_MINIMI_MK3": "WeaponInfMinimiMk3Icon",
+    "weapons/INF_MINIMI_PARA": "WeaponInfMinimiParaIcon",
+    "weapons/INF_MINIMI_PARA_SUP": "WeaponInfMinimiParaSupIcon",
+    "weapons/INF_MK12": "WeaponInfMk12Icon",
+    "weapons/INF_MK19": "WeaponInfMk19Icon",
+    "weapons/INF_MK46": "WeaponInfMk46Icon",
+    "weapons/INF_MK46_SUP": "WeaponInfMk46SupIcon",
+    "weapons/INF_MK47": "WeaponInfMk47Icon",
+    "weapons/INF_MP155": "WeaponInfMp155Icon",
+    "weapons/INF_MP5": "WeaponInfMp5Icon",
+    "weapons/INF_MRAD": "WeaponInfMradIcon",
+    "weapons/INF_MRGG_A": "WeaponInfMrggAIcon",
+    "weapons/INF_MRGG_S": "WeaponInfMrggSIcon",
+    "weapons/INF_Mk48": "WeaponInfMk48Icon",
+    "weapons/INF_NEGEV": "WeaponInfNegevIcon",
+    "weapons/INF_NEGEV_NG7": "WeaponInfNegevNg7Icon",
+    "weapons/INF_NO_WEAPON": "WeaponInfNoWeaponIcon",
+    "weapons/INF_OC14": "WeaponInfOc14Icon",
+    "weapons/INF_OSV96": "WeaponInfOsv96Icon",
+    "weapons/INF_PIORUN": "WeaponInfPiorunIcon",
+    "weapons/INF_PKM": "WeaponInfPkmIcon",
+    "weapons/INF_PKP": "WeaponInfPkpIcon",
+    "weapons/INF_PKP_M": "WeaponInfPkpMIcon",
+    "weapons/INF_PKP_PBS": "WeaponInfPkpPbsIcon",
+    "weapons/INF_PKP_SHORT": "WeaponInfPkpShortIcon",
+    "weapons/INF_PLACEHOLDER": "WeaponInfPlaceholderIcon",
+    "weapons/INF_PPK20": "WeaponInfPpk20Icon",
+    "weapons/INF_R20": "WeaponInfR20Icon",
+    "weapons/INF_R20L": "WeaponInfR20LIcon",
+    "weapons/INF_R20S": "WeaponInfR20SIcon",
+    "weapons/INF_R20S_M203": "WeaponInfR20SM203Icon",
+    "weapons/INF_R20_M203": "WeaponInfR20M203Icon",
+    "weapons/INF_RBG6": "WeaponInfRbg6Icon",
+    "weapons/INF_RBS70": "WeaponInfRbs70Icon",
+    "weapons/INF_RG6": "WeaponInfRg6Icon",
+    "weapons/INF_RGS_33": "WeaponInfRgs33Icon",
+    "weapons/INF_RPG18": "WeaponInfRpg18Icon",
+    "weapons/INF_RPG26": "WeaponInfRpg26Icon",
+    "weapons/INF_RPG27": "WeaponInfRpg27Icon",
+    "weapons/INF_RPG28": "WeaponInfRpg28Icon",
+    "weapons/INF_RPG29": "WeaponInfRpg29Icon",
+    "weapons/INF_RPG29_TPD": "WeaponInfRpg29TpdIcon",
+    "weapons/INF_RPG30": "WeaponInfRpg30Icon",
+    "weapons/INF_RPG32": "WeaponInfRpg32Icon",
+    "weapons/INF_RPG7": "WeaponInfRpg7Icon",
+    "weapons/INF_RPG7L": "WeaponInfRpg7LIcon",
+    "weapons/INF_RPG7R": "WeaponInfRpg7RIcon",
+    "weapons/INF_RPG7V2": "WeaponInfRpg7V2Icon",
+    "weapons/INF_RPG7VS": "WeaponInfRpg7VsIcon",
+    "weapons/INF_RPK16_LONG": "WeaponInfRpk16LongIcon",
+    "weapons/INF_RPK16_SHORT": "WeaponInfRpk16ShortIcon",
+    "weapons/INF_RPK74": "WeaponInfRpk74Icon",
+    "weapons/INF_RPK74M": "WeaponInfRpk74MIcon",
+    "weapons/INF_RPK74M_KASH": "WeaponInfRpk74MKashIcon",
+    "weapons/INF_RPK74M_SUP": "WeaponInfRpk74MSupIcon",
+    "weapons/INF_RPK_74M_KASH": "WeaponInfRpk74MKashAltIcon",
+    "weapons/INF_RPK_PSO": "WeaponInfRpkPsoIcon",
+    "weapons/INF_RPL20": "WeaponInfRpl20Icon",
+    "weapons/INF_RPL7": "WeaponInfRpl7Icon",
+    "weapons/INF_RPL7_PBS": "WeaponInfRpl7PbsIcon",
+    "weapons/INF_RPO_A": "WeaponInfRpoAIcon",
+    "weapons/INF_RPO_M": "WeaponInfRpoMIcon",
+    "weapons/INF_SAIGA": "WeaponInfSaigaIcon",
+    "weapons/INF_SCARH": "WeaponInfScarhIcon",
+    "weapons/INF_SCARH_DMR": "WeaponInfScarhDmrIcon",
+    "weapons/INF_SCARH_LR": "WeaponInfScarhLrIcon",
+    "weapons/INF_SCARH_MK13": "WeaponInfScarhMk13Icon",
+    "weapons/INF_SCARH_MK20": "WeaponInfScarhMk20Icon",
+    "weapons/INF_SCARH_MK20_SUP": "WeaponInfScarhMk20SupIcon",
+    "weapons/INF_SCARH_SUP": "WeaponInfScarhSupIcon",
+    "weapons/INF_SCARL": "WeaponInfScarlIcon",
+    "weapons/INF_SCARL_MK13": "WeaponInfScarlMk13Icon",
+    "weapons/INF_SCARL_SUP": "WeaponInfScarlSupIcon",
+    "weapons/INF_SHAK12": "WeaponInfShak12Icon",
+    "weapons/INF_SHAK12_GP": "WeaponInfShak12GpIcon",
+    "weapons/INF_SIG_LVAW": "WeaponInfSigLvawIcon",
+    "weapons/INF_SMAW": "WeaponInfSmawIcon",
+    "weapons/INF_SPG9": "WeaponInfSpg9Icon",
+    "weapons/INF_SPIKE_SR": "WeaponInfSpikeSrIcon",
+    "weapons/INF_SRAW": "WeaponInfSrawIcon",
+    "weapons/INF_STINGER_F": "WeaponInfStingerFIcon",
+    "weapons/INF_STINGER_J": "WeaponInfStingerJIcon",
+    "weapons/INF_SV98": "WeaponInfSv98Icon",
+    "weapons/INF_SV98M": "WeaponInfSv98MIcon",
+    "weapons/INF_SVCH": "WeaponInfSvchIcon",
+    "weapons/INF_SVCH_338": "WeaponInfSvch338Icon",
+    "weapons/INF_SVD": "WeaponInfSvdIcon",
+    "weapons/INF_SVDM": "WeaponInfSvdmIcon",
+    "weapons/INF_SVDU": "WeaponInfSvduIcon",
+    "weapons/INF_T5000": "WeaponInfT5000Icon",
+    "weapons/INF_TAC338": "WeaponInfTac338Icon",
+    "weapons/INF_TAC50": "WeaponInfTac50Icon",
+    "weapons/INF_TBG7 1": "WeaponInfTbg71Icon",
+    "weapons/INF_TBG7": "WeaponInfTbg7Icon",
+    "weapons/INF_TBG_7L": "WeaponInfTbg7LIcon",
+    "weapons/INF_TKB_0249": "WeaponInfTkb0249Icon",
+    "weapons/INF_VERBA": "WeaponInfVerbaIcon",
+    "weapons/INF_VSS": "WeaponInfVssIcon",
+    "weapons/INF_VSSK": "WeaponInfVsskIcon",
+    "weapons/INF_XM25": "WeaponInfXm25Icon",
+    "weapons/INF_ZMB_ACID": "WeaponInfZmbAcidIcon",
+    "weapons/INF_ZMB_BITE": "WeaponInfZmbBiteIcon",
+    "weapons/INF_ZMB_CARS_THROWER": "WeaponInfZmbCarsThrowerIcon",
+    "weapons/INF_ZMB_EXPLOSION": "WeaponInfZmbExplosionIcon",
+    "weapons/INF_ZMB_HAND": "WeaponInfZmbHandIcon",
+    "weapons/ISKANDER_1": "WeaponIskander1Icon",
+    "weapons/ISKANDER_2": "WeaponIskander2Icon",
+    "weapons/ISKANDER_3": "WeaponIskander3Icon",
+    "weapons/JASSM_BOMB": "WeaponJassmBombIcon",
+    "weapons/JATM": "WeaponJatmIcon",
+    "weapons/JAVELIN": "WeaponJavelinIcon",
+    "weapons/JSM": "WeaponJsmIcon",
+    "weapons/JSOW": "WeaponJsowIcon",
+    "weapons/K6_MORTAR": "WeaponK6MortarIcon",
+    "weapons/K9": "WeaponK9Icon",
+    "weapons/KAB1500LG": "WeaponKab1500LgIcon",
+    "weapons/KAB50": "WeaponKab50Icon",
+    "weapons/KAB500": "WeaponKab500Icon",
+    "weapons/KAMA_BASKET": "WeaponKamaBasketIcon",
+    "weapons/KAMA_TUBES": "WeaponKamaTubesIcon",
+    "weapons/KH25ML": "WeaponKh25MlIcon",
+    "weapons/KH29_L_MISSILE": "WeaponKh29LMissileIcon",
+    "weapons/KH29_T_MISSILE": "WeaponKh29TMissileIcon",
+    "weapons/KH31P": "WeaponKh31PIcon",
+    "weapons/KH32": "WeaponKh32Icon",
+    "weapons/KH38ML": "WeaponKh38MlIcon",
+    "weapons/KH58USHK": "WeaponKh58UshkIcon",
+    "weapons/KHRIZANTEMA": "WeaponKhrizantemaIcon",
+    "weapons/KH_101": "WeaponKh101Icon",
+    "weapons/KH_102": "WeaponKh102Icon",
+    "weapons/KH_35U": "WeaponKh35UIcon",
+    "weapons/KH_35U_HELY": "WeaponKh35UHelyIcon",
+    "weapons/KH_555": "WeaponKh555Icon",
+    "weapons/KH_55SM": "WeaponKh55SmIcon",
+    "weapons/KH_59MK2": "WeaponKh59Mk2Icon",
+    "weapons/KH_59MK2_SQUARED": "WeaponKh59Mk2SquaredIcon",
+    "weapons/KINZHAL_NUKE": "WeaponKinzhalNukeIcon",
+    "weapons/KOALICIYA_SV": "WeaponKoaliciyaSvIcon",
+    "weapons/KOKON_x2_PYLON": "WeaponKokonX2PylonIcon",
+    "weapons/KOKON_x4_PYLON": "WeaponKokonX4PylonIcon",
+    "weapons/KOKON_x6_PYLON": "WeaponKokonX6PylonIcon",
+    "weapons/KOKON_x8_PYLON": "WeaponKokonX8PylonIcon",
+    "weapons/KONKURS_BRDM": "WeaponKonkursBrdmIcon",
+    "weapons/KONKURS_BTR82": "WeaponKonkursBtr82Icon",
+    "weapons/KONKURS_VEHICAL": "WeaponKonkursVehicalIcon",
+    "weapons/KORNET_PYLON": "WeaponKornetPylonIcon",
+    "weapons/KORNET_T": "WeaponKornetTIcon",
+    "weapons/KORNET_x2": "WeaponKornetX2Icon",
+    "weapons/KORNET_x4": "WeaponKornetX4Icon",
+    "weapons/KPVB": "WeaponKpvbIcon",
+    "weapons/KPVT": "WeaponKpvtIcon",
+    "weapons/KPVT_UAZ": "WeaponKpvtUazIcon",
+    "weapons/Kinzhal": "WeaponKinzhalIcon",
+    "weapons/Kord": "WeaponKordIcon",
+    "weapons/L55": "WeaponL55Icon",
+    "weapons/LEO_105": "WeaponLeo105Icon",
+    "weapons/LMUR": "WeaponLmurIcon",
+    "weapons/LMUR_X1": "WeaponLmurX1Icon",
+    "weapons/LSHO_57": "WeaponLsho57Icon",
+    "weapons/M102_AC130": "WeaponM102Ac130Icon",
+    "weapons/M134": "WeaponM134Icon",
+    "weapons/M134_PYLON": "WeaponM134PylonIcon",
+    "weapons/M135": "WeaponM135Icon",
+    "weapons/M197": "WeaponM197Icon",
+    "weapons/M197_PYLON": "WeaponM197PylonIcon",
+    "weapons/M230": "WeaponM230Icon",
+    "weapons/M230_HELI": "WeaponM230HeliIcon",
+    "weapons/M240": "WeaponM240Icon",
+    "weapons/M242": "WeaponM242Icon",
+    "weapons/M256_ABRAMS": "WeaponM256AbramsIcon",
+    "weapons/M270": "WeaponM270Icon",
+    "weapons/M284_PALADIN": "WeaponM284PaladinIcon",
+    "weapons/M291_120": "WeaponM291120Icon",
+    "weapons/M2_BROWNING": "WeaponM2BrowningIcon",
+    "weapons/M320-WeaponIcon": "WeaponM320Icon",
+    "weapons/M35_M10": "WeaponM35M10Icon",
+    "weapons/M35_M8_AGS": "WeaponM35M8AgsIcon",
+    "weapons/M590A1_MOSBERG": "WeaponM590A1MosbergIcon",
+    "weapons/M61": "WeaponM61Icon",
+    "weapons/M68A1_M60": "WeaponM68A1M60Icon",
+    "weapons/M68A1_MGS": "WeaponM68A1MgsIcon",
+    "weapons/M777_TRUCK": "WeaponM777TruckIcon",
+    "weapons/M81E1": "WeaponM81E1Icon",
+    "weapons/M907_IRON_THUNDER": "WeaponM907IronThunderIcon",
+    "weapons/MALVA": "WeaponMalvaIcon",
+    "weapons/MAPATS": "WeaponMapatsIcon",
+    "weapons/MARK45": "WeaponMark45Icon",
+    "weapons/MG250": "WeaponMg250Icon",
+    "weapons/MG3-WeaponIcon": "WeaponMg3Icon",
+    "weapons/MG338": "WeaponMg338Icon",
+    "weapons/MICLIC_AAVP": "WeaponMiclicAavpIcon",
+    "weapons/MK19": "WeaponMk19Icon",
+    "weapons/MK44_BUSHMASTER2": "WeaponMk44Bushmaster2Icon",
+    "weapons/MK47_VEH": "WeaponMk47VehIcon",
+    "weapons/MK77_FIREBOMB": "WeaponMk77FirebombIcon",
+    "weapons/MK82_BOMB": "WeaponMk82BombIcon",
+    "weapons/MK82_SNAKEYE": "WeaponMk82SnakeyeIcon",
+    "weapons/MK83_BOMB": "WeaponMk83BombIcon",
+    "weapons/MK84_BOMB": "WeaponMk84BombIcon",
+    "weapons/MLRS": "WeaponMlrsIcon",
+    "weapons/MML": "WeaponMmlIcon",
+    "weapons/MORTAR_80": "WeaponMortar80Icon",
+    "weapons/MSE_X12": "WeaponMseX12Icon",
+    "weapons/MSE_X4": "WeaponMseX4Icon",
+    "weapons/MSE_X8": "WeaponMseX8Icon",
+    "weapons/MT12": "WeaponMt12Icon",
+    "weapons/Mi8_KORD": "WeaponMi8KordIcon",
+    "weapons/NONA": "WeaponNonaIcon",
+    "weapons/NSVT": "WeaponNsvtIcon",
+    "weapons/ODAB_500": "WeaponOdab500Icon",
+    "weapons/OFAB_100": "WeaponOfab100Icon",
+    "weapons/OSA_AKM": "WeaponOsaAkmIcon",
+    "weapons/PAC2_X2": "WeaponPac2X2Icon",
+    "weapons/PAC2_X4": "WeaponPac2X4Icon",
+    "weapons/PAC3_X16": "WeaponPac3X16Icon",
+    "weapons/PAC3_X8": "WeaponPac3X8Icon",
+    "weapons/PANCIR_AC": "WeaponPancirAcIcon",
+    "weapons/PANCIR_MISSILES": "WeaponPancirMissilesIcon",
+    "weapons/PANZERMORSER": "WeaponPanzermorserIcon",
+    "weapons/PBK_500U": "WeaponPbk500UIcon",
+    "weapons/PKT": "WeaponPktIcon",
+    "weapons/PVPJ_1110": "WeaponPvpj1110Icon",
+    "weapons/PZH2000": "WeaponPzh2000Icon",
+    "weapons/R27_R_MISSILE": "WeaponR27RMissileIcon",
+    "weapons/R27_T_MISSILE": "WeaponR27TMissileIcon",
+    "weapons/R37": "WeaponR37Icon",
+    "weapons/R60": "WeaponR60Icon",
+    "weapons/R60_HELY": "WeaponR60HelyIcon",
+    "weapons/R73_MISSILE": "WeaponR73MissileIcon",
+    "weapons/R77_MISSILE": "WeaponR77MissileIcon",
+    "weapons/R77_M_MISSILE": "WeaponR77MMissileIcon",
+    "weapons/RBK_250": "WeaponRbk250Icon",
+    "weapons/RBK_500": "WeaponRbk500Icon",
+    "weapons/RBS56": "WeaponRbs56Icon",
+    "weapons/RBS70": "WeaponRbs70Icon",
+    "weapons/RIM116": "WeaponRim116Icon",
+    "weapons/RIM162": "WeaponRim162Icon",
+    "weapons/RPG_16": "WeaponRpg16Icon",
+    "weapons/RPG_7OG": "WeaponRpg7OgIcon",
+    "weapons/RPG_7V": "WeaponRpg7VIcon",
+    "weapons/S13_PLANE": "WeaponS13PlaneIcon",
+    "weapons/S13_PYLON": "WeaponS13PylonIcon",
+    "weapons/S24_ROCKET": "WeaponS24RocketIcon",
+    "weapons/S300": "WeaponS300Icon",
+    "weapons/S300_FAVORIT": "WeaponS300FavoritIcon",
+    "weapons/S350": "WeaponS350Icon",
+    "weapons/S400_X16": "WeaponS400X16Icon",
+    "weapons/S5_PYLON": "WeaponS5PylonIcon",
+    "weapons/S60": "WeaponS60Icon",
+    "weapons/S60_57MM": "WeaponS6057MmIcon",
+    "weapons/S8L": "WeaponS8LIcon",
+    "weapons/S8_POD": "WeaponS8PodIcon",
+    "weapons/S8_PYLON": "WeaponS8PylonIcon",
+    "weapons/S8_TANK": "WeaponS8TankIcon",
+    "weapons/SCIMITAR": "WeaponScimitarIcon",
+    "weapons/SHTURM_S": "WeaponShturmSIcon",
+    "weapons/SM6": "WeaponSm6Icon",
+    "weapons/SMERCH": "WeaponSmerchIcon",
+    "weapons/SOSNA": "WeaponSosnaIcon",
+    "weapons/SPG9_VEH": "WeaponSpg9VehIcon",
+    "weapons/SPIKE": "WeaponSpikeIcon",
+    "weapons/SPIKE_VILKAS": "WeaponSpikeVilkasIcon",
+    "weapons/STINGER_x2_WINGTIP": "WeaponStingerX2WingtipIcon",
+    "weapons/STINGER_x4": "WeaponStingerX4Icon",
+    "weapons/STRELA10": "WeaponStrela10Icon",
+    "weapons/STRELEC_X2": "WeaponStrelecX2Icon",
+    "weapons/STRELEC_X4": "WeaponStrelecX4Icon",
+    "weapons/S_24": "WeaponS24Icon",
+    "weapons/S_25_O": "WeaponS25OIcon",
+    "weapons/Shmel_MTLB": "WeaponShmelMtlbIcon",
+    "weapons/TOCHKA": "WeaponTochkaIcon",
+    "weapons/TOMAHAWK_MISSILE old": "WeaponTomahawkMissileOldIcon",
+    "weapons/TOMAHAWK_MISSILE": "WeaponTomahawkMissileIcon",
+    "weapons/TOR_M1": "WeaponTorM1Icon",
+    "weapons/TOR_M2": "WeaponTorM2Icon",
+    "weapons/TOS2": "WeaponTos2Icon",
+    "weapons/TOS_1": "WeaponTos1Icon",
+    "weapons/TOS_1А": "WeaponTos1AIcon",
+    "weapons/TOW_M220": "WeaponTowM220Icon",
+    "weapons/TOW_M41": "WeaponTowM41Icon",
+    "weapons/TOW_X2_PYLON": "WeaponTowX2PylonIcon",
+    "weapons/TOW_X4_PYLON": "WeaponTowX4PylonIcon",
+    "weapons/TOW_x2": "WeaponTowX2Icon",
+    "weapons/TUNGUSKA": "WeaponTunguskaIcon",
+    "weapons/TYULPAN": "WeaponTyulpanIcon",
+    "weapons/UPK_23_250": "WeaponUpk23250Icon",
+    "weapons/URAGAN_220": "WeaponUragan220Icon",
+    "weapons/URAGAN_300": "WeaponUragan300Icon",
+    "weapons/URAN_RPO_X6": "WeaponUranRpoX6Icon",
+    "weapons/VASILEK": "WeaponVasilekIcon",
+    "weapons/VEH_BUSHMASTER3": "WeaponVehBushmaster3Icon",
+    "weapons/VEH_FN_MAG": "WeaponVehFnMagIcon",
+    "weapons/VEH_GMG": "WeaponVehGmgIcon",
+    "weapons/VEH_MG3": "WeaponVehMg3Icon",
+    "weapons/VEH_MISTRAL": "WeaponVehMistralIcon",
+    "weapons/VEH_MilanER": "WeaponVehMilanErIcon",
+    "weapons/VEH_NC621": "WeaponVehNc621Icon",
+    "weapons/VEH_SPIKE_LR": "WeaponVehSpikeLrIcon",
+    "weapons/VIHR_x6_PYLON": "WeaponVihrX6PylonIcon",
+    "weapons/VIKHR_X8": "WeaponVikhrX8Icon",
+    "weapons/VIKHR_x1_PYLON": "WeaponVikhrX1PylonIcon",
+    "weapons/XM301": "WeaponXm301Icon",
+    "weapons/XM913": "WeaponXm913Icon",
+    "weapons/YAKB": "WeaponYakbIcon",
+    "weapons/ZB_500AS": "WeaponZb500AsIcon",
+    "weapons/ZUNI_POD": "WeaponZuniPodIcon",
+    "weapons/ZU_23_2": "WeaponZu232Icon",
+    "weapons/ZU_23_2M": "WeaponZu232MIcon"
+  },
+  "models": {
+    "AmmoBulletShortIcon": {
+      "AmmoBulletShortIcon": [
+        "BULLET SHORT"
+      ],
+      "Ammo127X108MmIcon": [
+        "12.7×108mm"
+      ],
+      "Ammo127X55MmIcon": [
+        "12.7×55mm"
+      ],
+      "Ammo127X99MmIcon": [
+        "12.7×99mm"
+      ],
+      "Ammo12GaSlugIcon": [
+        "12ga SLUG"
+      ],
+      "Ammo145X114MmIcon": [
+        "14.5×114mm"
+      ],
+      "Ammo20X102MmApfsdsIcon": [
+        "20×102mm APFSDS"
+      ],
+      "Ammo20X102MmIcon": [
+        "20×102mm"
+      ],
+      "Ammo23X115MmIcon": [
+        "23×115mm"
+      ],
+      "Ammo23X152MmIcon": [
+        "23×152mm"
+      ],
+      "Ammo25X137MmApdsTIcon": [
+        "25×137mm APDS-T"
+      ],
+      "Ammo25X137MmHeitIcon": [
+        "25×137mm HEIT"
+      ],
+      "Ammo25X137MmIcon": [
+        "25×137mm"
+      ],
+      "Ammo300WmIcon": [
+        ".300 WM"
+      ],
+      "Ammo308WinIcon": [
+        ".308 Win"
+      ],
+      "Ammo30X113MmHedpIcon": [
+        "30×113mm HEDP"
+      ],
+      "Ammo30X165MmApIcon": [
+        "30×165mm AP"
+      ],
+      "Ammo30X165MmHeIcon": [
+        "30×165mm HE"
+      ],
+      "Ammo30X165MmIcon": [
+        "30×165mm"
+      ],
+      "Ammo30X170MmApIcon": [
+        "30×170mm AP"
+      ],
+      "Ammo30X170MmHeiTIcon": [
+        "30×170mm HEI-T"
+      ],
+      "Ammo30X173MmApiIcon": [
+        "30×173mm API"
+      ],
+      "Ammo30X173MmHeiTIcon": [
+        "30×173mm HEI-T"
+      ],
+      "Ammo30X173MmIcon": [
+        "30×173mm"
+      ],
+      "Ammo338LmIcon": [
+        ".338 LM",
+        ".338 Lapua Magnum",
+        "拉普阿"
+      ],
+      "Ammo35X228MmApiIcon": [
+        "35×228mm API"
+      ],
+      "Ammo35X228MmHeiTIcon": [
+        "35×228mm HEI-T"
+      ],
+      "Ammo408CheyTacIcon": [
+        ".408 CheyTac"
+      ],
+      "Ammo40X311MmHedpIcon": [
+        "40×311mm HEDP"
+      ],
+      "Ammo4GaSlugIcon": [
+        "4ga SLUG"
+      ],
+      "Ammo50X228MmIcon": [
+        "50×228mm"
+      ],
+      "Ammo545X39MmIcon": [
+        "5.45×39mm"
+      ],
+      "Ammo556X45MmIcon": [
+        "5.56×45mm"
+      ],
+      "Ammo57MmApfsdsIcon": [
+        "57mm APFSDS"
+      ],
+      "Ammo57MmHeIcon": [
+        "57mm HE"
+      ],
+      "Ammo57X348MmHeIcon": [
+        "57×348mm HE"
+      ],
+      "Ammo57X348MmIcon": [
+        "57×348mm"
+      ],
+      "Ammo602X41MmIcon": [
+        "6.02×41mm"
+      ],
+      "Ammo65X48MmIcon": [
+        "6.5×48mm"
+      ],
+      "Ammo68X51MmIcon": [
+        "6.8×51mm"
+      ],
+      "Ammo762X39MmIcon": [
+        "7.62×39mm"
+      ],
+      "Ammo762X51MmIcon": [
+        "7.62×51mm"
+      ],
+      "Ammo762X54MmIcon": [
+        "7.62×54mm"
+      ],
+      "Ammo86X70MmIcon": [
+        "8.6×70mm"
+      ],
+      "Ammo93X64MmIcon": [
+        "9.3×64mm"
+      ],
+      "Ammo9X19MmIcon": [
+        "9×19mm"
+      ],
+      "Ammo9X39MmIcon": [
+        "9×39mm"
+      ]
+    },
+    "AmmoHimarsIcon": {
+      "AmmoHimarsIcon": [
+        "HIMARS",
+        "海马斯",
+        "M142"
+      ],
+      "Ammo227MmClusterIcon": [
+        "227 mm Cluster",
+        "海马斯",
+        "子母弹",
+        "M270"
+      ],
+      "Ammo227MmHeIcon": [
+        "227 mm HE",
+        "海马斯",
+        "高爆弹",
+        "M270"
+      ]
+    },
+    "Ammo40MmGrenadeIcon": {
+      "Ammo40MmGrenadeIcon": [
+        "40MM GRENADE"
+      ],
+      "Ammo25MmGrenadeIcon": [
+        "25 mm TKB-0257"
+      ],
+      "Ammo25X40MmGrenadeIcon": [
+        "25×40mm",
+        "XM25"
+      ],
+      "Ammo40X102MmGrenadeIcon": [
+        "40×102mm",
+        "GP-25",
+        "GP-30"
+      ],
+      "Ammo40X46MmGrenadeIcon": [
+        "40×46mm",
+        "M203",
+        "M320"
+      ],
+      "Ammo43MmGrenadeIcon": [
+        "43 mm GM-94"
+      ],
+      "Ammo45MmGrenadeIcon": [
+        "45 mm FG45"
+      ]
+    },
+    "AmmoSmawHeaaIcon": {
+      "AmmoSmawHeaaIcon": [
+        "SMAW HEAA",
+        "84mm anti-tank"
+      ],
+      "Ammo2A28HeIcon": [
+        "2A28 73 mm HE"
+      ],
+      "Ammo2A28HeatIcon": [
+        "2A28 73 mm HEAT"
+      ],
+      "AmmoCgM2Icon": [
+        "Carl Gustaf M2 84 mm HEAT"
+      ],
+      "AmmoM202Icon": [
+        "M202 66 mm Incendiary",
+        "燃烧弹"
+      ],
+      "AmmoMroZIcon": [
+        "MRO-Z 73 mm Incendiary",
+        "燃烧弹"
+      ],
+      "AmmoOg9VIcon": [
+        "SPG-9 OG-9V"
+      ],
+      "AmmoPg9VIcon": [
+        "SPG-9 PG-9V"
+      ],
+      "AmmoPvpj1110HeIcon": [
+        "Pvpj 1110 · 90 mm HE"
+      ],
+      "AmmoPvpj1110HeatIcon": [
+        "Pvpj 1110 · 90 mm HEAT m/84"
+      ],
+      "AmmoRpg29Icon": [
+        "RPG-29 105 mm HEAT",
+        "吸血鬼"
+      ],
+      "AmmoRpg32Icon": [
+        "RPG-32 105 mm HEAT"
+      ]
+    },
+    "AmmoGrenadesIcon": {
+      "AmmoGrenadesIcon": [
+        "GRENADES"
+      ],
+      "Ammo30X29MmGrenadeIcon": [
+        "30×29mm",
+        "AGS-17",
+        "AGS-30"
+      ],
+      "Ammo40X53MmAirburstIcon": [
+        "40×53mm Airburst",
+        "Mk47",
+        "空爆"
+      ],
+      "Ammo40X53MmGrenadeIcon": [
+        "40×53mm",
+        "Mk19"
+      ],
+      "AmmoAgs40GrenadeIcon": [
+        "AGS-40 40 mm",
+        "40mm grenades"
+      ]
+    },
+    "AmmoRuTank115HeatIcon": {
+      "AmmoRuTank115HeatIcon": [
+        "RU · TANK 115 HEAT",
+        "破甲弹",
+        "115mm HEAT"
+      ],
+      "Ammo3Bk16MIcon": [
+        "100 mm 3BK16M HEAT"
+      ]
+    },
+    "AmmoRuTank115ApIcon": {
+      "AmmoRuTank115ApIcon": [
+        "RU · TANK 115 AP",
+        "穿甲弹",
+        "APFSDS",
+        "3BM36 AP Kamerger"
+      ],
+      "Ammo3Bm34Icon": [
+        "100 mm 3BM34 AP Valschik"
+      ]
+    },
+    "AmmoRuBmp100HeIcon": {
+      "AmmoRuBmp100HeIcon": [
+        "RU · BMP 100 HE",
+        "高爆弹",
+        "榴弹"
+      ],
+      "Ammo3Uof19Icon": [
+        "100mm 3UOF19"
+      ],
+      "AmmoVishnyaIcon": [
+        "100mm Vishnya"
+      ]
+    },
+    "AmmoHellfire2Icon": {
+      "AmmoHellfire2Icon": [
+        "HELLFIRE 2",
+        "地狱火",
+        "海尔法",
+        "AGM114"
+      ],
+      "AmmoAgm114KIcon": [
+        "AGM-114K Hellfire",
+        "地狱火",
+        "海尔法"
+      ],
+      "AmmoAgm114MIcon": [
+        "AGM-114M Hellfire",
+        "地狱火",
+        "海尔法"
+      ],
+      "AmmoAgm65HIcon": [
+        "AGM-65H Maverick",
+        "小牛"
+      ],
+      "AmmoAgm88HarmIcon": [
+        "AGM-88 HARM",
+        "哈姆"
+      ],
+      "AmmoKh29MlIcon": [
+        "Kh-29ML"
+      ],
+      "AmmoKh29TdIcon": [
+        "Kh-29TD"
+      ],
+      "AmmoKh38MIcon": [
+        "Kh-38M"
+      ]
+    },
+    "AmmoAgm86Icon": {
+      "AmmoAgm86Icon": [
+        "AGM-86"
+      ],
+      "AmmoAgm181ALrsoIcon": [
+        "AGM-181A LRSO",
+        "核弹"
+      ],
+      "AmmoAgm86BIcon": [
+        "AGM-86B ALCM",
+        "核弹"
+      ],
+      "AmmoAgm86DIcon": [
+        "AGM-86D"
+      ],
+      "AmmoKh101Icon": [
+        "Kh-101"
+      ],
+      "AmmoKh102Icon": [
+        "Kh-102 Nuke",
+        "核弹"
+      ],
+      "AmmoKh32Icon": [
+        "Kh-32"
+      ],
+      "AmmoKh47M2Icon": [
+        "Kh-47M2 Kinzhal",
+        "匕首"
+      ],
+      "AmmoKh555Icon": [
+        "Kh-555"
+      ],
+      "AmmoKh55SmIcon": [
+        "Kh-55SM"
+      ]
+    },
+    "AmmoTomahawkIcon": {
+      "AmmoTomahawkIcon": [
+        "Tomahawk round",
+        "战斧",
+        "战斧导弹",
+        "巡航导弹",
+        "Tomahawk"
+      ],
+      "AmmoAgm84Icon": [
+        "AGM-84 SLAM-ER"
+      ],
+      "AmmoJassmIcon": [
+        "JASSM"
+      ],
+      "AmmoJsmIcon": [
+        "JSM"
+      ],
+      "AmmoKh59Mk2Icon": [
+        "Kh-59MK2"
+      ],
+      "AmmoKh59MkIcon": [
+        "Kh-59MK"
+      ]
+    },
+    "AmmoTorM3Icon": {
+      "AmmoTorM3Icon": [
+        "TOR M3",
+        "道尔"
+      ],
+      "AmmoAim174Icon": [
+        "AIM-174"
+      ],
+      "AmmoAim260Icon": [
+        "AIM-260",
+        "JATM"
+      ],
+      "AmmoAim7MIcon": [
+        "AIM-7M",
+        "麻雀",
+        "Sparrow"
+      ],
+      "AmmoR27ErIcon": [
+        "R-27ER"
+      ],
+      "AmmoR27EtIcon": [
+        "R-27ET"
+      ],
+      "AmmoR27TIcon": [
+        "R-27T"
+      ],
+      "AmmoR37Icon": [
+        "R-37"
+      ],
+      "AmmoR73Icon": [
+        "R-73"
+      ],
+      "AmmoR771Icon": [
+        "R-77-1"
+      ],
+      "AmmoRim116Icon": [
+        "RIM-116",
+        "SeaRAM"
+      ],
+      "AmmoStrela9M333Icon": [
+        "Strela-10 9M333"
+      ]
+    },
+    "AmmoStingerIcon": {
+      "AmmoStingerIcon": [
+        "STINGER",
+        "毒刺",
+        "FIM92"
+      ],
+      "AmmoAim92Icon": [
+        "AIM-92 Stinger",
+        "毒刺"
+      ],
+      "AmmoGromIcon": [
+        "Grom"
+      ],
+      "AmmoIglaNIcon": [
+        "Igla-N",
+        "针式"
+      ],
+      "AmmoIglaSIcon": [
+        "Igla-S",
+        "针式"
+      ],
+      "AmmoMistral3Icon": [
+        "Mistral-3",
+        "西北风"
+      ],
+      "AmmoPiorunIcon": [
+        "Piorun"
+      ],
+      "AmmoRbs70BolidIcon": [
+        "RBS 70 Bolid"
+      ],
+      "AmmoStingerFIcon": [
+        "FIM-92F Stinger",
+        "毒刺"
+      ],
+      "AmmoStingerJIcon": [
+        "FIM-92J Stinger",
+        "毒刺"
+      ],
+      "AmmoStingerKIcon": [
+        "FIM-92K Stinger",
+        "毒刺"
+      ]
+    },
+    "AmmoRuBmp100AtgmIcon": {
+      "AmmoRuBmp100AtgmIcon": [
+        "RU · BMP 100 ATGM"
+      ],
+      "AmmoArkanIcon": [
+        "Arkan 9M117"
+      ],
+      "AmmoArkanMIcon": [
+        "Arkan-M 9M117M1"
+      ]
+    },
+    "AmmoAtakaIcon": {
+      "AmmoAtakaIcon": [
+        "ATAKA",
+        "攻击",
+        "9M120M",
+        "Ataka-M 9M120M"
+      ],
+      "AmmoAtaka9M120FIcon": [
+        "Ataka-M 9M120F",
+        "攻击"
+      ]
+    },
+    "AmmoSmawHedpIcon": {
+      "AmmoSmawHedpIcon": [
+        "SMAW HEDP"
+      ],
+      "AmmoB300Icon": [
+        "B-300 82 mm HE",
+        "82mm high-explosive"
+      ],
+      "AmmoC90CrIcon": [
+        "C90-CR 90 mm Dual Purpose"
+      ],
+      "AmmoCgM3HeIcon": [
+        "Carl Gustaf M3 84 mm HE"
+      ],
+      "AmmoM141HedpIcon": [
+        "M141 SMAW-D 84 mm HEDP"
+      ],
+      "AmmoM141HitIcon": [
+        "M141 SMAW-D HIT 84 mm HE"
+      ],
+      "AmmoSmawNeIcon": [
+        "SMAW NE 84 mm Thermobaric",
+        "温压弹"
+      ]
+    },
+    "AmmoRuMortar240Icon": {
+      "AmmoRuMortar240Icon": [
+        "RU · MORTAR 240",
+        "240mm HE"
+      ],
+      "AmmoB6112Icon": [
+        "B61-12 Nuke",
+        "核弹"
+      ],
+      "AmmoCbu78Icon": [
+        "CBU-78 500 lb",
+        "集束炸弹"
+      ],
+      "AmmoCbu87Icon": [
+        "CBU-87",
+        "集束炸弹"
+      ],
+      "AmmoFab1500Icon": [
+        "FAB-1500 1500 kg"
+      ],
+      "AmmoFab250Icon": [
+        "FAB-250 250 kg"
+      ],
+      "AmmoFab3000Icon": [
+        "FAB-3000 3000 kg"
+      ],
+      "AmmoFab500Icon": [
+        "FAB-500"
+      ],
+      "AmmoFab9000Icon": [
+        "FAB-9000 9000 kg"
+      ],
+      "AmmoGbu53Icon": [
+        "GBU-53 Stormbreaker"
+      ],
+      "AmmoGbu54Icon": [
+        "GBU-54 500 lb"
+      ],
+      "AmmoGbu55Icon": [
+        "GBU-55 1000 lb"
+      ],
+      "AmmoGbu56Icon": [
+        "GBU-56 2000 lb"
+      ],
+      "AmmoGbu57Icon": [
+        "GBU-57 MOP"
+      ],
+      "AmmoJsowIcon": [
+        "JSOW 1000 lb"
+      ],
+      "AmmoKab1500Icon": [
+        "KAB-1500 1500 kg"
+      ],
+      "AmmoKab500Icon": [
+        "KAB-500 500 kg"
+      ],
+      "AmmoKab50Icon": [
+        "KAB-50"
+      ],
+      "AmmoMk77Icon": [
+        "Mk 77 750 lb",
+        "燃烧弹"
+      ],
+      "AmmoMk82Icon": [
+        "Mk 82 500 lb"
+      ],
+      "AmmoMk83Icon": [
+        "Mk 83 1000 lb"
+      ],
+      "AmmoMk84Icon": [
+        "Mk 84 2000 lb"
+      ],
+      "AmmoOdab500Icon": [
+        "ODAB-500",
+        "温压弹"
+      ],
+      "AmmoOfab100Icon": [
+        "OFAB-100 100 kg"
+      ],
+      "AmmoPbk500UIcon": [
+        "PBK-500U",
+        "集束炸弹"
+      ],
+      "AmmoRbk250Icon": [
+        "RBK-250 250 kg",
+        "集束炸弹"
+      ],
+      "AmmoRbk500Icon": [
+        "RBK-500",
+        "集束炸弹"
+      ],
+      "AmmoZb500Icon": [
+        "ZB-500",
+        "燃烧弹"
+      ]
+    },
+    "AmmoApkwsIcon": {
+      "AmmoApkwsIcon": [
+        "APKWS"
+      ],
+      "AmmoDagrIcon": [
+        "DAGR"
+      ],
+      "AmmoS8LIcon": [
+        "S-8L 80 mm",
+        "80mm S-8L"
+      ]
+    },
+    "AmmoUsTank120HeIcon": {
+      "AmmoUsTank120HeIcon": [
+        "US · TANK 120 HE",
+        "高爆弹",
+        "榴弹"
+      ],
+      "AmmoDm11Icon": [
+        "DM11"
+      ],
+      "AmmoM1147Icon": [
+        "M1147 HE"
+      ],
+      "AmmoMk324Icon": [
+        "Mk324 HE"
+      ],
+      "AmmoUs165MmHeshIcon": [
+        "165 mm HESH"
+      ]
+    },
+    "AmmoUsTank120HeatIcon": {
+      "AmmoUsTank120HeatIcon": [
+        "US · TANK 120 HEAT",
+        "破甲弹"
+      ],
+      "AmmoDm12A1Icon": [
+        "DM12A1"
+      ],
+      "AmmoM830A1Icon": [
+        "M830A1 HEAT"
+      ],
+      "AmmoM830Icon": [
+        "M830 HEAT"
+      ]
+    },
+    "AmmoUsTank120ApIcon": {
+      "AmmoUsTank120ApIcon": [
+        "US · TANK 120 AP",
+        "穿甲弹",
+        "APFSDS"
+      ],
+      "AmmoDm63A1Icon": [
+        "DM63A1 APFSDS"
+      ],
+      "AmmoDm73Icon": [
+        "DM73 APFSDS"
+      ],
+      "AmmoM829A1Icon": [
+        "M829A1 APFSDS"
+      ],
+      "AmmoM829A2Icon": [
+        "M829A2 APFSDS"
+      ],
+      "AmmoM829A3Icon": [
+        "M829A3 APFSDS"
+      ],
+      "AmmoM829A4Icon": [
+        "M829A4 APFSDS"
+      ],
+      "AmmoM900A1Icon": [
+        "105 mm APFSDS M900A1",
+        "M900A1 APFSDS",
+        "105mm APFSDS M900A1"
+      ]
+    },
+    "AmmoFagotIcon": {
+      "AmmoFagotIcon": [
+        "FAGOT",
+        "Fagot 9M111-2"
+      ],
+      "AmmoFagotMIcon": [
+        "Fagot-M 9M111M",
+        "Fagot 9M111M"
+      ]
+    },
+    "AmmoGradIcon": {
+      "AmmoGradIcon": [
+        "GRAD",
+        "冰雹"
+      ],
+      "AmmoGrad122ClusterIcon": [
+        "Grad 122 mm Cluster",
+        "冰雹",
+        "子母弹"
+      ],
+      "AmmoGrad122HeIcon": [
+        "Grad 122 mm HE",
+        "冰雹",
+        "高爆弹"
+      ],
+      "AmmoGrad122IncendiaryIcon": [
+        "Grad 122 mm Incendiary",
+        "冰雹",
+        "燃烧弹"
+      ],
+      "AmmoGrad122SmokeIcon": [
+        "Grad 122 mm Smoke",
+        "冰雹",
+        "烟雾弹"
+      ],
+      "AmmoOgon140HeIcon": [
+        "A-22 Ogon 140 mm HE",
+        "高爆弹"
+      ]
+    },
+    "AmmoRuTank125AtgmIcon": {
+      "AmmoRuTank125AtgmIcon": [
+        "RU · TANK 125 ATGM"
+      ],
+      "AmmoInvarIcon": [
+        "Invar 9M119"
+      ],
+      "AmmoInvarM1Icon": [
+        "Invar-M1 9M119M1"
+      ],
+      "AmmoInvarMIcon": [
+        "Invar-M 9M119M"
+      ],
+      "AmmoSokolVIcon": [
+        "Sokol-V"
+      ],
+      "AmmoSprinterIcon": [
+        "Sprinter 9M119M3"
+      ]
+    },
+    "AmmoS350Icon": {
+      "AmmoS350Icon": [
+        "S-350",
+        "S350",
+        "勇士",
+        "9M96"
+      ],
+      "AmmoIrisTSlmIcon": [
+        "IRIS-T SLM"
+      ]
+    },
+    "AmmoIskanderMIcon": {
+      "AmmoIskanderMIcon": [
+        "ISKANDER M",
+        "伊斯坎德尔"
+      ],
+      "AmmoIskander9M7231FIcon": [
+        "9M723-1F",
+        "伊斯坎德尔",
+        "高爆弹"
+      ],
+      "AmmoIskander9M7231K5Icon": [
+        "9M723-1K5",
+        "伊斯坎德尔",
+        "子母弹"
+      ]
+    },
+    "AmmoJagmIcon": {
+      "AmmoJagmIcon": [
+        "JAGM"
+      ],
+      "AmmoJagmMrIcon": [
+        "JAGM-MR"
+      ]
+    },
+    "AmmoKornetIcon": {
+      "AmmoKornetIcon": [
+        "KORNET",
+        "短号",
+        "9M133"
+      ],
+      "AmmoKhBplaIcon": [
+        "Kh-BPLA"
+      ],
+      "AmmoKornet9M133FIcon": [
+        "Kornet 9M133F",
+        "短号"
+      ],
+      "AmmoKornet9M133Fm2Icon": [
+        "Kornet 9M133FM-2",
+        "短号"
+      ],
+      "AmmoKornet9M133M2Icon": [
+        "Kornet 9M133M-2",
+        "短号"
+      ]
+    },
+    "AmmoKhrizantemaIcon": {
+      "AmmoKhrizantemaIcon": [
+        "KHRIZANTEMA",
+        "9M123"
+      ],
+      "AmmoKhrizantema9M123FIcon": [
+        "Khrizantema 9M123F",
+        "菊花"
+      ]
+    },
+    "AmmoUsMortar120LaserIcon": {
+      "AmmoUsMortar120LaserIcon": [
+        "US · MORTAR 120 LASER",
+        "激光制导"
+      ],
+      "AmmoKitolov2Icon": [
+        "120 mm Kitolov-2",
+        "激光制导"
+      ],
+      "AmmoPermIcon": [
+        "120 mm PERM",
+        "激光制导"
+      ],
+      "AmmoPgmmIcon": [
+        "120 mm PGMM",
+        "激光制导"
+      ]
+    },
+    "AmmoKonkursMIcon": {
+      "AmmoKonkursMIcon": [
+        "KONKURS M",
+        "竞赛",
+        "9M113M"
+      ],
+      "AmmoKonkurs9M113FIcon": [
+        "Konkurs 9M113F",
+        "竞赛"
+      ]
+    },
+    "AmmoRuArtillery152LaserIcon": {
+      "AmmoRuArtillery152LaserIcon": [
+        "RU · ARTILLERY 152 LASER",
+        "激光制导"
+      ],
+      "AmmoKrasnopolDIcon": [
+        "152 mm Krasnopol-D",
+        "红土地",
+        "激光制导"
+      ],
+      "AmmoKrasnopolMIcon": [
+        "152 mm Krasnopol-M",
+        "红土地",
+        "激光制导",
+        "152mm Krasnopol-M"
+      ],
+      "AmmoRuArtillery203LaserIcon": [
+        "203 mm Guided HE",
+        "203mm HE Guid",
+        "激光制导"
+      ]
+    },
+    "AmmoUsTank105HeIcon": {
+      "AmmoUsTank105HeIcon": [
+        "US · TANK 105 HE",
+        "高爆弹",
+        "榴弹",
+        "105mm HE"
+      ],
+      "AmmoM393A1Icon": [
+        "M393A1 HESH"
+      ],
+      "AmmoUs152MmHeIcon": [
+        "US · 152 mm HE"
+      ],
+      "AmmoUs152MmHeatIcon": [
+        "US · 152 mm HEAT"
+      ]
+    },
+    "AmmoM72Icon": {
+      "AmmoM72Icon": [
+        "M72"
+      ],
+      "AmmoM72HeIcon": [
+        "M72 66 mm HE",
+        "高爆弹"
+      ],
+      "AmmoM72HeatIcon": [
+        "M72 66 mm HEAT",
+        "破甲弹"
+      ]
+    },
+    "AmmoRuTank125ApIcon": {
+      "AmmoRuTank125ApIcon": [
+        "RU · TANK 125 AP",
+        "穿甲弹",
+        "APFSDS"
+      ],
+      "AmmoMangoIcon": [
+        "125 mm AP Mango"
+      ],
+      "AmmoMangoMIcon": [
+        "125 mm AP Mango-M"
+      ],
+      "AmmoSvinets1Icon": [
+        "125 mm AP Svinets-1"
+      ],
+      "AmmoSvinets2Icon": [
+        "125 mm AP Svinets-2"
+      ],
+      "AmmoSvinetsIcon": [
+        "125 mm AP Svinets"
+      ],
+      "AmmoVakuumIcon": [
+        "125 mm AP Vakuum"
+      ],
+      "AmmoVantIcon": [
+        "125 mm AP Vant"
+      ]
+    },
+    "AmmoTow2AIcon": {
+      "AmmoTow2AIcon": [
+        "TOW 2A",
+        "陶式",
+        "TOW-2A"
+      ],
+      "AmmoMapatsIcon": [
+        "MAPATS"
+      ]
+    },
+    "AmmoMetisMIcon": {
+      "AmmoMetisMIcon": [
+        "METIS M",
+        "9M131"
+      ],
+      "AmmoMetisIcon": [
+        "Metis 9M115"
+      ],
+      "AmmoMetisM1Icon": [
+        "Metis-M1 9M131M"
+      ]
+    },
+    "AmmoKonkursIcon": {
+      "AmmoKonkursIcon": [
+        "KONKURS",
+        "竞赛",
+        "9M113"
+      ],
+      "AmmoMilanErIcon": [
+        "Milan ER",
+        "米兰"
+      ]
+    },
+    "AmmoRuTank115HeIcon": {
+      "AmmoRuTank115HeIcon": [
+        "RU · TANK 115 HE",
+        "高爆弹",
+        "榴弹",
+        "115mm HE"
+      ],
+      "AmmoMt12HeIcon": [
+        "MT-12 100 mm HE"
+      ]
+    },
+    "AmmoPg7LIcon": {
+      "AmmoPg7LIcon": [
+        "PG 7L",
+        "PG-7VL"
+      ],
+      "AmmoPg7VmIcon": [
+        "PG-7VM"
+      ],
+      "AmmoPg7VsIcon": [
+        "PG-7VS"
+      ]
+    },
+    "AmmoRuTank125HeatIcon": {
+      "AmmoRuTank125HeatIcon": [
+        "RU · TANK 125 HEAT",
+        "破甲弹",
+        "125mm HEAT"
+      ],
+      "AmmoPt76HeatIcon": [
+        "PT-76 76 mm HEAT",
+        "水陆坦克"
+      ],
+      "AmmoRu120MmHeatIcon": [
+        "RU · 120 mm HEAT"
+      ],
+      "AmmoRu122MmHeatIcon": [
+        "RU · 122 mm HEAT"
+      ],
+      "AmmoRu152MmHeatIcon": [
+        "RU · 152 mm HEAT"
+      ]
+    },
+    "AmmoTow2BIcon": {
+      "AmmoTow2BIcon": [
+        "TOW 2B",
+        "陶式",
+        "TOW-2B"
+      ],
+      "AmmoRbs56Icon": [
+        "RBS 56"
+      ]
+    },
+    "AmmoBukM2Icon": {
+      "AmmoBukM2Icon": [
+        "BUK M2",
+        "山毛榉",
+        "9M317"
+      ],
+      "AmmoRim162Icon": [
+        "RIM-162 ESSM",
+        "海麻雀",
+        "RIM-162"
+      ]
+    },
+    "AmmoTbgIcon": {
+      "AmmoTbgIcon": [
+        "TBG",
+        "TBG-7V Thermobaric"
+      ],
+      "AmmoRmgIcon": [
+        "RMG 105 mm HEAT Thermobaric",
+        "温压弹"
+      ]
+    },
+    "AmmoRpg26Icon": {
+      "AmmoRpg26Icon": [
+        "RPG-26",
+        "73mm HEAT"
+      ],
+      "AmmoRpg18Icon": [
+        "RPG-18 64 mm HEAT"
+      ]
+    },
+    "AmmoRpg27Icon": {
+      "AmmoRpg27Icon": [
+        "RPG-27",
+        "105mm HEAT"
+      ],
+      "AmmoRpg28Icon": [
+        "RPG-28 125 mm HEAT"
+      ],
+      "AmmoRshg1Icon": [
+        "RShG-1 Thermobaric",
+        "温压弹"
+      ]
+    },
+    "AmmoRpoIcon": {
+      "AmmoRpoIcon": [
+        "RPO",
+        "Thermobaric rocket",
+        "RPO-A"
+      ],
+      "AmmoRpoMIcon": [
+        "RPO-M",
+        "温压弹"
+      ]
+    },
+    "AmmoRuArtillery152MmIcon": {
+      "AmmoRuArtillery152MmIcon": [
+        "RU · ARTILLERY 152mm",
+        "152mm HE"
+      ],
+      "AmmoRu130MmAaIcon": [
+        "AK-130 130 mm AA",
+        "防空"
+      ],
+      "AmmoRu130MmHeIcon": [
+        "AK-130 130 mm HE",
+        "高爆弹"
+      ],
+      "AmmoRu152MmClusterIcon": [
+        "152 mm Cluster",
+        "子母弹"
+      ],
+      "AmmoRu152MmHeRapIcon": [
+        "152 mm HE-RAP"
+      ],
+      "AmmoUs127MmAaIcon": [
+        "Mark 45 127 mm AA",
+        "防空"
+      ],
+      "AmmoUs127MmHeIcon": [
+        "Mark 45 127 mm HE",
+        "高爆弹"
+      ]
+    },
+    "AmmoRuMortar120Icon": {
+      "AmmoRuMortar120Icon": [
+        "RU · MORTAR 120",
+        "120mm HE"
+      ],
+      "AmmoRuMortar120ClusterIcon": [
+        "120 mm Cluster",
+        "子母弹"
+      ],
+      "AmmoRuMortar120HeRapIcon": [
+        "RU · 120 mm HE-RAP"
+      ],
+      "AmmoRuMortar82HeIcon": [
+        "82 mm HE",
+        "高爆弹"
+      ],
+      "AmmoRuMortar82HeatIcon": [
+        "82 mm HEAT",
+        "破甲弹"
+      ]
+    },
+    "AmmoRuMortar120SmokeIcon": {
+      "AmmoRuMortar120SmokeIcon": [
+        "RU · MORTAR 120 SMOKE",
+        "烟雾弹",
+        "120mm smoke"
+      ],
+      "AmmoRuMortar82SmokeIcon": [
+        "82 mm Smoke",
+        "烟雾弹"
+      ]
+    },
+    "AmmoS300Icon": {
+      "AmmoS300Icon": [
+        "S-300",
+        "S300",
+        "防空"
+      ],
+      "AmmoS30048N6Icon": [
+        "S-300 48N6"
+      ],
+      "AmmoS30048N6P01Icon": [
+        "S-300 48N6P-01"
+      ],
+      "AmmoS40040N6Icon": [
+        "S-400 40N6",
+        "凯旋"
+      ]
+    },
+    "AmmoS8Icon": {
+      "AmmoS8Icon": [
+        "S-8",
+        "80mm S-8"
+      ],
+      "AmmoS8KomIcon": [
+        "80 mm S-8KOM"
+      ]
+    },
+    "AmmoShturmBIcon": {
+      "AmmoShturmBIcon": [
+        "SHTURM B",
+        "9M114M"
+      ],
+      "AmmoShturm9M114FIcon": [
+        "Shturm 9M114F"
+      ]
+    },
+    "AmmoSmerchIcon": {
+      "AmmoSmerchIcon": [
+        "SMERCH",
+        "龙卷风",
+        "300mm HE"
+      ],
+      "AmmoSmerchClusterIcon": [
+        "Smerch 300 mm Cluster",
+        "龙卷风",
+        "子母弹"
+      ]
+    },
+    "AmmoPancirS1Icon": {
+      "AmmoPancirS1Icon": [
+        "PANCIR S1",
+        "铠甲",
+        "铠甲S1",
+        "57Eh6E",
+        "57E6E"
+      ],
+      "AmmoSosnaIcon": [
+        "Sosna 9M340"
+      ],
+      "AmmoTunguskaIcon": [
+        "Tunguska 9M311",
+        "通古斯卡"
+      ]
+    },
+    "AmmoJavelinIcon": {
+      "AmmoJavelinIcon": [
+        "Javelin missile",
+        "标枪",
+        "Javelin"
+      ],
+      "AmmoSpikeLrIcon": [
+        "Spike LR",
+        "长钉"
+      ],
+      "AmmoSpikeSrIcon": [
+        "Spike-SR",
+        "长钉"
+      ]
+    },
+    "AmmoRuTank125HeIcon": {
+      "AmmoRuTank125HeIcon": [
+        "RU · TANK 125 HE",
+        "高爆弹",
+        "榴弹",
+        "125mm HE"
+      ],
+      "AmmoTelnikIcon": [
+        "125 mm HE Telnik"
+      ]
+    },
+    "AmmoTochkaUIcon": {
+      "AmmoTochkaUIcon": [
+        "TOCHKA U",
+        "圆点"
+      ],
+      "AmmoTochka9M791FIcon": [
+        "9M79-1F",
+        "圆点",
+        "高爆弹"
+      ],
+      "AmmoTochka9M791KIcon": [
+        "9M79-1K",
+        "圆点",
+        "子母弹"
+      ]
+    },
+    "AmmoMiclicIcon": {
+      "AmmoMiclicIcon": [
+        "MICLIC"
+      ],
+      "AmmoUr77Icon": [
+        "UR-77",
+        "扫雷"
+      ]
+    },
+    "AmmoUsArtillery105Icon": {
+      "AmmoUsArtillery105Icon": [
+        "US · ARTILLERY 105",
+        "105mm HE"
+      ],
+      "AmmoUsArtillery105ClusterIcon": [
+        "105 mm Cluster",
+        "子母弹"
+      ],
+      "AmmoUsArtillery105HeRapIcon": [
+        "105 mm HE-RAP"
+      ]
+    },
+    "AmmoUsArtillery155Icon": {
+      "AmmoUsArtillery155Icon": [
+        "US · ARTILLERY 155",
+        "155mm HE"
+      ],
+      "AmmoUsArtillery155ClusterIcon": [
+        "155 mm Cluster",
+        "子母弹"
+      ],
+      "AmmoUsArtillery155HeRapIcon": [
+        "155 mm HE-RAP"
+      ]
+    },
+    "AmmoUsMortar120Icon": {
+      "AmmoUsMortar120Icon": [
+        "US · MORTAR 120",
+        "120mm HE"
+      ],
+      "AmmoUsMortar120HeRapIcon": [
+        "US · 120 mm HE-RAP"
+      ],
+      "AmmoUsMortar81HeIcon": [
+        "81 mm HE"
+      ]
+    },
+    "AmmoUsMortar120SmokeIcon": {
+      "AmmoUsMortar120SmokeIcon": [
+        "US · MORTAR 120 SMOKE",
+        "烟雾弹",
+        "120mm smoke"
+      ],
+      "AmmoUsMortar81SmokeIcon": [
+        "81 mm Smoke",
+        "烟雾弹"
+      ]
+    },
+    "AmmoUsArtillery155LaserExcaliburIcon": {
+      "AmmoUsArtillery155LaserExcaliburIcon": [
+        "US · ARTILLERY 155 LASER EXCALIBUR",
+        "激光制导",
+        "Excalibur",
+        "155mm Excalibur"
+      ],
+      "AmmoVulcanoIcon": [
+        "155 mm Vulcano",
+        "激光制导"
+      ]
+    },
+    "AmmoZmbSmokeIcon": {
+      "AmmoZmbSmokeIcon": [
+        "ZMB SMOKE",
+        "烟雾弹",
+        "僵尸",
+        "丧尸",
+        "Gas explosion"
+      ],
+      "AmmoZmbExplosionIcon": [
+        "Explosion",
+        "僵尸",
+        "丧尸"
+      ]
+    },
+    "AmmoZmbTeethIcon": {
+      "AmmoZmbTeethIcon": [
+        "ZMB TEETH",
+        "僵尸",
+        "丧尸",
+        "Teeth"
+      ],
+      "AmmoZmbNailsIcon": [
+        "Nails",
+        "僵尸",
+        "丧尸"
+      ]
+    },
+    "AmmoZmbAcidIcon": {
+      "AmmoZmbAcidIcon": [
+        "ZMB ACID",
+        "僵尸",
+        "丧尸",
+        "Spit"
+      ],
+      "AmmoZmbSwarmIcon": [
+        "Swarm",
+        "僵尸",
+        "丧尸"
+      ]
+    },
+    "WeaponGiazintIcon": {
+      "WeaponGiazintIcon": [
+        "GIAZINT",
+        "2A37 152mm"
+      ],
+      "Weapon2A361Icon": [
+        "2A36-1 152mm",
+        "Giatsint-K"
+      ]
+    },
+    "Weapon2A46MIcon": {
+      "Weapon2A46MIcon": [
+        "2A46M",
+        "2A46M 125mm"
+      ],
+      "Weapon2A46Icon": [
+        "2A46 125mm"
+      ],
+      "Weapon2A46M1Icon": [
+        "2A46M-1"
+      ],
+      "Weapon2A46M2Icon": [
+        "2A46M-2"
+      ],
+      "Weapon2A46M4Icon": [
+        "2A46M-4"
+      ],
+      "Weapon2A46M501Icon": [
+        "2A46M-5-01"
+      ],
+      "Weapon2A751Icon": [
+        "2A75-1 125mm"
+      ],
+      "Weapon2A75Icon": [
+        "2A75 125mm"
+      ]
+    },
+    "WeaponNonaIcon": {
+      "WeaponNonaIcon": [
+        "NONA",
+        "2A51 120mm"
+      ],
+      "Weapon2A51MIcon": [
+        "2A51M 120mm"
+      ]
+    },
+    "WeaponAgs30VehIcon": {
+      "WeaponAgs30VehIcon": [
+        "AGS30 VEH",
+        "AG-30"
+      ],
+      "WeaponAgs40VehIcon": [
+        "AGS-40 (vehicle)",
+        "车载"
+      ]
+    },
+    "WeaponAim9XMissileIcon": {
+      "WeaponAim9XMissileIcon": [
+        "AIM 9X MISSILE",
+        "导弹",
+        "AIM9",
+        "响尾蛇",
+        "Sidewinder"
+      ],
+      "WeaponAim9SlamraamIcon": [
+        "AIM-9 · SLAMRAAM",
+        "响尾蛇"
+      ]
+    },
+    "WeaponHydraX19PylonIcon": {
+      "WeaponHydraX19PylonIcon": [
+        "HYDRA x19 PYLON",
+        "挂架",
+        "挂载",
+        "pylon",
+        "九头蛇",
+        "Hydra"
+      ],
+      "WeaponApkwsX19PylonIcon": [
+        "APKWS ×19",
+        "挂架",
+        "pylon"
+      ]
+    },
+    "WeaponHydraX7PylonIcon": {
+      "WeaponHydraX7PylonIcon": [
+        "HYDRA x7 PYLON",
+        "挂架",
+        "挂载",
+        "pylon",
+        "九头蛇",
+        "Hydra"
+      ],
+      "WeaponApkwsX7PylonIcon": [
+        "APKWS ×7",
+        "Hydra APKWS",
+        "挂架",
+        "pylon"
+      ]
+    },
+    "WeaponM270Icon": {
+      "WeaponM270Icon": [
+        "M270",
+        "多管火箭炮",
+        "M269 227mm"
+      ],
+      "WeaponAtacmsX2Icon": [
+        "ATACMS ×2",
+        "陆军战术导弹"
+      ]
+    },
+    "WeaponAtakaIcon": {
+      "WeaponAtakaIcon": [
+        "ATAKA",
+        "攻击"
+      ],
+      "WeaponAtakaTIcon": [
+        "Ataka-T",
+        "攻击"
+      ]
+    },
+    "WeaponKokonX4PylonIcon": {
+      "WeaponKokonX4PylonIcon": [
+        "KOKON x4 PYLON",
+        "挂架",
+        "挂载",
+        "pylon",
+        "Kokon"
+      ],
+      "WeaponAtakaX4PylonIcon": [
+        "Ataka ×4",
+        "攻击",
+        "挂架",
+        "pylon"
+      ]
+    },
+    "WeaponKokonX6PylonIcon": {
+      "WeaponKokonX6PylonIcon": [
+        "KOKON x6 PYLON",
+        "挂架",
+        "挂载",
+        "pylon"
+      ],
+      "WeaponAtakaX6PylonIcon": [
+        "Ataka ×6",
+        "挂架",
+        "攻击",
+        "pylon"
+      ]
+    },
+    "WeaponKokonX8PylonIcon": {
+      "WeaponKokonX8PylonIcon": [
+        "KOKON x8 PYLON",
+        "挂架",
+        "挂载",
+        "pylon",
+        "Kokon"
+      ],
+      "WeaponAtakaX8PylonIcon": [
+        "Ataka ×8",
+        "攻击",
+        "挂架",
+        "pylon"
+      ]
+    },
+    "WeaponTowX2Icon": {
+      "WeaponTowX2Icon": [
+        "TOW x2",
+        "挂架",
+        "挂载",
+        "pylon",
+        "陶式",
+        "TOW-2"
+      ],
+      "WeaponBlaamX2Icon": [
+        "BLAAM ×2",
+        "陶式",
+        "TOW-BB"
+      ]
+    },
+    "WeaponKonkursVehicalIcon": {
+      "WeaponKonkursVehicalIcon": [
+        "KONKURS VEHICAL",
+        "竞赛",
+        "Konkurs-M"
+      ],
+      "WeaponFagotMVehicleIcon": [
+        "Fagot-M (vehicle)",
+        "车载"
+      ],
+      "WeaponFagotVehicleIcon": [
+        "Fagot (vehicle)",
+        "车载"
+      ]
+    },
+    "WeaponGau12UEqualizerIcon": {
+      "WeaponGau12UEqualizerIcon": [
+        "GAU12U EQUALIZER",
+        "机炮",
+        "GAU-12 25mm",
+        "GAU-12 Equalizer"
+      ],
+      "WeaponGau22Icon": [
+        "GAU-22"
+      ]
+    },
+    "WeaponIglaNZrkIcon": {
+      "WeaponIglaNZrkIcon": [
+        "IGLA N ZRK",
+        "针式",
+        "Igla-N"
+      ],
+      "WeaponIglaSZrkIcon": [
+        "Igla-S (vehicle)",
+        "针式",
+        "车载"
+      ],
+      "WeaponVerbaZrkIcon": [
+        "Verba (vehicle)",
+        "柳树",
+        "车载"
+      ]
+    },
+    "WeaponInfAk74MGpIcon": {
+      "WeaponInfAk74MGpIcon": [
+        "AK-74M GP",
+        "步兵",
+        "infantry",
+        "下挂",
+        "榴弹",
+        "grenade launcher",
+        "卡拉什尼科夫",
+        "AK74",
+        "GP-34"
+      ],
+      "WeaponInfAk74Gp25Icon": [
+        "AK-74 GP-25",
+        "步兵",
+        "infantry",
+        "下挂",
+        "榴弹",
+        "grenade launcher",
+        "卡拉什尼科夫"
+      ]
+    },
+    "WeaponInfAk74MIcon": {
+      "WeaponInfAk74MIcon": [
+        "AK-74M",
+        "步兵",
+        "infantry",
+        "卡拉什尼科夫",
+        "AK74"
+      ],
+      "WeaponInfAk74Icon": [
+        "AK-74",
+        "步兵",
+        "infantry",
+        "卡拉什尼科夫"
+      ]
+    },
+    "WeaponInfAt4Icon": {
+      "WeaponInfAt4Icon": [
+        "AT4",
+        "步兵",
+        "infantry"
+      ],
+      "WeaponInfAt4CsHpIcon": [
+        "AT4CS HP",
+        "步兵",
+        "infantry"
+      ],
+      "WeaponInfAt4CsRsIcon": [
+        "AT4CS-RS",
+        "步兵",
+        "infantry"
+      ]
+    },
+    "WeaponInfM1014Icon": {
+      "WeaponInfM1014Icon": [
+        "M1014",
+        "步兵",
+        "infantry"
+      ],
+      "WeaponInfBenelliM4Icon": [
+        "Benelli M4",
+        "步兵",
+        "infantry",
+        "伯奈利"
+      ]
+    },
+    "WeaponInfG36Icon": {
+      "WeaponInfG36Icon": [
+        "G36",
+        "步兵",
+        "infantry"
+      ],
+      "WeaponInfG36KIcon": [
+        "G36K",
+        "步兵",
+        "infantry"
+      ],
+      "WeaponInfG36Ka4Icon": [
+        "G36KA4",
+        "步兵",
+        "infantry"
+      ],
+      "WeaponInfG36Kv3Icon": [
+        "G36KV3",
+        "步兵",
+        "infantry"
+      ]
+    },
+    "WeaponInfIglaIcon": {
+      "WeaponInfIglaIcon": [
+        "IGLA",
+        "步兵",
+        "infantry",
+        "针式"
+      ],
+      "WeaponInfIglaDIcon": [
+        "Igla-D",
+        "步兵",
+        "infantry",
+        "针式"
+      ],
+      "WeaponInfIglaNIcon": [
+        "Igla-N",
+        "步兵",
+        "infantry",
+        "针式"
+      ],
+      "WeaponInfIglaSIcon": [
+        "Igla-S",
+        "步兵",
+        "infantry",
+        "针式"
+      ]
+    },
+    "WeaponInfJavelinIcon": {
+      "WeaponInfJavelinIcon": [
+        "Javelin launcher",
+        "步兵",
+        "infantry",
+        "标枪",
+        "标枪导弹",
+        "Javelin"
+      ],
+      "WeaponInfJavelinLwcluIcon": [
+        "Javelin LWCLU",
+        "步兵",
+        "infantry",
+        "标枪",
+        "轻型发射器"
+      ]
+    },
+    "WeaponInfM16A4M320Icon": {
+      "WeaponInfM16A4M320Icon": [
+        "M16A4 M320",
+        "步兵",
+        "infantry",
+        "下挂",
+        "榴弹",
+        "grenade launcher",
+        "突击步枪"
+      ],
+      "WeaponInfM16A4M203Icon": [
+        "M16A4 M203",
+        "步兵",
+        "infantry",
+        "榴弹",
+        "下挂",
+        "grenade launcher"
+      ]
+    },
+    "WeaponInfM240LIcon": {
+      "WeaponInfM240LIcon": [
+        "M240L",
+        "步兵",
+        "infantry",
+        "通用机枪"
+      ],
+      "WeaponInfM240L68Icon": [
+        "M240L 6.8",
+        "步兵",
+        "infantry",
+        "通用机枪"
+      ]
+    },
+    "WeaponInfMk46Icon": {
+      "WeaponInfMk46Icon": [
+        "MK46",
+        "步兵",
+        "infantry"
+      ],
+      "WeaponInfM249ParaIcon": [
+        "M249 Para",
+        "步兵",
+        "infantry"
+      ]
+    },
+    "WeaponInfCarlM4Icon": {
+      "WeaponInfCarlM4Icon": [
+        "Carl M4",
+        "步兵",
+        "infantry",
+        "M3E1 MAAWS",
+        "Carl Gustaf M4"
+      ],
+      "WeaponInfM3E1MaawsHeIcon": [
+        "M3E1 MAAWS HE",
+        "步兵",
+        "infantry",
+        "高爆"
+      ]
+    },
+    "WeaponInfLawIcon": {
+      "WeaponInfLawIcon": [
+        "LAW",
+        "步兵",
+        "infantry"
+      ],
+      "WeaponInfM72A10LawIcon": [
+        "M72A10 LAW",
+        "步兵",
+        "infantry"
+      ],
+      "WeaponInfM72A2LawIcon": [
+        "M72A2 LAW",
+        "步兵",
+        "infantry"
+      ],
+      "WeaponInfM72A3LawIcon": [
+        "M72A3 LAW",
+        "步兵",
+        "infantry"
+      ]
+    },
+    "WeaponInfMetisIcon": {
+      "WeaponInfMetisIcon": [
+        "METIS",
+        "步兵",
+        "infantry",
+        "Metis"
+      ],
+      "WeaponInfMetisM1Icon": [
+        "Metis-M1",
+        "步兵",
+        "infantry",
+        "Metys-M1"
+      ],
+      "WeaponInfMetisMIcon": [
+        "Metis-M",
+        "步兵",
+        "infantry"
+      ]
+    },
+    "WeaponInfRpg26Icon": {
+      "WeaponInfRpg26Icon": [
+        "RPG-26",
+        "步兵",
+        "infantry"
+      ],
+      "WeaponInfMroZIcon": [
+        "MRO-Z",
+        "步兵",
+        "infantry"
+      ],
+      "WeaponInfRshg2Icon": [
+        "RShG-2",
+        "步兵",
+        "infantry"
+      ]
+    },
+    "WeaponInfCarlM3Icon": {
+      "WeaponInfCarlM3Icon": [
+        "Carl M3",
+        "步兵",
+        "infantry",
+        "Carl Gustaf M3",
+        "M3 MAAWS"
+      ],
+      "WeaponInfRawsIcon": [
+        "RAWS",
+        "步兵",
+        "infantry"
+      ]
+    },
+    "WeaponInfRpg27Icon": {
+      "WeaponInfRpg27Icon": [
+        "RPG-27",
+        "步兵",
+        "infantry"
+      ],
+      "WeaponInfRmgIcon": [
+        "RMG",
+        "步兵",
+        "infantry"
+      ],
+      "WeaponInfRshg1Icon": [
+        "RShG-1",
+        "步兵",
+        "infantry"
+      ]
+    },
+    "WeaponInfScarhMk20Icon": {
+      "WeaponInfScarhMk20Icon": [
+        "SCARH MK20",
+        "步兵",
+        "infantry",
+        "特种部队战斗突击步枪",
+        "SCAR Mk.20"
+      ],
+      "WeaponInfScarhTprIcon": [
+        "SCAR-H TPR",
+        "步兵",
+        "infantry"
+      ]
+    },
+    "WeaponInfM141Icon": {
+      "WeaponInfM141Icon": [
+        "M141",
+        "步兵",
+        "infantry",
+        "SMAW-D"
+      ],
+      "WeaponInfSmawDHitIcon": [
+        "SMAW-D HIT",
+        "步兵",
+        "infantry"
+      ]
+    },
+    "WeaponInfSvdmIcon": {
+      "WeaponInfSvdmIcon": [
+        "SVDM",
+        "步兵",
+        "infantry",
+        "德拉贡诺夫"
+      ],
+      "WeaponInfSvdkIcon": [
+        "SVDK",
+        "步兵",
+        "infantry"
+      ],
+      "WeaponInfSvdsIcon": [
+        "SVD-S",
+        "步兵",
+        "infantry"
+      ]
+    },
+    "WeaponInfZmbAcidIcon": {
+      "WeaponInfZmbAcidIcon": [
+        "ZMB ACID",
+        "步兵",
+        "infantry",
+        "僵尸",
+        "丧尸",
+        "Spit"
+      ],
+      "WeaponInfZmbSwarmIcon": [
+        "Swarm",
+        "僵尸",
+        "丧尸"
+      ]
+    },
+    "WeaponMseX4Icon": {
+      "WeaponMseX4Icon": [
+        "MSE X4",
+        "挂架",
+        "挂载",
+        "pylon",
+        "爱国者",
+        "PAC-3 MSE"
+      ],
+      "WeaponIrisTSlmX4Icon": [
+        "IRIS-T SLM ×4",
+        "挂架",
+        "pylon"
+      ]
+    },
+    "WeaponMseX8Icon": {
+      "WeaponMseX8Icon": [
+        "MSE X8",
+        "挂架",
+        "挂载",
+        "pylon",
+        "爱国者",
+        "PAC-3 MSE"
+      ],
+      "WeaponIrisTSlmX8Icon": [
+        "IRIS-T SLM ×8",
+        "挂架",
+        "pylon"
+      ]
+    },
+    "WeaponHellfireX4Icon": {
+      "WeaponHellfireX4Icon": [
+        "HELLFIRE X4",
+        "挂架",
+        "挂载",
+        "pylon",
+        "地狱火",
+        "海尔法",
+        "AGM114",
+        "Hellfire"
+      ],
+      "WeaponJagmMrX4Icon": [
+        "JAGM-MR ×4",
+        "挂架",
+        "pylon"
+      ],
+      "WeaponJagmX4Icon": [
+        "JAGM ×4",
+        "挂架",
+        "pylon"
+      ]
+    },
+    "WeaponHellfireX2Icon": {
+      "WeaponHellfireX2Icon": [
+        "HELLFIRE X2",
+        "挂架",
+        "挂载",
+        "pylon",
+        "地狱火",
+        "海尔法",
+        "AGM114",
+        "Hellfire"
+      ],
+      "WeaponJagmX2Icon": [
+        "JAGM ×2",
+        "挂架",
+        "pylon"
+      ]
+    },
+    "WeaponKh59Mk2Icon": {
+      "WeaponKh59Mk2Icon": [
+        "KH 59MK2"
+      ],
+      "WeaponKh59MkIcon": [
+        "Kh-59MK",
+        "Kh-59"
+      ]
+    },
+    "WeaponKornetPylonIcon": {
+      "WeaponKornetPylonIcon": [
+        "KORNET PYLON",
+        "挂架",
+        "挂载",
+        "pylon",
+        "短号",
+        "Kornet"
+      ],
+      "WeaponKhBplaPylonIcon": [
+        "Kh-BPLA (pylon)",
+        "挂架"
+      ],
+      "WeaponKonkursPylonIcon": [
+        "Konkurs (pylon)",
+        "竞赛",
+        "挂架"
+      ],
+      "WeaponKornetMPylonIcon": [
+        "Kornet-M (pylon)",
+        "短号",
+        "挂架"
+      ]
+    },
+    "WeaponKornetX2Icon": {
+      "WeaponKornetX2Icon": [
+        "KORNET x2",
+        "挂架",
+        "挂载",
+        "pylon",
+        "短号",
+        "Kornet"
+      ],
+      "WeaponKornetMX2Icon": [
+        "Kornet-M ×2",
+        "短号",
+        "挂架"
+      ]
+    },
+    "WeaponGau21Icon": {
+      "WeaponGau21Icon": [
+        "GAU21",
+        "机炮",
+        "GAU-21"
+      ],
+      "WeaponM3PBrowningIcon": [
+        "M3P Browning",
+        "勃朗宁"
+      ]
+    },
+    "WeaponMmlIcon": {
+      "WeaponMmlIcon": [
+        "MML"
+      ],
+      "WeaponMmlAim9Icon": [
+        "MML · AIM-9",
+        "响尾蛇"
+      ],
+      "WeaponMmlHellfireIcon": [
+        "MML · Hellfire",
+        "地狱火"
+      ],
+      "WeaponMmlStingerIcon": [
+        "MML · FIM-92 Stinger",
+        "毒刺"
+      ]
+    },
+    "WeaponPancirMissilesIcon": {
+      "WeaponPancirMissilesIcon": [
+        "PANCIR MISSILES",
+        "导弹",
+        "铠甲",
+        "铠甲S1",
+        "2x6 57E6E"
+      ],
+      "WeaponPantsir57E6EX18Icon": [
+        "57E6E ×18",
+        "2x9 57E6E",
+        "铠甲"
+      ]
+    },
+    "WeaponHimarsIcon": {
+      "WeaponHimarsIcon": [
+        "HIMARS",
+        "海马斯",
+        "M142"
+      ],
+      "WeaponPrsmX2Icon": [
+        "PrSM ×2"
+      ]
+    },
+    "WeaponR27TMissileIcon": {
+      "WeaponR27TMissileIcon": [
+        "R27 T MISSILE",
+        "导弹",
+        "R-27T"
+      ],
+      "WeaponR27EtMissileIcon": [
+        "R-27ET"
+      ]
+    },
+    "WeaponS300FavoritIcon": {
+      "WeaponS300FavoritIcon": [
+        "S-300 FAVORIT",
+        "S300",
+        "防空",
+        "S-300PM"
+      ],
+      "WeaponS300Pm2Icon": [
+        "S-300PM2",
+        "防空"
+      ],
+      "WeaponS400X4Icon": [
+        "S-400 ×4",
+        "凯旋",
+        "挂架"
+      ]
+    },
+    "WeaponStingerX2WingtipIcon": {
+      "WeaponStingerX2WingtipIcon": [
+        "STINGER x2 WINGTIP",
+        "挂架",
+        "挂载",
+        "pylon",
+        "毒刺",
+        "FIM92",
+        "AIM-92 Stinger"
+      ],
+      "WeaponStinger2X2Icon": [
+        "FIM-92 Stinger 2×2",
+        "毒刺"
+      ]
+    },
+    "WeaponStrelecX2Icon": {
+      "WeaponStrelecX2Icon": [
+        "STRELEC X2",
+        "挂架",
+        "挂载",
+        "pylon",
+        "Igla-S"
+      ],
+      "WeaponStrelecVerbaX2Icon": [
+        "Strelets · Verba ×2",
+        "柳树",
+        "挂架"
+      ]
+    },
+    "WeaponStrelecX4Icon": {
+      "WeaponStrelecX4Icon": [
+        "STRELEC X4",
+        "挂架",
+        "挂载",
+        "pylon",
+        "Igla-S"
+      ],
+      "WeaponStrelecVerbaX4Icon": [
+        "Strelets · Verba ×4",
+        "柳树",
+        "挂架"
+      ]
+    },
+    "WeaponSmerchIcon": {
+      "WeaponSmerchIcon": [
+        "SMERCH",
+        "龙卷风"
+      ],
+      "WeaponTornadoSIcon": [
+        "Tornado-S",
+        "龙卷风-S"
+      ]
+    },
+    "WeaponTunguskaIcon": {
+      "WeaponTunguskaIcon": [
+        "TUNGUSKA",
+        "2x4 9M311"
+      ],
+      "WeaponTunguskaM1Icon": [
+        "Tunguska-M1 · 9M311-1M",
+        "2x4 9M311-1M",
+        "通古斯卡"
+      ]
+    },
+    "Weapon2A42Icon": {
+      "Weapon2A42Icon": [
+        "2A42",
+        "2А42-30mm"
+      ],
+      "WeaponTwin2A42Icon": [
+        "Twin 2A42",
+        "Twin 2А42",
+        "双联"
+      ]
+    },
+    "WeaponMiclicAavpIcon": {
+      "WeaponMiclicAavpIcon": [
+        "MICLIC AAVP",
+        "MICLIC"
+      ],
+      "WeaponUr77Icon": [
+        "UR-77",
+        "扫雷"
+      ]
+    }
+  }
+}

@@ -1,160 +1,104 @@
 # BA-Units
 
-**分版本游戏数据** · [版本索引](versions/index.json) · [离线查询与更新规范](VERSIONS.md)
+[English](README.md) · [原始档案](VERSIONS.md) · [数据来源与授权](NOTICE.md)
 
-历史数据表、回放实测装配价格、Steam 平衡调整和来源记录位于 `versions/`。下文的 `output/` 保留上游 1.3.0 导出。
+`@ba/units` 提供《断箭》的分版本单位、配装、武器、弹药和补给数据。React 和自动化程序共用同一份类型与数据。当前收录 21 个正式版和 1 个 PTE，均为 A 级快照。
 
-## 上游说明
+## 安装与使用
 
-以 JSON 格式提取 **游戏《[断箭 (Broken Arrow)](https://store.steampowered.com/app/644960/Broken_Arrow/)》的单位数据**
+使用 Node.js 22.12+ 和 pnpm。建议安装 GitHub Release 中的预编译包，避免下载原始档案。本地开发也可以运行 `pnpm pack` 后安装生成的 tgz。
 
-**当前版本: 1.3.0**
+```sh
+pnpm add https://github.com/JamesFlare1212/BA-Units/releases/download/v1.4.0/ba-units-1.4.0.tgz
+```
 
-由于单位数据加密存储，本项目将其解密并转换为纯文本的 JSON 文件，方便阅读与二次开发。此外，项目还包含了生成这些文件的 Python 脚本，以便更新。
+```ts
+import { loadVersion, resolveVersion, versions } from '@ba/units/core'
 
-> 🇺🇸 [English](README.md)
+const catalog = await loadVersion(27569374)
+const unit = catalog.getUnit(11)
+const loadout = catalog.getLoadout(22, [15, 1894])
+const [round] = catalog.getWeaponAmmo(11, 10)
+```
 
----
+- `versions` 只包含实际收录的版本。按完整版本号、Steam Build ID 或收录的别名加载，默认最新正式版。
+- 按版本懒加载，返回值按只读数据共享。同一 ID 的含义以当前版本为准。缺失单项返回 `undefined`，未绑定的武器弹药返回空数组。
+- 配装只采用显式选择，每槽最多一项，拒绝无归属或跨单位选项。`cost` 优先取同版回放实付价，否则取单位基础价加选项价格。
 
-## 数据说明
+## 版本回退
 
-所有有用的数据都位于 [`output/`](output/) 目录下：
+```ts
+const options = { sameSeriesOnly: true }
+const match = resolveVersion('1.0.12', options)
+const units = await loadVersion(match.requestedVersion, options)
+```
 
-| 文件 | 说明 |
+`resolveVersion` 只查元数据。`loadVersion`、`getLoadout`、`useUnits` 和 `useLoadout` 都保留相同的匹配信息。例中 `requestedVersion` 为 `1.0.12`，实际 `version` 为 `1.0.8.rc2`，`fallback` 和 `sameSeries` 均为 `true`，`direction` 为 `older`。回退时所有数值和回放价格均来自实际版本。自行读取 JSON 时将原请求传给 `createCatalog(data, selector)`。
+
+| 策略 | 选择规则 |
 | --- | --- |
-| [`output/tables/<Table>.json`](output/tables/) | 按游戏数据表划分，每个表一个文件——包含数据行（单位、武器、装甲、传感器等）的 JSON 数组。 |
-| [`output/database.json`](output/database.json) | 包含所有数据表的单个文件，格式为：`{ "TableName": [ rows… ] }`。 |
-| [`output/localization/<lang>.json`](output/localization/) | 扁平化的 `{ key: text }` 映射表，用于将数据表中的 ID 转换为可读名称。 |
-| [`output/manifest.json`](output/manifest.json) | 本次导出的来源信息：对应的游戏版本、Unity 版本、提取时间、源资产文件的 SHA-256 校验值，以及每张表的行数。 |
+| `nearest`（默认） | 优先前两段相同的系列，逐段比较数字。按相邻候选首个不同段的距离选择。同系列等距取旧版，跨系列等距取较新系列的首个快照。 |
+| `previous` | 仅允许精确匹配或较早版本，适用于不能引用后续补丁的历史统计。 |
+| `exact` | 仅允许精确匹配，适用于严格数值对比。 |
 
-共包含 **24 张数据表**：
+例如游戏版本 `1.4.0` 在现有档案中会匹配到 `1.5.0`。传入 `{ crossSeriesTieBreak: 'older' }` 时得到 `1.3.0.1`。要排除后续补丁，使用 `{ strategy: 'previous' }`。设置 `sameSeriesOnly: true` 时只允许前两段相同的快照，找不到合格快照就抛出 `RangeError`。可以同时使用这两项限制。React 的 `UnitsProvider` 同样支持上述选项，其 `fallback` 属性仍是加载占位内容。结果的 `direction` 可为 `exact`、`older` 或 `newer`。
 
-> Units, Abilities, UnitAbilities, Ammunitions, Armors, Mobility, PlaneFlyPresets,
-> UnitPropulsions, Countries, Turrets, TurretUnits, Weapons, TurretWeapons,
-> WeaponAmmunitions, SensorUnits, Sensors, SquadMembers, SquadWeapons, Modifications,
-> Options, UnitArmors, SpecializationAvailabilities, Specializations,
-> TransportAvailabilities
+- 已知别名和 Build ID 先转换为正式记录的版本号，按精确命中处理。只提供前两段时按该系列末尾匹配。正式版与 PTE（`openbeta`）独立选择。未知 Build ID、无效格式和策略下没有候选均抛出 `RangeError`。
+- 运行 `pnpm analyze:fallback` 可逐个隐藏正式版或隐藏整个系列，比较价格和补给参数。`missingSeriesOlder` 和 `missingSeries` 分别使用旧、新等距规则。`matchPercent` 按目标记录数计算，缺项计为未匹配。`unionPercent` 还将候选独有的记录计入分母。单位与弹药按 ID 核对，选项另核对所属单位和槽位。回放部分只覆盖有记录的版本，整套补给按各版本原表计算。回退不增加原始快照或证据等级。
 
-字段名称与游戏自身的数据模型一致，单行数据示例如下：
+## 配装与补给
 
-```json
-{ "Id": 1, "Name": "Russia", "UIName": "Russia",
-  "FlagFileName": "rus flag", "MaxPoints": 10000,
-  "Hidden": false, "ContentMembership": -1 }
-
+```ts
+const viper = catalog.getLoadout(86, [166])
+const jagm = viper.weapons.find(w => w.weaponId === 611)
 ```
 
-**详细文档参见使用例[BA-ReCard](https://github.com/JohnJinHM/BA-ReCard/blob/main/docs/DATA_SCHEMA.md)**
+在 1.5.0.2 中，`jagm` 的两个挂架各带 4 枚，共 8 枚，`jagm.fullSupplyCost` 为 1,200 kg。计入固定机炮后，`viper.supply.weapons` 为 1,320 kg。再计入诱饵弹，`viper.fullSupplyCost` 为 2,320 kg。
 
-**如果只需获取数据：** 直接使用 `output/` 目录下的文件即可。
+- 以 `effectiveUnit` 的默认装备为基础，按挂点应用选项，保留未替换的固定武器和当前主炮塔的子炮塔。未选槽位不自动购买选项。步兵按实际成员的主武器与特殊武器计数。
+- `weapons` 按武器 ID 汇总。`weapon` 给出武器数据，`count` 和 `mounts` 给出数量和来源。`ammo` 保留各弹药关联行，`quantityPerWeapon` 是单件携弹量，`quantity` 和 `fullSupplyCost` 已计入件数。同一单位和武器下，弹药 ID、顺序和单件数量完全相同的关联按一份计算，重复行的 `duplicateOf` 指向首行，汇总贡献为零。独立挂架仍逐个计数。`getWeaponAmmo` 保留原始单件数据。
+- `armor`、`mobility`、`flightPreset` 给出实际配置。装甲和机动性以选项覆盖为准，未指定时按关联顺序取首个默认值。缺少对应记录时为 `null`。
+- `fullSupplyCost` 按原表计算全部武器弹药、烟幕弹、主动防护弹和诱饵弹从空到满的消耗（kg）。分项为 `supply.weapons`、`smoke`、`aps`、`decoys`。同类防护能力以所选配置覆盖默认值。武器缺少弹药绑定时，武器小计和整套总量为 `null`，缺失项见 `supply.missingWeaponIds`。
+- `supplyCost` 表示游戏内补给消耗，`resupplyTime` 的单位为秒。游戏没有单独的弹体质量字段。
 
-### 这是哪个版本的数据？
+## React 与手绘图标
 
-[`output/manifest.json`](output/manifest.json) 记录本次导出的来源信息，
-取自游戏启动日志、Unity 播放器版本和源文件哈希：
+使用 React 18.3 或 19。图标由 [BA-icons](https://github.com/JamesFlare1212/BA-icons) 单独提供，示例使用 `pnpm add github:JamesFlare1212/BA-icons#v3.1.1`。
 
-```json
-{ "game_version": "1.3.0", "data_level": 2, "unity_version": "6000.3.24f1",
-  "extracted_at": "2026-12-02T02:37:56+00:00",
-  "source_asset": "ExportedProject/Assets/Resources/DataBaseCompiled.asset",
-  "source_sha256": "c455083764cc40f693a58228c0f2c6263b4d363284bc1aed70e9305f8672a6b2",
-  "tables": 24, "total_rows": 16829,
-  "row_counts": { "Units": 547, "Weapons": 815, "Options": 2051, "…": 0 } }
+```tsx
+import { UnitsProvider, useLoadout } from '@ba/units'
+import { Icon } from '@ba/unit-icons/dynamic'
+
+function Vehicle() {
+  const { icon, name } = useLoadout(22, [15, 1894])
+  return icon ? <Icon name={icon.name} aria-label={name} /> : <span>{name}</span>
+}
+
+export function App() {
+  return <UnitsProvider version="1.5.0.2" fallback="加载中"><Vehicle /></UnitsProvider>
+}
 ```
 
-其中 `row_counts` 取自解密后的 `output/tables/*.json`，因此只要数据表已经提取
-（例如 `Extract All` 流程），该字段就会自动写入。
+服务端渲染可先用 `@ba/units/core` 的 `loadVersion` 加载，再传入 `<UnitsProvider catalog={catalog}>`。异步加载支持 `errorFallback`，默认向错误边界抛出异常。纯数据入口无需 React。
 
----
-
-## 自行重新生成数据
-
-当需要在游戏更新后刷新数据，或者想验证数据是如何生成：
-
-```bash
-pip install -r requirements.txt
-```
-
-**最简单的方式——使用图形界面：**
-
-```bash
-python tools/gui.py
-```
-
-选择一个导出项，指定源文件，然后点击 Run。默认的 **Extract All** 导出项只需
-指定一个标准的 AssetRipper `ExportedProject/` 文件夹，即可一次性生成数据库、
-本地化和清单（manifest）。
-
-**或者直接运行脚本：**
-
-```bash
-# 将单位数据库解密为 JSON
-python tools/extract_database.py --combined
-
-# 构建本地化映射表（默认导出英文；使用 --all 导出所有语言）
-python tools/extract_localization.py
-
-# 将构建来源信息写入 output/manifest.json
-python tools/extract_manifest.py
-```
-
-### 所需的本地源文件
-
-以下文件需要从你自己的游戏副本中提取，本项目**不**包含这些文件：
-
-| 文件说明 | 来源路径 |
+| 需求 | 字段 |
 | --- | --- |
-| 加密的单位数据库 | `ExportedProject/Assets/Resources/DataBaseCompiled.asset` |
-| 本地化文本 | `ExportedProject/Assets/TextAsset/keys.json` + `<lang>.json` |
-| 构建/引擎版本（用于 `manifest.json`） | `ExportedProject/ProjectSettings/ProjectSettings.asset` + `ProjectVersion.txt` |
-| 原生代码（仅在恢复密钥时需要） | `GameAssembly.dll` + `il2cpp_data/Metadata/global-metadata.dat` |
+| 原始单位、配装后的单位、选项本身 | `unit.icon`、`loadout.icon`、`option.icon` |
+| 武器、弹药、国旗 | `weapon.icon`、`ammunition.icon`、`country.icon` |
+| 原始资源引用 | `thumbnail`、`thumbnailOverride`、`picture`、`hudIcon`、`flag`、专精的 `iconKey` |
 
-你可以使用 [AssetRipper](https://github.com/AssetRipper/AssetRipper) 导出游戏资源，从而获取 `ExportedProject/` 目录。
+`icon` 可为 `null`。`name` 是 BA-icons 组件名，`key` 是该库的素材键。`match` 区分素材、具体型号、属性、挂载武器、弹药和通用占位。只接受精确映射时可筛选 `asset` 和 `model`。使用不同版图标库时用其 `isIconName` 校验。包内不含图片或图标渲染器。
 
----
+## 复现与更新
 
-## 原理简述
-
-单位数据库是一个单独的加密 Unity 资产文件。每张数据表的存储格式为：
-
-```
-Base64( "fhk3s0g3" + IV(16 字节) + AES-256-CBC( JSON 数据 ) )
-
+```sh
+pnpm install --frozen-lockfile
+pnpm build
+pnpm test
 ```
 
-解密密钥硬编码在游戏的原生代码中，而非资产文件中。该密钥已通过 [Il2CppDumper](https://github.com/Perfare/Il2CppDumper) 提取。密钥和标记（marker）作为参数传递给脚本，因此即使游戏更新后密钥发生变化，也**无需修改代码**——只需传入新值即可。
-
-完整的提取流程详见 [docs/EXTRACTION.md](docs/EXTRACTION.md)。
-
----
-
-## 游戏更新后的处理
-
-大部分补丁只修改**数据**，不改变加密方式：
-
-```bash
-# 1. 使用 AssetRipper 重新导出资产，替换 DataBaseCompiled.asset。
-# 2. 重新运行提取脚本：
-python tools/extract_database.py --combined
-
-```
-
-如果提取脚本报错提示 *"does not start with marker"*，说明开发者更换了加密密钥。你需要提取新密钥并重新运行——具体步骤见 [docs/EXTRACTION.md](docs/EXTRACTION.md#updating-after-a-patch)。
-
----
-
-## 项目结构
-
-```
-tools/
-  gui.py                   覆盖下列脚本的桌面图形界面
-  extract_database.py      解密 24 张数据表 → output/tables/*.json
-  extract_localization.py  展平 keys.json + <lang>.json → { key: text } 映射表
-  extract_manifest.py      从 ProjectSettings 读取构建来源信息 → manifest.json
-  recover_key.py           在游戏更新后重新提取 AES 密钥
-docs/
-  EXTRACTION.md            格式与解密原理的详细技术文档
-output/                    生成的 JSON 文件
-requirements.txt
-
-```
+- [raw/versions](raw/versions/) 保存原表、中英本地化、版本证据与回放。旧 `lookup.json` 和 `balance.json` 供核对。原图在 [raw/icons](raw/icons/)，上游旧导出在 [raw/output](raw/output/)。
+- `pnpm generate` 根据原表和 [图标名称映射](raw/ba-icons.json) 离线生成独立结构。`pnpm check:data` 逐字节核对已生成的结果。`pnpm build` 同时构建 ESM、CommonJS 与类型声明。
+- JSON 消费方可读取 `@ba/units/data/index.json`，其中每个版本的 `path` 相对于该索引。例如 `@ba/units/data/1.5.0.2.json`。JSON 格式遵循 `schemaVersion`，按十进制 ID 索引。
+- 新版本按[提取与归档规则](docs/EXTRACTION.md)执行 `pnpm extract --root <ExportedProject>` 和 `pnpm archive <版本号>`。安装 [Python 依赖](requirements.txt) 后可运行 `pnpm test:raw` 核验档案。
+- 仅在更新 BA-icons 对照表时运行 `pnpm sync:icons ../BA-icons`，核对版本、摘要和映射变化后重新构建。常规构建无需游戏客户端、Python 或相邻仓库。

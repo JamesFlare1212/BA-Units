@@ -2,7 +2,7 @@
 """
 Broken Arrow — build manifest extractor.
 
-Writes output/manifest.json: provenance for a dump, independent of the decrypted
+Writes raw/staging/manifest.json: provenance for a dump, independent of the decrypted
 table data. Every field here comes from the AssetRipper export's ProjectSettings
 or a hash of the encrypted asset — no AES key and no decryption required, so it
 runs (and stays meaningful) on its own:
@@ -13,14 +13,14 @@ runs (and stays meaningful) on its own:
     source_sha256 : SHA-256 of that same .asset  -> the definitive "did the
                     data actually change this patch?" signal, timestamp-free.
     tables/total_rows/row_counts : per-table row counts, read from the decrypted
-                    output/tables/*.json if they exist. These are derived from
+                    raw/staging/tables/*.json if they exist. These are derived from
                     the *already-produced* JSON (not from decryption), so the
                     manifest still needs no AES key; when the tables have not
                     been extracted yet the row-count fields are simply omitted.
 
 Usage:
     python tools/extract_manifest.py
-    python tools/extract_manifest.py --root ExportedProject --out output
+    python tools/extract_manifest.py --root ExportedProject --out raw/staging
     python tools/extract_manifest.py --game-version 1.1.0.2
 """
 from __future__ import annotations
@@ -41,7 +41,7 @@ from table_schema import FIELD_TO_TABLE
 TABLE_ORDER = list(FIELD_TO_TABLE.values())
 
 DEFAULT_ROOT = "ExportedProject"
-DEFAULT_OUT = "output"
+DEFAULT_OUT = "raw/staging"
 
 # Paths relative to the AssetRipper export root.
 PROJECT_SETTINGS_REL = "ProjectSettings/ProjectSettings.asset"
@@ -54,7 +54,7 @@ def warn(msg: str) -> None:
 
 
 def count_table_rows(tables_dir: Path) -> dict[str, int]:
-    """Per-table row counts from output/tables/*.json (canonical order first).
+    """Per-table row counts from raw/staging/tables/*.json (canonical order first).
 
     Returns an empty dict if the tables have not been extracted, so callers can
     treat row counts as an optional enrichment of the key-free manifest.

@@ -1,0 +1,69 @@
+{
+  "game_version": "1.0.8.rc2",
+  "data_level": null,
+  "unity_version": "2022.3.37f1",
+  "extracted_at": "2026-12-24T00:48:37+00:00",
+  "source_sha256": "54655b7489a8cf88f88201321f56b4cdbd2f1dbcb46d454debd66a4de2fe74ae",
+  "tables": 24,
+  "total_rows": 14226,
+  "row_counts": {
+    "Units": 419,
+    "Abilities": 103,
+    "UnitAbilities": 486,
+    "Ammunitions": 579,
+    "Armors": 298,
+    "Mobility": 245,
+    "PlaneFlyPresets": 22,
+    "UnitPropulsions": 512,
+    "Countries": 3,
+    "Turrets": 986,
+    "TurretUnits": 1331,
+    "Weapons": 714,
+    "TurretWeapons": 1183,
+    "WeaponAmmunitions": 1840,
+    "SensorUnits": 475,
+    "Sensors": 35,
+    "SquadMembers": 767,
+    "SquadWeapons": 439,
+    "Modifications": 495,
+    "Options": 1947,
+    "UnitArmors": 561,
+    "SpecializationAvailabilities": 275,
+    "Specializations": 13,
+    "TransportAvailabilities": 498
+  },
+  "steam_app_id": 1604270,
+  "steam_depot_id": 1604271,
+  "steam_manifest_id": "5953656088507625829",
+  "source_resource": "data.unity3d globalgamemanagers ResourceManager: databasecompiled -> resources.assets path ID 49571",
+  "source_object_sha256": "2a0d0d3e4d8542475104cf392f9d2e5544fc4cf386cb4fdc2eefbc1b5470560b",
+  "asset_archive": "BrokenArrow_Data/data.unity3d",
+  "asset_archive_manifest_sha1": "75601c64ef5337e614819e2033d6425ffc889461",
+  "localization_keys": 4580,
+  "source_kind": "release_snapshot",
+  "localization_assets": {
+    "keys": {
+      "resource": "localizations/keys",
+      "asset": "resources.assets",
+      "pathId": 9346,
+      "sha256": "0cdd5dfa0d31316ce5603dfc4786ad6e3b47202a61bb86ed8815bfe346851251"
+    },
+    "eng": {
+      "resource": "localizations/eng",
+      "asset": "resources.assets",
+      "pathId": 9357,
+      "sha256": "7ce626e4d6614f059c246bfa751440f47464e421eba5cb526529bce88259378c"
+    },
+    "chi": {
+      "resource": "localizations/chi",
+      "asset": "resources.assets",
+      "pathId": 9345,
+      "sha256": "ac411fc4588a80adb6542a2c6385071e21fc0a0893145f25c70d9e3c27903ca9"
+    }
+  },
+  "extraction_method": "Steam client, UnityPy 1.25.4 (selected resources), tools/extract_database.py and tools/extract_localization.py",
+  "unity_version_source": "UnityFS header and serialized assets",
+  "game_version_source": "PlayerSettings in globalgamemanagers, Steam Build ID and depot manifest",
+  "steam_build_id": 19180043,
+  "steam_branch": "public"
+}

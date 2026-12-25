@@ -1,0 +1,13 @@
+{
+  "releaseDate": "2025-06-18",
+  "steam": "https://steamcommunity.com/games/1604270/announcements/detail/537731249563762759",
+  "source": "Steam app 1604270, build 18917578, depot 1604271, manifest 6289499287974791548",
+  "evidence": {
+    "level": "A",
+    "method": "releaseSnapshot",
+    "referenceVersion": "1.0.7.p"
+  },
+  "steamBuildId": 18917578,
+  "channel": "public",
+  "clientVersion": "1.0.7.p"
+}

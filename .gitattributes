@@ -1,0 +1,9 @@
+*.md text eol=lf
+*.ts text eol=lf
+*.mjs text eol=lf
+*.json text eol=lf
+pnpm-lock.yaml text eol=lf
+LICENSE text eol=lf
+raw/**/*.json text eol=lf linguist-generated=true
+raw/icons/**/*.png binary linguist-generated=true
+raw/icons/**/*.ico binary linguist-generated=true

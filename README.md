@@ -1,166 +1,104 @@
 # BA-Units
 
-**Versioned game data** · [Version index](versions/index.json) · [Offline queries and update rules](VERSIONS.md)
+[简体中文](README_CN.md) · [Archive conventions](VERSIONS.md) · [Sources and rights](NOTICE.md)
 
-Read `versions/` for historical tables, replay prices, Steam balance changes and source metadata. The original `output/` below is the upstream 1.3.0 export.
+`@ba/units` provides versioned Broken Arrow units, loadouts, weapons, ammunition and supply data for React and automation. The archive contains 21 public builds and one PTE build, all verified as grade A snapshots.
 
-## Upstream overview
+## Installation
 
-Extract clean, readable JSON of **unit data from the game [Broken Arrow](https://store.steampowered.com/app/644960/Broken_Arrow/)**.
+Use Node.js 22.12+ and pnpm. Install the prebuilt GitHub Release package to skip downloading the raw archive. For local development, install the tarball produced by `pnpm pack`.
 
-**Current Build: 1.3.0**
-
-The game ships its unit database encrypted inside its assets. This project decrypts
-it and turns it into plain JSON files you can read, diff, or build tools on top of —
-plus the small Python pipeline that produces them, so the data can be refreshed after
-every game update.
-
-> 🇨🇳 [中文](README_CN.md)
-
----
-
-## What you get
-
-Everything useful lives in [`output/`](output/):
-
-| File | What it is |
-|------|------------|
-| [`output/tables/<Table>.json`](output/tables/) | One file per game table — a JSON array of rows (units, weapons, armor, sensors, …). |
-| [`output/database.json`](output/database.json) | Every table in a single file: `{ "TableName": [ rows… ] }`. |
-| [`output/localization/<lang>.json`](output/localization/) | A flat `{ key: text }` map so you can turn the IDs in the tables into readable names. |
-| [`output/manifest.json`](output/manifest.json) | Provenance for the dump: which game build it came from, when it was extracted, a SHA-256 of the source asset, and per-table row counts. |
-
-There are **24 tables** in total:
-
-> Units, Abilities, UnitAbilities, Ammunitions, Armors, Mobility, PlaneFlyPresets,
-> UnitPropulsions, Countries, Turrets, TurretUnits, Weapons, TurretWeapons,
-> WeaponAmmunitions, SensorUnits, Sensors, SquadMembers, SquadWeapons, Modifications,
-> Options, UnitArmors, SpecializationAvailabilities, Specializations,
-> TransportAvailabilities
-
-The field names match the game's own data model, so a row looks like this:
-
-```json
-{ "Id": 1, "Name": "Russia", "UIName": "Russia",
-  "FlagFileName": "rus flag", "MaxPoints": 10000,
-  "Hidden": false, "ContentMembership": -1 }
+```sh
+pnpm add https://github.com/JamesFlare1212/BA-Units/releases/download/v1.4.0/ba-units-1.4.0.tgz
 ```
 
-**Refer to [BA-ReCards](https://github.com/JohnJinHM/BA-ReCard/blob/main/docs/DATA_SCHEMA.md) for detailed data schema.**
+```ts
+import { loadVersion, resolveVersion, versions } from '@ba/units/core'
 
-**Just want the data?** Grab the files in `output/` — you don't need to run anything.
-
-### Which game build is this?
-
-[`output/manifest.json`](output/manifest.json) records the build provenance,
-using the game startup log, Unity player version and source asset hash:
-
-```json
-{ "game_version": "1.3.0", "data_level": 2, "unity_version": "6000.3.24f1",
-  "extracted_at": "2026-12-02T02:37:56+00:00",
-  "source_asset": "ExportedProject/Assets/Resources/DataBaseCompiled.asset",
-  "source_sha256": "c455083764cc40f693a58228c0f2c6263b4d363284bc1aed70e9305f8672a6b2",
-  "tables": 24, "total_rows": 16829,
-  "row_counts": { "Units": 547, "Weapons": 815, "Options": 2051, "…": 0 } }
+const catalog = await loadVersion(27569374)
+const unit = catalog.getUnit(11)
+const loadout = catalog.getLoadout(22, [15, 1894])
+const [round] = catalog.getWeaponAmmo(11, 10)
 ```
 
-The `row_counts` block is filled in from the decrypted `output/tables/*.json`, so
-it appears whenever the tables have already been extracted (as in `Extract All`).
+- `versions` lists archived releases only. Select by full version, Steam build ID or recorded alias. The default is the latest public release.
+- Each version loads on demand. Treat cached data as read-only and scope IDs to one build. Missing entities return `undefined`. Unbound weapon and unit pairs return an empty array.
+- Supply explicit choices, at most one per slot. Orphan and foreign options are rejected. For `cost`, an exact replay observation takes priority over base cost plus option costs.
 
----
+## Version fallback
 
-## Regenerating the data yourself
-
-To refresh the data after a game patch, or verify how it was produced:
-
-```bash
-pip install -r requirements.txt
+```ts
+const options = { sameSeriesOnly: true }
+const match = resolveVersion('1.0.12', options)
+const units = await loadVersion(match.requestedVersion, options)
 ```
 
-**The easy way — use the UI:**
+`resolveVersion` reads metadata only. The same match fields appear on the results of `loadVersion`, `getLoadout`, `useUnits` and `useLoadout`. In this example `requestedVersion` is `1.0.12`, `version` is `1.0.8.rc2`, `fallback` and `sameSeries` are both `true`, and `direction` is `older`. All stats and replay observations belong to the selected snapshot. When loading JSON directly, pass the original request to `createCatalog(data, selector)`.
 
-```bash
-python tools/gui.py
+| Strategy | Selection rule |
+| --- | --- |
+| `nearest` (default) | Prefer the same two-part series. Compare distances at the first numeric segment where the neighbors differ. Ties favor the older release within a series and the first snapshot of the newer series across series. |
+| `previous` | Accept exact or older snapshots only for analyses that exclude subsequent patches. |
+| `exact` | Require an exact match for strict comparisons. |
+
+With the current archive, game version `1.4.0` resolves to `1.5.0`. Pass `{ crossSeriesTieBreak: 'older' }` to select `1.3.0.1`. Use `{ strategy: 'previous' }` to exclude future releases. Set `sameSeriesOnly: true` to require the same two-part series. Both restrictions can be combined, and a missing eligible snapshot throws `RangeError`. React's `UnitsProvider` accepts the same options. Its `fallback` prop remains the loading placeholder. The result's `direction` is `exact`, `older` or `newer`.
+
+- Recorded aliases and Steam build IDs normalize to their canonical version and count as exact matches. A two-part selector targets the end of that series. Public releases and PTE (`openbeta`) stay separate. Unknown build IDs, invalid formats and missing eligible candidates throw `RangeError`.
+- Run `pnpm analyze:fallback` to hide each public release or its entire series. Compare `missingSeriesOlder` with `missingSeries` for the old and new tie rules. The denominator of `matchPercent` includes all target records, including missing matches. `unionPercent` also counts records unique to the candidate. Units and ammunition match by ID. Options must also match the unit and slot. Replay samples cover only recorded releases. Full supply is calculated from each snapshot's tables. Fallback leaves the archive and evidence grades unchanged.
+
+## Equipment and supply
+
+```ts
+const viper = catalog.getLoadout(86, [166])
+const jagm = viper.weapons.find(w => w.weaponId === 611)
 ```
 
-Pick an export, point it at your source files, and Run. The default
-**Extract All** export takes a normal AssetRipper `ExportedProject/` folder and
-produces the database, localization and manifest in one go.
+In 1.5.0.2 the two JAGM racks carry four rounds each. The eight rounds cost 1,200 kg to refill (`jagm.fullSupplyCost`). Including the fixed gun brings `viper.supply.weapons` to 1,320 kg. Including decoys brings `viper.fullSupplyCost` to 2,320 kg.
 
-**Or run the scripts directly:**
+- Choices override the default equipment of `effectiveUnit` by mount position. Fixed guns and child turrets of active parents remain equipped. Unselected slots add no purchases. Infantry counts follow each member's primary and special weapons.
+- `weapons` groups by weapon ID. Each entry provides the `weapon`, `count` and individual `mounts`. Each row of `ammo` retains its binding ID. `quantityPerWeapon` is per instance, while `quantity` and `fullSupplyCost` already include the count. For one unit and weapon, identical ammunition ID, order and quantity count once. Duplicate rows reference the first binding in `duplicateOf` and contribute zero to totals. Distinct mounts still count separately. Use `getWeaponAmmo` for the original single-weapon values.
+- `armor`, `mobility` and `flightPreset` reflect the resolved configuration. Explicit armor and mobility choices take precedence, followed by the first default in association order. Missing records yield `null`.
+- `fullSupplyCost` estimates the kg needed to refill all weapons and defensive consumables from empty. The breakdown is available under `supply` as `weapons`, `smoke`, `aps` and `decoys`. Selected defensive abilities override defaults of the same kind. Missing bindings make the weapon subtotal and loadout total `null`. See `supply.missingWeaponIds` for affected weapons.
+- `supplyCost` measures in-game supply consumption. Projectile mass has no separate field. `resupplyTime` is in seconds.
 
-```bash
-# Decrypt the unit database into JSON
-python tools/extract_database.py --combined
+## React and BA-icons
 
-# Build a localization lookup (English by default; --all for every language)
-python tools/extract_localization.py
+Use React 18.3 or 19. Install [BA-icons](https://github.com/JamesFlare1212/BA-icons) separately for this example with `pnpm add github:JamesFlare1212/BA-icons#v3.1.1`.
 
-# Stamp build provenance into output/manifest.json
-python tools/extract_manifest.py
+```tsx
+import { UnitsProvider, useLoadout } from '@ba/units'
+import { Icon } from '@ba/unit-icons/dynamic'
+
+function Vehicle() {
+  const { icon, name } = useLoadout(22, [15, 1894])
+  return icon ? <Icon name={icon.name} aria-label={name} /> : <span>{name}</span>
+}
+
+export function App() {
+  return <UnitsProvider version="1.5.0.2" fallback="Loading"><Vehicle /></UnitsProvider>
+}
 ```
 
-### Source files you need locally
+For SSR, preload with `loadVersion` from `@ba/units/core` and pass `<UnitsProvider catalog={catalog}>`. Async loading accepts `errorFallback` or propagates errors to the nearest error boundary. The core entry works without React.
 
-These come from your own copy of the game and are **not** included in this repo:
+| Subject | Reference |
+| --- | --- |
+| Base unit, configured unit, option itself | `unit.icon`, `loadout.icon`, `option.icon` |
+| Weapon, ammunition, flag | `weapon.icon`, `ammunition.icon`, `country.icon` |
+| Game references | `thumbnail`, `thumbnailOverride`, `picture`, `hudIcon`, `flag`, specialization `iconKey` |
 
-| What | Where it comes from |
-|------|---------------------|
-| Encrypted unit DB | `ExportedProject/Assets/Resources/DataBaseCompiled.asset` |
-| Localization text | `ExportedProject/Assets/TextAsset/keys.json` + `<lang>.json` |
-| Build/engine version (for `manifest.json`) | `ExportedProject/ProjectSettings/ProjectSettings.asset` + `ProjectVersion.txt` |
-| Native code (only for key recovery) | `GameAssembly.dll` + `il2cpp_data/Metadata/global-metadata.dat` |
+An icon reference may be `null`. Its `name` is a BA-icons component name and `key` is the corresponding asset key. Use `match` to distinguish an asset, model, attribute, mounted weapon, ammunition or generic fallback. Filter to `asset` and `model` for direct matches. Check `isIconName` when using another BA-icons version. The package contains no images or renderer.
 
-You get the `ExportedProject/` assets by exporting the game with
-[AssetRipper](https://github.com/AssetRipper/AssetRipper).
+## Reproduction and updates
 
----
-
-## How it works (short version)
-
-The unit database is a single encrypted Unity asset. Each table is stored as:
-
-```
-Base64( "fhk3s0g3" + IV(16 bytes) + AES-256-CBC( the JSON ) )
+```sh
+pnpm install --frozen-lockfile
+pnpm build
+pnpm test
 ```
 
-The decryption key is baked into the game's native code, not the assets, so it was
-recovered once with [Il2CppDumper](https://github.com/Perfare/Il2CppDumper). The
-key and marker are passed as options to the script, so a key change after a patch
-needs **no code change** — just new values.
-
-The full extraction pipeline is in
-[docs/EXTRACTION.md](docs/EXTRACTION.md).
-
----
-
-## After a game update
-
-Most patches only change the **data**, not the encryption:
-
-```bash
-# 1. Re-export assets with AssetRipper, replace DataBaseCompiled.asset.
-# 2. Re-run the extractor:
-python tools/extract_database.py --combined
-```
-
-If the extractor complains that a blob *"does not start with marker"*, the developers
-rotated the encryption key. Recover the new key and re-run — the steps are in
-[docs/EXTRACTION.md](docs/EXTRACTION.md#updating-after-a-patch).
-
----
-
-## Project layout
-
-```
-tools/
-  gui.py                   Desktop UI front-end over the scripts below
-  extract_database.py      Decrypt the 24 tables → output/tables/*.json
-  extract_localization.py  Flatten keys.json + <lang>.json → { key: text } maps
-  extract_manifest.py      Read build provenance from ProjectSettings → manifest.json
-  recover_key.py           Re-recover the AES key after a game update
-docs/
-  EXTRACTION.md            Full technical write-up of the format & decryption
-output/                    The generated JSON (the product of this repo)
-requirements.txt
-```
+- [raw/versions](raw/versions/) holds the original tables, localizations, build evidence and replay observations. The archived lookups and balance reports are for comparison. [raw/icons](raw/icons/) holds the source art, and [raw/output](raw/output/) retains the legacy export.
+- `pnpm generate` compiles the tables and [pinned icon names](raw/ba-icons.json) offline. `pnpm check:data` verifies generated bytes. `pnpm build` also produces ESM, CommonJS and TypeScript declarations.
+- JSON clients can start at `@ba/units/data/index.json`. Each release has a relative `path`, for example `1.5.0.2.json`. The format uses `schemaVersion` and decimal ID keys.
+- Follow the [extraction and archiving rules](docs/EXTRACTION.md) for `pnpm extract --root <ExportedProject>` and `pnpm archive <version>`. Install the [Python requirements](requirements.txt) to run `pnpm test:raw`.
+- Run `pnpm sync:icons ../BA-icons` only to update the icon catalog. Review its version, hashes and mappings before rebuilding. Regular builds work without a client installation, Python or neighboring checkouts.

@@ -1,0 +1,11 @@
+{
+  "releaseDate": "2026-05-27",
+  "steam": "https://steamcommunity.com/games/1604270/announcements/detail/712276809750675481",
+  "source": "https://github.com/JohnJinHM/BA-Units/tree/4075979a654fbc93ad0d25030a4170d0090a647c/output",
+  "evidence": {
+    "level": "A",
+    "method": "releaseSnapshot",
+    "referenceVersion": "1.1.0.2"
+  },
+  "steamBuildId": 23359702
+}

@@ -3,7 +3,59 @@
 This documents the full reverse-engineering result so the pipeline can be
 maintained without re-discovering it.
 
-## Current dump, game 1.3.0
+## Rebuilding the library
+
+Run `pnpm install --frozen-lockfile` and `pnpm test` from the repository root.
+The compiler reads the 24 tables, English and Chinese maps, release and evidence
+records, manifest and optional replay observations for each build. The historical
+index supplies aliases and input hashes. Later snapshots carry their own
+`hashes.json`. Hashes use LF line endings. The archived lookup files are used in
+regression tests only. The only icon input is [the pinned catalog](../raw/ba-icons.json).
+Generation requires no clock, credentials or remote resources.
+
+## Adding a verified release
+
+1. Install the [Python requirements](../requirements.txt) and identify the active
+   database and languages for the build as described below. Use a clean AssetRipper
+   export with the selected database at `Assets/Resources/DataBaseCompiled.asset`,
+   language arrays in `Assets/TextAsset` and the original project settings.
+2. Run `pnpm extract --root <ExportedProject>`. The validated result goes to
+   `raw/staging/<version>/`. The version comes from the project settings.
+   Individual tools still accept explicit output paths.
+3. Supply [release.json](../raw/versions/1.5.0.2/release.json) and
+   [evidence.json](../raw/versions/1.5.0.2/evidence.json) in that directory using
+   the new build's verified sources. Include the release date, Steam build,
+   branch, depot, manifest ID as a string, PlayerSettings version and resource
+   verification records. Set `channel` to `openbeta` for PTE versions.
+   Keep any `observed-loadouts.json` specific to this build and consistent with
+   the observation counts in the evidence. Replay prices must be nonnegative
+   integers and each choice must belong to a distinct slot on the given unit.
+   The archive command checks the supplied evidence for consistency. It cannot
+   establish authenticity or obtain Steam evidence on its own.
+4. Run `pnpm archive <version>`, then `pnpm test:raw` and `pnpm test`.
+   Extraction and archiving refuse to overwrite an existing version. Commit the
+   resulting `raw/versions/<version>/` directory. The compiler discovers it
+   without changes to historical lookups, balance reports or image catalogs.
+
+## Versioned snapshots
+
+The [1.5.0.2 manifest](../raw/versions/1.5.0.2/manifest.json) identifies the local Steam build and active ResourceManager entry. Use the startup version and the active `databasecompiled` resource when selecting a database. Bundled replay profiles can refer to other builds. Keep each build's tables and translations together under `raw/versions/<version>/`.
+
+For a historical Steam build, match the depot manifest to the release and verify the version in Unity PlayerSettings. Resolve the active database through that build's ResourceManager. Some builds use `resources.assets`, others use `globalgamemanagers.assets`. Check the selected archive chunks and the full localization bundle against the depot manifest. Record their hashes and the resource location in [steamVerification](../raw/versions/1.2.0/evidence.json). The archive hash is supplied by the manifest. Only the ranges listed in `verifiedChunks` were checked locally.
+
+In the Steam exports, `source_object_sha256` covers the serialized Unity object. `source_sha256` covers the field export passed to the database and manifest tools. It contains the 24 fields in `FIELD_TO_TABLE` order followed by `Level` when present, one `  field: value` line per field, encoded as UTF-8 with LF endings. Earlier upstream manifests retain their original YAML hashes. Compare their tables and language maps with the Steam export. The re-exported field digest is stored separately in `steamVerification.exportSha256`.
+
+In 1.0.7.p and 1.0.8.rc2 the database has no trailing `Level`. Read the three `localizations/keys`, `localizations/eng` and `localizations/chi` TextAssets through ResourceManager. Their digests cover the text bytes. The strict database validator reports dangling references in both original builds. Keep the original rows and compare the complete list of unresolved references with the per-build evidence in the version tests.
+
+Keep the `openbeta` branch distinct from `public`. The [December test snapshot](../raw/versions/1.2.2.1.3.PTEVLD3/evidence.json) uses the version from PlayerSettings. Only add a build to the index after verifying the database and language resources for that build. Keep incomplete builds out of the timeline and loadout history.
+
+## Versioned icons
+
+Match the icon catalog to the same Steam manifest as the tables. Verify whole bundles or the selected UnityFS chunks against the manifest. Early builds store portraits and HUD icons in ResourceManager. Later builds split them across the base and DLC bundles. Preserve original names, sprite atlas regions, transparency and size variants. Keep the Windows icon group and each embedded resolution. Resolve nonempty table references within the same build and record unresolved values explicitly.
+
+Catalog paths are relative to [raw/icons/index.json](../raw/icons/index.json). Use the SHA-256 of the exported file bytes to share identical PNG and ICO files. Unity path IDs are local to the source asset file. Keep them as decimal strings.
+
+## Upstream export, game 1.3.0
 
 The startup log and the downloaded replay model both identify client 1.3.0.
 UnityPlayer.dll reports 6000.3.24f1. AssetRipper 1.3.12 found five objects named
@@ -48,7 +100,7 @@ is preserved: it is a legitimate untranslated entry in this build.
 After extracting the database, localization and manifest, validate the dump:
 
 ```sh
-python tools/validate_database.py --out output --asset <export>/Assets/Resources/DataBaseCompiled.asset
+python tools/validate_database.py --out raw/staging --asset <export>/Assets/Resources/DataBaseCompiled.asset
 python -m unittest discover -s tests -v
 ```
 
@@ -127,7 +179,7 @@ The script:
    needed — each value is a single line).
 2. For each: Base64-decode → check/strip the 8-byte marker → split IV(16) +
    ciphertext → AES-256-CBC decrypt → PKCS7-unpad → `json.loads`.
-3. Writes `output/tables/<Table>.json` (+ optional combined `database.json`).
+3. Writes `raw/staging/tables/<Table>.json` (+ optional combined `database.json`).
 
 Key + marker are CLI options (`--key`, `--marker`) defaulting to the values
 above, so a key rotation needs no code change.

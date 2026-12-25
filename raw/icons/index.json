@@ -1,0 +1,707 @@
+{
+  "schemaVersion": 1,
+  "latest": "1.5.0.2",
+  "builds": {
+    "18917578": "1.0.7.p",
+    "19180043": "1.0.8.rc2",
+    "23359702": "1.1.0.2",
+    "24001070": "1.1.0.3",
+    "24040874": "1.1.0.4",
+    "24451071": "1.1.1",
+    "24569473": "1.1.1.1",
+    "24671887": "1.1.1.2",
+    "24841007": "1.1.2",
+    "24998129": "1.2.0",
+    "25080054": "1.2.0.1",
+    "25123324": "1.2.0.2",
+    "25235583": "1.2.0.3",
+    "26052592": "1.2.1",
+    "26273833": "1.2.2",
+    "26627577": "1.2.2.1",
+    "27034064": "1.3.0",
+    "27085931": "1.3.0.1",
+    "27097349": "1.2.2.1.3.PTEVLD3",
+    "27387233": "1.5.0",
+    "27471703": "1.5.0.1",
+    "27569374": "1.5.0.2"
+  },
+  "lookups": {
+    "1.0.7.p": "1.0.7.p.json",
+    "1.0.8.rc2": "1.0.8.rc2.json",
+    "1.1.0.2": "1.1.0.2.json",
+    "1.1.0.3": "1.1.0.3.json",
+    "1.1.0.4": "1.1.0.4.json",
+    "1.1.1": "1.1.1.json",
+    "1.1.1.1": "1.1.1.1.json",
+    "1.1.1.2": "1.1.1.2.json",
+    "1.1.2": "1.1.2.json",
+    "1.2.0": "1.2.0.json",
+    "1.2.0.1": "1.2.0.1.json",
+    "1.2.0.2": "1.2.0.2.json",
+    "1.2.0.3": "1.2.0.3.json",
+    "1.2.1": "1.2.1.json",
+    "1.2.2": "1.2.2.json",
+    "1.2.2.1": "1.2.2.1.json",
+    "1.3.0": "1.3.0.json",
+    "1.3.0.1": "1.3.0.1.json",
+    "1.2.2.1.3.PTEVLD3": "1.2.2.1.3.PTEVLD3.json",
+    "1.5.0": "1.5.0.json",
+    "1.5.0.1": "1.5.0.1.json",
+    "1.5.0.2": "1.5.0.2.json"
+  },
+  "channels": {
+    "public": [
+      "1.0.7.p",
+      "1.0.8.rc2",
+      "1.1.0.2",
+      "1.1.0.3",
+      "1.1.0.4",
+      "1.1.1",
+      "1.1.1.1",
+      "1.1.1.2",
+      "1.1.2",
+      "1.2.0",
+      "1.2.0.1",
+      "1.2.0.2",
+      "1.2.0.3",
+      "1.2.1",
+      "1.2.2",
+      "1.2.2.1",
+      "1.3.0",
+      "1.3.0.1",
+      "1.5.0",
+      "1.5.0.1",
+      "1.5.0.2"
+    ],
+    "openbeta": [
+      "1.2.2.1.3.PTEVLD3"
+    ]
+  },
+  "aliases": {
+    "1.0.7": "1.0.7.p",
+    "1.0.8": "1.0.8.rc2",
+    "1.08": "1.0.8.rc2"
+  },
+  "counts": {
+    "png": 7487,
+    "ico": 2
+  },
+  "versions": [
+    {
+      "version": "1.0.7.p",
+      "channel": "public",
+      "steamBuildId": 18917578,
+      "steamManifestId": "6289499287974791548",
+      "path": "1.0.7.p.json",
+      "sha256": "a5d407baf20a9cfa564e8d2693aafeb6dbfe3be6064bc4bf2738b8e7baa48b04",
+      "counts": {
+        "assets": 4001,
+        "categories": {
+          "abilities": 5,
+          "ammunition": 183,
+          "application": 9,
+          "commands": 15,
+          "cursors": 27,
+          "editor": 23,
+          "flags": 6,
+          "interface": 681,
+          "labels": 849,
+          "modifications": 191,
+          "portraits": 1111,
+          "specializations": 37,
+          "weapons": 864
+        },
+        "references": 4055,
+        "matched": 4055
+      }
+    },
+    {
+      "version": "1.0.8.rc2",
+      "channel": "public",
+      "steamBuildId": 19180043,
+      "steamManifestId": "5953656088507625829",
+      "path": "1.0.8.rc2.json",
+      "sha256": "f3679c1040ebd117127dc01ca5ad528a893d69c83575cefa7a00b31c231e0600",
+      "counts": {
+        "assets": 4042,
+        "categories": {
+          "abilities": 5,
+          "ammunition": 183,
+          "application": 9,
+          "commands": 15,
+          "cursors": 27,
+          "editor": 23,
+          "flags": 6,
+          "interface": 681,
+          "labels": 849,
+          "modifications": 191,
+          "portraits": 1132,
+          "specializations": 37,
+          "weapons": 884
+        },
+        "references": 4058,
+        "matched": 4058
+      }
+    },
+    {
+      "version": "1.1.0.2",
+      "channel": "public",
+      "steamBuildId": 23359702,
+      "steamManifestId": "449034046194297710",
+      "path": "1.1.0.2.json",
+      "sha256": "c65d795bea68cfd028515eeb02711dc748debaa0eaf84ae6ccf29176ca739a3c",
+      "counts": {
+        "assets": 5874,
+        "categories": {
+          "abilities": 22,
+          "ammunition": 295,
+          "application": 9,
+          "commands": 57,
+          "cursors": 27,
+          "editor": 132,
+          "flags": 6,
+          "interface": 1637,
+          "labels": 1157,
+          "modifications": 205,
+          "portraits": 1303,
+          "specializations": 40,
+          "weapons": 984
+        },
+        "references": 4209,
+        "matched": 4209
+      }
+    },
+    {
+      "version": "1.1.0.3",
+      "channel": "public",
+      "steamBuildId": 24001070,
+      "steamManifestId": "315839940243265953",
+      "path": "1.1.0.3.json",
+      "sha256": "39d1fda7db7b96ba46b32ee0ea31168a0394f1b90c5cbc2867443eaf3b4453a8",
+      "counts": {
+        "assets": 5904,
+        "categories": {
+          "abilities": 38,
+          "ammunition": 295,
+          "application": 9,
+          "commands": 57,
+          "cursors": 27,
+          "editor": 132,
+          "flags": 6,
+          "interface": 1649,
+          "labels": 1159,
+          "modifications": 205,
+          "portraits": 1303,
+          "specializations": 40,
+          "weapons": 984
+        },
+        "references": 4243,
+        "matched": 4243
+      }
+    },
+    {
+      "version": "1.1.0.4",
+      "channel": "public",
+      "steamBuildId": 24040874,
+      "steamManifestId": "1350642488699410226",
+      "path": "1.1.0.4.json",
+      "sha256": "5c2fdaca441a426a4c514848b5ca8378b0cb4e835a1e3d6b770c947c9c1be85d",
+      "counts": {
+        "assets": 5904,
+        "categories": {
+          "abilities": 38,
+          "ammunition": 295,
+          "application": 9,
+          "commands": 57,
+          "cursors": 27,
+          "editor": 132,
+          "flags": 6,
+          "interface": 1649,
+          "labels": 1159,
+          "modifications": 205,
+          "portraits": 1303,
+          "specializations": 40,
+          "weapons": 984
+        },
+        "references": 4244,
+        "matched": 4244
+      }
+    },
+    {
+      "version": "1.1.1",
+      "channel": "public",
+      "steamBuildId": 24451071,
+      "steamManifestId": "9087124326492633813",
+      "path": "1.1.1.json",
+      "sha256": "0de76fac5fbd9ddc370a8ec57c0bee5acb452fc3707667763295c8866d96862c",
+      "counts": {
+        "assets": 5966,
+        "categories": {
+          "abilities": 38,
+          "ammunition": 295,
+          "application": 9,
+          "commands": 68,
+          "cursors": 27,
+          "editor": 141,
+          "flags": 6,
+          "interface": 1694,
+          "labels": 1167,
+          "modifications": 207,
+          "portraits": 1300,
+          "specializations": 40,
+          "weapons": 974
+        },
+        "references": 4256,
+        "matched": 4255
+      }
+    },
+    {
+      "version": "1.1.1.1",
+      "channel": "public",
+      "steamBuildId": 24569473,
+      "steamManifestId": "497416205725150527",
+      "path": "1.1.1.1.json",
+      "sha256": "51e73184e59d5783508efab2ed551a6e1188bce5cec93a324c6a944d8c983e7e",
+      "counts": {
+        "assets": 5974,
+        "categories": {
+          "abilities": 38,
+          "ammunition": 297,
+          "application": 9,
+          "commands": 68,
+          "cursors": 27,
+          "editor": 141,
+          "flags": 6,
+          "interface": 1694,
+          "labels": 1169,
+          "modifications": 207,
+          "portraits": 1300,
+          "specializations": 40,
+          "weapons": 978
+        },
+        "references": 4261,
+        "matched": 4261
+      }
+    },
+    {
+      "version": "1.1.1.2",
+      "channel": "public",
+      "steamBuildId": 24671887,
+      "steamManifestId": "1918479705769846707",
+      "path": "1.1.1.2.json",
+      "sha256": "1b04e6b0ece860d0a80390c659ecb8ec116e9cbb94b99a3781c8e8b267d43048",
+      "counts": {
+        "assets": 5974,
+        "categories": {
+          "abilities": 38,
+          "ammunition": 297,
+          "application": 9,
+          "commands": 68,
+          "cursors": 27,
+          "editor": 141,
+          "flags": 6,
+          "interface": 1694,
+          "labels": 1169,
+          "modifications": 207,
+          "portraits": 1300,
+          "specializations": 40,
+          "weapons": 978
+        },
+        "references": 4261,
+        "matched": 4261
+      }
+    },
+    {
+      "version": "1.1.2",
+      "channel": "public",
+      "steamBuildId": 24841007,
+      "steamManifestId": "7270897648887132230",
+      "path": "1.1.2.json",
+      "sha256": "a1deda0f04320734a1dfae752023560f015b817fa9dc9e0e25e9c5ce8ad55f4b",
+      "counts": {
+        "assets": 5974,
+        "categories": {
+          "abilities": 38,
+          "ammunition": 297,
+          "application": 9,
+          "commands": 68,
+          "cursors": 27,
+          "editor": 141,
+          "flags": 6,
+          "interface": 1694,
+          "labels": 1169,
+          "modifications": 207,
+          "portraits": 1300,
+          "specializations": 40,
+          "weapons": 978
+        },
+        "references": 4261,
+        "matched": 4261
+      }
+    },
+    {
+      "version": "1.2.0",
+      "channel": "public",
+      "steamBuildId": 24998129,
+      "steamManifestId": "2928933932599310518",
+      "path": "1.2.0.json",
+      "sha256": "c6b337d8b7cc9855106713219dc469402fab6367bd32fa862c176d9565aa7e96",
+      "counts": {
+        "assets": 6434,
+        "categories": {
+          "abilities": 38,
+          "ammunition": 303,
+          "application": 9,
+          "commands": 68,
+          "cursors": 27,
+          "editor": 141,
+          "flags": 6,
+          "interface": 1750,
+          "labels": 1321,
+          "modifications": 269,
+          "portraits": 1402,
+          "specializations": 42,
+          "weapons": 1058
+        },
+        "references": 4815,
+        "matched": 4815
+      }
+    },
+    {
+      "version": "1.2.0.1",
+      "channel": "public",
+      "steamBuildId": 25080054,
+      "steamManifestId": "2231778933928122604",
+      "path": "1.2.0.1.json",
+      "sha256": "899d1d20964fcb2217e9ad6562a8b9b36841c1018ca979665e85d54530d57fa3",
+      "counts": {
+        "assets": 6434,
+        "categories": {
+          "abilities": 38,
+          "ammunition": 303,
+          "application": 9,
+          "commands": 68,
+          "cursors": 27,
+          "editor": 141,
+          "flags": 6,
+          "interface": 1750,
+          "labels": 1321,
+          "modifications": 269,
+          "portraits": 1402,
+          "specializations": 42,
+          "weapons": 1058
+        },
+        "references": 4816,
+        "matched": 4816
+      }
+    },
+    {
+      "version": "1.2.0.2",
+      "channel": "public",
+      "steamBuildId": 25123324,
+      "steamManifestId": "651042175602383999",
+      "path": "1.2.0.2.json",
+      "sha256": "a11b23483dceefd58f065e2ecf12bd1f4c7f2360beb3df66679620052d7520aa",
+      "counts": {
+        "assets": 6434,
+        "categories": {
+          "abilities": 38,
+          "ammunition": 303,
+          "application": 9,
+          "commands": 68,
+          "cursors": 27,
+          "editor": 141,
+          "flags": 6,
+          "interface": 1750,
+          "labels": 1321,
+          "modifications": 269,
+          "portraits": 1402,
+          "specializations": 42,
+          "weapons": 1058
+        },
+        "references": 4816,
+        "matched": 4816
+      }
+    },
+    {
+      "version": "1.2.0.3",
+      "channel": "public",
+      "steamBuildId": 25235583,
+      "steamManifestId": "3623928301832451787",
+      "path": "1.2.0.3.json",
+      "sha256": "6197f47077d3792667caf45a37248f2c9e0032a63b0a2e388af961c0fe0238d7",
+      "counts": {
+        "assets": 6434,
+        "categories": {
+          "abilities": 38,
+          "ammunition": 303,
+          "application": 9,
+          "commands": 68,
+          "cursors": 27,
+          "editor": 141,
+          "flags": 6,
+          "interface": 1750,
+          "labels": 1321,
+          "modifications": 269,
+          "portraits": 1402,
+          "specializations": 42,
+          "weapons": 1058
+        },
+        "references": 4816,
+        "matched": 4816
+      }
+    },
+    {
+      "version": "1.2.1",
+      "channel": "public",
+      "steamBuildId": 26052592,
+      "steamManifestId": "4137572187441417918",
+      "path": "1.2.1.json",
+      "sha256": "b991b7991920bef47ba360937c1f32b3c31a09a498a588bf56ec723c208d1e5f",
+      "counts": {
+        "assets": 6435,
+        "categories": {
+          "abilities": 38,
+          "ammunition": 303,
+          "application": 9,
+          "commands": 68,
+          "cursors": 27,
+          "editor": 141,
+          "flags": 6,
+          "interface": 1751,
+          "labels": 1321,
+          "modifications": 269,
+          "portraits": 1402,
+          "specializations": 42,
+          "weapons": 1058
+        },
+        "references": 4839,
+        "matched": 4839
+      }
+    },
+    {
+      "version": "1.2.2",
+      "channel": "public",
+      "steamBuildId": 26273833,
+      "steamManifestId": "1674479716449997226",
+      "path": "1.2.2.json",
+      "sha256": "6ab5bb238a4b94149faa361d7e93b50b9bd5b305683a7b9a7555201f9779d2cd",
+      "counts": {
+        "assets": 6448,
+        "categories": {
+          "abilities": 38,
+          "ammunition": 303,
+          "application": 9,
+          "commands": 68,
+          "cursors": 27,
+          "editor": 141,
+          "flags": 6,
+          "interface": 1751,
+          "labels": 1325,
+          "modifications": 269,
+          "portraits": 1411,
+          "specializations": 42,
+          "weapons": 1058
+        },
+        "references": 4853,
+        "matched": 4853
+      }
+    },
+    {
+      "version": "1.2.2.1",
+      "channel": "public",
+      "steamBuildId": 26627577,
+      "steamManifestId": "7321433119398538658",
+      "path": "1.2.2.1.json",
+      "sha256": "2f992c59d3ba2ba8a15b932841d1aadd7e9f9574a6f9e2ba18ba090af5648741",
+      "counts": {
+        "assets": 6448,
+        "categories": {
+          "abilities": 38,
+          "ammunition": 303,
+          "application": 9,
+          "commands": 68,
+          "cursors": 27,
+          "editor": 141,
+          "flags": 6,
+          "interface": 1751,
+          "labels": 1325,
+          "modifications": 269,
+          "portraits": 1411,
+          "specializations": 42,
+          "weapons": 1058
+        },
+        "references": 4853,
+        "matched": 4853
+      }
+    },
+    {
+      "version": "1.3.0",
+      "channel": "public",
+      "steamBuildId": 27034064,
+      "steamManifestId": "8909066838463161359",
+      "path": "1.3.0.json",
+      "sha256": "bae8d45cdd666dddd2f290fe25d7f2f49b14aea2df5ee34fcd2e011d8ab6e06d",
+      "counts": {
+        "assets": 6480,
+        "categories": {
+          "abilities": 38,
+          "ammunition": 303,
+          "application": 9,
+          "commands": 68,
+          "cursors": 27,
+          "editor": 141,
+          "flags": 6,
+          "interface": 1783,
+          "labels": 1325,
+          "modifications": 269,
+          "portraits": 1411,
+          "specializations": 42,
+          "weapons": 1058
+        },
+        "references": 4861,
+        "matched": 4861
+      }
+    },
+    {
+      "version": "1.3.0.1",
+      "channel": "public",
+      "steamBuildId": 27085931,
+      "steamManifestId": "811343935995077940",
+      "path": "1.3.0.1.json",
+      "sha256": "1dcda1b4402c04ad0d26df0268addc591a538ce268a01b36b90f3c19350cb9fd",
+      "counts": {
+        "assets": 6481,
+        "categories": {
+          "abilities": 38,
+          "ammunition": 303,
+          "application": 9,
+          "commands": 68,
+          "cursors": 27,
+          "editor": 141,
+          "flags": 6,
+          "interface": 1784,
+          "labels": 1325,
+          "modifications": 269,
+          "portraits": 1411,
+          "specializations": 42,
+          "weapons": 1058
+        },
+        "references": 4861,
+        "matched": 4861
+      }
+    },
+    {
+      "version": "1.2.2.1.3.PTEVLD3",
+      "channel": "openbeta",
+      "steamBuildId": 27097349,
+      "steamManifestId": "9017110905823635487",
+      "path": "1.2.2.1.3.PTEVLD3.json",
+      "sha256": "b913ec62aba5611e4efed8deb55cee2f3d5d3f6ed32aaf6e4a4355ae82da12bc",
+      "counts": {
+        "assets": 6450,
+        "categories": {
+          "abilities": 38,
+          "ammunition": 303,
+          "application": 9,
+          "commands": 68,
+          "cursors": 27,
+          "editor": 141,
+          "flags": 6,
+          "interface": 1751,
+          "labels": 1325,
+          "modifications": 269,
+          "portraits": 1411,
+          "specializations": 42,
+          "weapons": 1060
+        },
+        "references": 4875,
+        "matched": 4875
+      }
+    },
+    {
+      "version": "1.5.0",
+      "channel": "public",
+      "steamBuildId": 27387233,
+      "steamManifestId": "4639852046420158490",
+      "path": "1.5.0.json",
+      "sha256": "d0eef2d2ec8de64a510f6e412ea42ba6a22ccbd8f66a40ffafeef9fc98411664",
+      "counts": {
+        "assets": 6589,
+        "categories": {
+          "abilities": 38,
+          "ammunition": 303,
+          "application": 9,
+          "commands": 68,
+          "cursors": 27,
+          "editor": 141,
+          "flags": 6,
+          "interface": 1872,
+          "labels": 1333,
+          "modifications": 269,
+          "portraits": 1423,
+          "specializations": 42,
+          "weapons": 1058
+        },
+        "references": 4867,
+        "matched": 4867
+      }
+    },
+    {
+      "version": "1.5.0.1",
+      "channel": "public",
+      "steamBuildId": 27471703,
+      "steamManifestId": "4893057503916803076",
+      "path": "1.5.0.1.json",
+      "sha256": "07f867ce98968c9fbec93577b5d0cf0ddeb9120f440ae7060738795d6dfd8b50",
+      "counts": {
+        "assets": 6589,
+        "categories": {
+          "abilities": 38,
+          "ammunition": 303,
+          "application": 9,
+          "commands": 68,
+          "cursors": 27,
+          "editor": 141,
+          "flags": 6,
+          "interface": 1872,
+          "labels": 1333,
+          "modifications": 269,
+          "portraits": 1423,
+          "specializations": 42,
+          "weapons": 1058
+        },
+        "references": 4869,
+        "matched": 4869
+      }
+    },
+    {
+      "version": "1.5.0.2",
+      "channel": "public",
+      "steamBuildId": 27569374,
+      "steamManifestId": "7937506234730329134",
+      "path": "1.5.0.2.json",
+      "sha256": "9035f1eafc72fd414ea6f595034713ff57542e1bf4f2c305f23ea397b379991e",
+      "counts": {
+        "assets": 6589,
+        "categories": {
+          "abilities": 38,
+          "ammunition": 303,
+          "application": 9,
+          "commands": 68,
+          "cursors": 27,
+          "editor": 141,
+          "flags": 6,
+          "interface": 1872,
+          "labels": 1333,
+          "modifications": 269,
+          "portraits": 1423,
+          "specializations": 42,
+          "weapons": 1058
+        },
+        "references": 4869,
+        "matched": 4869
+      }
+    }
+  ]
+}
