@@ -1,6 +1,6 @@
 {
   "name": "@ba/units",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Versioned Broken Arrow unit, loadout and supply data for JavaScript and React",
   "license": "SEE LICENSE IN NOTICE.md",
   "repository": "github:JamesFlare1212/BA-Units",

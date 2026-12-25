@@ -25,5 +25,15 @@ for (const [copy, original] of Object.entries(copies)) {
   }
 }
 
-const catalog = { package: pkg.name, version: pkg.version, hashes, names, models };
+const internalNames = {};
+for (const [name, labels] of Object.entries(read('metadata/models.json'))) {
+  if (!Object.hasOwn(copies, name)) throw new Error('Unknown icon model ' + name);
+  for (const label of labels) {
+    const key = copies[name] + '/' + label.trim();
+    if (!label.trim() || Object.hasOwn(internalNames, key)) throw new Error('Invalid model mapping ' + key);
+    internalNames[key] = name;
+  }
+}
+
+const catalog = { package: pkg.name, version: pkg.version, hashes, names, models, internalNames };
 writeFileSync(new URL('../raw/ba-icons.json', import.meta.url), JSON.stringify(catalog, null, 2) + '\n');

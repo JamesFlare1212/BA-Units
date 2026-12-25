@@ -1,7 +1,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { compile, sha256 } from './compile.mjs';
+import { compile, readVerified, sha256 } from './compile.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const raw = join(root, 'raw', 'versions');
@@ -9,6 +9,8 @@ const dist = resolve(root, 'dist');
 const check = process.argv.includes('--check');
 const read = path => JSON.parse(readFileSync(path, 'utf8'));
 const archive = read(join(raw, 'index.json'));
+const iconIndex = resolve(raw, archive.icons.path);
+const sources = readVerified(iconIndex, archive.icons.sha256).versions;
 const icons = read(join(root, 'raw', 'ba-icons.json'));
 const json = value => JSON.stringify(value) + '\n';
 const outputs = new Map();
@@ -39,7 +41,10 @@ for (const entry of entries) {
       !Number.isSafeInteger(buildId) || Object.hasOwn(builds, buildId) || outputs.has('data/' + version + '.json')) {
     throw new Error('Invalid or duplicate release ' + version);
   }
-  const data = compile(raw, entry, icons);
+  const source = sources.find(item => item.version === version);
+  const iconSource = source && source.counts.matched < source.counts.references
+    ? readVerified(join(dirname(iconIndex), source.path), source.sha256) : undefined;
+  const data = compile(raw, entry, icons, iconSource);
   const content = json(data);
   const path = version + '.json';
   outputs.set('data/' + path, content);

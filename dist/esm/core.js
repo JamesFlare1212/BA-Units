@@ -39,7 +39,7 @@ function resolveLoadout(data, match, unitId, ids) {
             portrait = option.portraitOverride;
     }
     return {
-        ...match,
+        ...match, buildId: data.buildId,
         unit, effectiveUnit, options,
         ...resolveEquipment(data, effectiveUnit, options),
         name: (name ?? effectiveUnit.name) + options.map(o => o.suffix).join(''),

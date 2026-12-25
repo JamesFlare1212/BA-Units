@@ -266,6 +266,7 @@ export interface SupplyBreakdown {
     readonly missingWeaponIds: readonly number[];
 }
 export interface Loadout extends VersionMatch {
+    readonly buildId: number;
     readonly unit: Unit;
     readonly effectiveUnit: Unit;
     readonly options: readonly Option[];

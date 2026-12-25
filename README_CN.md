@@ -6,7 +6,7 @@
 
 ## 安装与使用
 
-使用 Node.js 22.12+ 和 pnpm。从 GitHub 安装后，通过包名 `@ba/units` 导入。
+使用 Node.js 22.12+ 和 pnpm。从 GitHub 安装后，通过包名 `@ba/units` 导入。如需固定本次发布版本，在安装地址末尾加上 `#v1.4.1`。
 
 ```sh
 pnpm add github:JamesFlare1212/BA-Units
@@ -21,7 +21,7 @@ const loadout = catalog.getLoadout(22, [15, 1894])
 const [round] = catalog.getWeaponAmmo(11, 10)
 ```
 
-- `versions` 只包含实际收录的版本。按完整版本号、Steam Build ID 或收录的别名加载，默认最新正式版。
+- `versions` 只包含实际收录的版本。可按完整版本号、Steam Build ID 或收录的别名加载。省略版本或传入 `'latest'` 均精确命中最新正式版，适用于 `strategy: 'exact'`。
 - 按版本懒加载，返回值按只读数据共享。同一 ID 的含义以当前版本为准。缺失单项返回 `undefined`，未绑定的武器弹药返回空数组。
 - 配装只采用显式选择，每槽最多一项，拒绝无归属或跨单位选项。`cost` 优先取同版回放实付价，否则取单位基础价加选项价格。
 
@@ -63,15 +63,17 @@ const jagm = viper.weapons.find(w => w.weaponId === 611)
 
 ## React 与手绘图标
 
-使用 React 18.3 或 19。图标由 [BA-icons](https://github.com/JamesFlare1212/BA-icons) 单独提供，示例使用 `pnpm add github:JamesFlare1212/BA-icons#v3.1.1`。
+使用 React 18.3 或 19。图标由 [BA-icons](https://github.com/JamesFlare1212/BA-icons) 单独提供，示例使用 `pnpm add github:JamesFlare1212/BA-icons#v3.2.1`。
 
 ```tsx
 import { UnitsProvider, useLoadout } from '@ba/units'
 import { Icon } from '@ba/unit-icons/dynamic'
+import { matchIcon } from '@ba/unit-icons/match'
 
 function Vehicle() {
-  const { icon, name } = useLoadout(22, [15, 1894])
-  return icon ? <Icon name={icon.name} aria-label={name} /> : <span>{name}</span>
+  const loadout = useLoadout(22, [15, 1894])
+  const icon = matchIcon(loadout)
+  return icon ? <Icon {...icon} aria-label={loadout.name} /> : <span>{loadout.name}</span>
 }
 
 export function App() {
@@ -79,15 +81,20 @@ export function App() {
 }
 ```
 
+由 BA-Units 统一解析版本。目录和配装结果均携带实际选中的 `version` 和 Steam `buildId`。可将配装传给 `@ba/unit-icons/match` 的 `matchIcon`，或将目录传给 `iconsFor`，由 BA-icons 核验构建并选择对应图稿。`requestedVersion` 用于说明回退来源。
+
 服务端渲染可先用 `@ba/units/core` 的 `loadVersion` 加载，再传入 `<UnitsProvider catalog={catalog}>`。异步加载支持 `errorFallback`，默认向错误边界抛出异常。纯数据入口无需 React。
 
 | 需求 | 字段 |
 | --- | --- |
-| 原始单位、配装后的单位、选项本身 | `unit.icon`、`loadout.icon`、`option.icon` |
+| 原始单位、配装后的单位 | `unit.icon`、`loadout.icon` |
+| 选项图片、选项覆盖的单位缩略图 | `option.icon`、`option.unitIcon` |
 | 武器、弹药、国旗 | `weapon.icon`、`ammunition.icon`、`country.icon` |
 | 原始资源引用 | `thumbnail`、`thumbnailOverride`、`picture`、`hudIcon`、`flag`、专精的 `iconKey` |
 
 `icon` 可为 `null`。`name` 是 BA-icons 组件名，`key` 是该库的素材键。`match` 区分素材、具体型号、属性、挂载武器、弹药和通用占位。只接受精确映射时可筛选 `asset` 和 `model`。使用不同版图标库时用其 `isIconName` 校验。包内不含图片或图标渲染器。
+
+`EMPTY` 选项的图标为 `null`。展示时可用 BA-icons 3.2.1 的 `iconsFor(catalog).option(idOrRow)`，将通用改装图标替换为选项指定的单位缩略图或替换后的单位图标。通用弹药图标会保留。原始匹配结果可从 `option.icon` 读取。
 
 ## 复现与更新
 
@@ -103,4 +110,4 @@ pnpm test
 - `pnpm generate` 根据原表和 [图标名称映射](raw/ba-icons.json) 离线生成独立结构。`pnpm check:data` 逐字节核对已生成的结果。`pnpm build` 同时构建 ESM、CommonJS 与类型声明。
 - JSON 消费方可读取 `@ba/units/data/index.json`，其中每个版本的 `path` 相对于该索引。例如 `@ba/units/data/1.5.0.2.json`。JSON 格式遵循 `schemaVersion`，按十进制 ID 索引。
 - 新版本按[提取与归档规则](docs/EXTRACTION.md)执行 `pnpm extract --root <ExportedProject>` 和 `pnpm archive <版本号>`。安装 [Python 依赖](requirements.txt) 后可运行 `pnpm test:raw` 核验档案。
-- 仅在更新 BA-icons 对照表时运行 `pnpm sync:icons ../BA-icons`，核对版本、摘要和映射变化后重新构建。常规构建无需游戏客户端、Python 或相邻仓库。
+- 仅在更新 BA-icons 的素材名、显示名和内部型号映射时运行 `pnpm sync:icons ../BA-icons`。核对来源摘要后，先构建 BA-Units，再刷新 BA-icons 版本索引。常规构建可离线完成，无需 Python、相邻仓库或 BA-icons 生成的版本索引。

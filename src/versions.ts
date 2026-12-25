@@ -47,13 +47,14 @@ export function createVersionResolver(available: readonly VersionInfo[]) {
   const builds = new Map(available.map(info => [String(info.buildId), info]));
   const latest = available.filter(info => info.channel === 'public')
     .sort((a, b) => a.releaseDate.localeCompare(b.releaseDate) || a.buildId - b.buildId).at(-1);
+  if (latest) exact.set('latest', latest);
   const candidates = available.flatMap(info => {
     const key = parse(info.version);
     return key ? [{ info, parts: key.parts }] : [];
   }).sort((a, b) => compare(a.parts, b.parts));
 
   return function resolveVersion(
-    selector: VersionSelector | undefined = latest?.version,
+    selector: VersionSelector = 'latest',
     { strategy = 'nearest', crossSeriesTieBreak = 'newer', sameSeriesOnly = false }: VersionOptions = {},
   ): VersionResolution {
     if (strategy !== 'nearest' && strategy !== 'previous' && strategy !== 'exact') {

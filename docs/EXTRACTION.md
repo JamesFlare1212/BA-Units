@@ -10,7 +10,9 @@ The compiler reads the 24 tables, English and Chinese maps, release and evidence
 records, manifest and optional replay observations for each build. The historical
 index supplies aliases and input hashes. Later snapshots carry their own
 `hashes.json`. Hashes use LF line endings. The archived lookup files are used in
-regression tests only. The only icon input is [the pinned catalog](../raw/ba-icons.json).
+regression tests only. The compiler uses [pinned icon names and model mappings](../raw/ba-icons.json)
+and the [local asset index](../raw/icons/index.json). For builds with missing references,
+it checks the verified asset catalog for that build before assigning HUD icons.
 Generation requires no clock, credentials or remote resources.
 
 ## Adding a verified release

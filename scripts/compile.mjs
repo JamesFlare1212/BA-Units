@@ -5,6 +5,12 @@ import { iconResolver } from './icons.mjs';
 
 export const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 
+export function readVerified(path, digest) {
+  const text = readFileSync(path, 'utf8').replaceAll('\r\n', '\n');
+  if (sha256(text) !== digest) throw new Error('Digest mismatch: ' + path);
+  return JSON.parse(text);
+}
+
 function index(rows, transform) {
   return Object.fromEntries(rows.map(row => [row.Id, { id: row.Id, ...transform(row) }]));
 }
@@ -85,13 +91,9 @@ function observations(records, units, options) {
   return prices;
 }
 
-export function compile(root, entry, iconCatalog) {
+export function compile(root, entry, iconCatalog, iconSource) {
   const { version, steamBuildId: buildId, releaseDate, channel, files } = entry;
-  function read(name) {
-    const text = readFileSync(join(root, version, name), 'utf8').replaceAll('\r\n', '\n');
-    if (sha256(text) !== files[name]) throw new Error(`Digest mismatch: ${version}/${name}`);
-    return JSON.parse(text);
-  }
+  const read = name => readVerified(join(root, version, name), files[name]);
   const manifest = read('manifest.json');
   const evidence = read('evidence.json');
   const release = read('release.json');
@@ -136,6 +138,11 @@ export function compile(root, entry, iconCatalog) {
       keys.some(key => !Object.hasOwn(chi, key))) throw new Error('Invalid localization keys for ' + version);
   const label = localized(eng, chi);
   const icons = iconResolver(iconCatalog);
+  if (iconSource && (iconSource.version !== version || iconSource.steamBuildId !== buildId ||
+      iconSource.steamManifestId !== steam.manifestId)) throw new Error('Mismatched icon catalog for ' + version);
+  const missingHud = (table, row) => iconSource?.unresolved.some(issue =>
+    issue.reason === 'notInBuildCatalog' && issue.table === table && issue.id === row.Id &&
+    issue.field === 'HUDIcon' && issue.value === row.HUDIcon);
   const countries = index(t.Countries, r => ({
     name: r.Name, flag: r.FlagFileName, icon: icons.flag(r.FlagFileName),
   }));
@@ -143,7 +150,8 @@ export function compile(root, entry, iconCatalog) {
     name: r.Name, countryId: r.CountryId, label: label(r), iconKey: r.Icon,
   }));
   const weapons = index(t.Weapons, r => ({
-    name: r.HUDName, internalName: r.Name, hudIcon: r.HUDIcon, icon: icons.weapon(r.HUDIcon, r),
+    name: r.HUDName, internalName: r.Name, hudIcon: r.HUDIcon,
+    icon: missingHud('Weapons', r) ? null : icons.weapon(r.HUDIcon, r),
     type: r.Type, magazineSize: r.MagazineSize, reloadMin: r.MagazineReloadTimeMin,
     reloadMax: r.MagazineReloadTimeMax, aimMin: r.AimTimeMin, aimMax: r.AimTimeMax,
     burstMin: r.ShotsPerBurstMin, burstMax: r.ShotsPerBurstMax, shotInterval: r.TimeBetweenShotsInBurst,
@@ -152,7 +160,8 @@ export function compile(root, entry, iconCatalog) {
     radarDependent: r.IsRadarDependent ?? null,
   }));
   const ammunition = index(t.Ammunitions, r => ({
-    name: r.HUDName, internalName: r.Name, hudIcon: r.HUDIcon, icon: icons.ammo(r),
+    name: r.HUDName, internalName: r.Name, hudIcon: r.HUDIcon,
+    icon: missingHud('Ammunitions', r) ? null : icons.ammo(r),
     hudMultiplier: r.HUDMultiplier, supplyCost: r.SupplyCost, resupplyTime: r.ResupplyTime,
     damage: r.Damage, stressDamage: r.StressDamage, groundRange: r.GroundRange,
     minRange: r.MinimalRange, lowAltitudeRange: r.LowAltRange, highAltitudeRange: r.HighAltRange,
@@ -213,6 +222,7 @@ export function compile(root, entry, iconCatalog) {
   const modifications = index(t.Modifications, r => ({
     unitId: r.UnitId, name: r.Name, label: label(r), type: r.Type, order: r.Order, optionIds: optionIds(r.Id),
   }));
+  const equipment = { units, members, weapons, ammunition };
   const options = index(t.Options, r => {
     const slot = modifications[r.ModificationId];
     const turretMounts = [];
@@ -229,7 +239,7 @@ export function compile(root, entry, iconCatalog) {
       replaceName: r.ReplaceUnitName || null, suffix: r.ConcatenateWithUnitName || null,
       thumbnailOverride: thumbnail, portraitOverride: r.PortraitOverride ?? null,
       unitIcon: icons.unit(thumbnail), picture: r.OptionPicture,
-      icon: icons.option(r, weaponIds, units[slot?.unitId]?.ammoByWeapon ?? {}, weapons, ammunition),
+      icon: icons.option(r, weaponIds, units[slot?.unitId]?.ammoByWeapon ?? {}, equipment),
       armorId: r.ArmorId || null, mobilityId: r.MobilityId || null, abilityIds: slots(r, 'Ability', 1, 3),
       mainSensorId: r.MainSensorId || null, extraSensorId: r.ExtraSensorId || null,
       stealthOverride: r.StealthOverride, dynamicTurret: r.IsDynamicTurretOption ?? null,

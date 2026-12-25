@@ -46,11 +46,13 @@ function createVersionResolver(available) {
     const builds = new Map(available.map(info => [String(info.buildId), info]));
     const latest = available.filter(info => info.channel === 'public')
         .sort((a, b) => a.releaseDate.localeCompare(b.releaseDate) || a.buildId - b.buildId).at(-1);
+    if (latest)
+        exact.set('latest', latest);
     const candidates = available.flatMap(info => {
         const key = parse(info.version);
         return key ? [{ info, parts: key.parts }] : [];
     }).sort((a, b) => compare(a.parts, b.parts));
-    return function resolveVersion(selector = latest?.version, { strategy = 'nearest', crossSeriesTieBreak = 'newer', sameSeriesOnly = false } = {}) {
+    return function resolveVersion(selector = 'latest', { strategy = 'nearest', crossSeriesTieBreak = 'newer', sameSeriesOnly = false } = {}) {
         if (strategy !== 'nearest' && strategy !== 'previous' && strategy !== 'exact') {
             throw new RangeError('Unknown version strategy: ' + strategy);
         }

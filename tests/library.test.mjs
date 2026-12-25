@@ -18,6 +18,8 @@ const names = new Set([...Object.values(icons.names), ...Object.values(icons.mod
 
 test('version selectors, PTE separation, cache and direct JSON imports', async () => {
   assert.equal(latestVersion, versions.filter(v => v.channel === 'public').at(-1).version);
+  assert.deepEqual(resolveVersion('latest', { strategy: 'exact' }), resolveVersion(latestVersion));
+  assert.equal(await loadVersion('latest'), await loadVersion());
   assert.equal(resolveVersion(27097349).channel, 'openbeta');
   assert.equal(resolveVersion('27097349').version, '1.2.2.1.3.PTEVLD3');
   assert.equal(resolveVersion('1.08').version, '1.0.8.rc2');
@@ -28,6 +30,7 @@ test('version selectors, PTE separation, cache and direct JSON imports', async (
   const data = require('@ba/units/data/1.5.0.2.json');
   const cjs = await require('@ba/units/core').loadVersion(27569374);
   assert.deepEqual(createCatalog(data).getUnit(11), cjs.getUnit(11));
+  assert.equal(cjs.getLoadout(11).buildId, data.buildId);
   assert.throws(() => createCatalog({ ...data, buildId: 27097349 }), /Steam build/);
   assert.throws(() => createCatalog({ ...data, releaseDate: '2025-06-18' }), /Steam build/);
   assert.equal(cjs.getUnit('constructor'), undefined);
@@ -83,8 +86,13 @@ test('same-series limits and subset defaults cannot resolve outside the requeste
   await assert.rejects(loadVersion('9.99.99', limited), RangeError);
   const subset = createVersionResolver(archived.filter(v => v.version === '1.0.7.p' || v.version === '1.5.0'));
   assert.equal(subset().version, '1.5.0');
+  assert.deepEqual(subset('latest', { ...limited, strategy: 'previous' }), subset());
   assert.equal(subset('1.08').version, '1.0.7.p');
   assert.throws(() => subset(27569374), RangeError);
+  const betaOnly = createVersionResolver(versions.filter(v => v.channel === 'openbeta'));
+  assert.throws(() => betaOnly(), RangeError);
+  assert.throws(() => betaOnly('latest'), RangeError);
+  assert.equal(betaOnly(27097349).channel, 'openbeta');
 });
 
 test('fallback keeps PTE separate and never guesses a Steam build or an invalid selector', () => {
@@ -120,6 +128,7 @@ test('fallback metadata stays local to the request, loadout and React tree', asy
   assert.equal(row.fallback, true);
   assert.equal(row.requestedVersion, '1.0.8.rc2000');
   assert.equal(row.version, '1.0.8.rc2');
+  assert.equal(row.buildId, 19180043);
   assert.equal(row.weapons[1].weapon.name, 'Hellfire');
   await assert.rejects(loadVersion('1.0.8.rc2001', { strategy: 'exact' }), RangeError);
   const data = read('dist/data/1.0.8.rc2.json');
@@ -212,6 +221,45 @@ test('loadout images follow replacement and override, independent of option art'
   assert.equal(early.getUnit(1).icon.name, d.getUnit(1).icon.name);
   assert.equal(early.getOption(186).unitId, null);
   assert.throws(() => early.getLoadout(22, [186]), /Invalid option/);
+});
+
+test('internal model names take priority within the same source asset only', async () => {
+  const d = await loadVersion('1.5.0.2');
+  assert.equal(d.getWeapon(569).icon.name, 'WeaponPrsmX2Icon');
+  assert.equal(d.getAmmunition(321).icon.name, 'AmmoPbk500UIcon');
+  assert.equal(d.getOption(166).icon.name, 'WeaponJagmX4Icon');
+  assert.equal(d.getWeapon(319).icon.name, 'WeaponS400X4Icon');
+  assert.equal(d.getAmmunition(220).icon.name, 'AmmoS40040N6Icon');
+  assert.deepEqual(d.getOption(530).icon, { ...d.getWeapon(319).icon, match: 'weapon' });
+  const early = await loadVersion('1.0.7');
+  assert.equal(early.getWeapon(319).icon.name, 'WeaponInfPlaceholderIcon');
+  assert.equal(early.getAmmunition(220).icon.name, 'AmmoTorM3Icon');
+  assert.equal(early.getOption(530).icon, null);
+  const beta = await loadVersion(27097349);
+  assert.equal(beta.getOption(3444).icon.name, 'WeaponTowM41AeroIcon');
+});
+
+test('option pictures keep empty and generic choices separate from unit overrides', async () => {
+  const d = await loadVersion('1.5.0.2');
+  const squad = d.getOption(1856);
+  assert.deepEqual(squad.weaponIds, []);
+  assert.deepEqual(squad.icon, { key: 'weapons/INF_JAVELIN', name: 'WeaponInfJavelinLwcluIcon', match: 'model' });
+  assert.equal(d.getLoadout(73, [1856]).icon.name, 'UsRangerJavelinIcon');
+  assert.equal(d.getOption(38).picture, 'EMPTY');
+  assert.equal(d.getOption(38).icon, null);
+  assert.equal(d.getOption(1563).icon.name, 'UiAmmoTypeIcon');
+  const option = d.getOption(3038);
+  assert.equal(option.icon.match, 'generic');
+  assert.equal(option.icon.name, 'UiModificationIcon');
+  assert.equal(option.unitIcon.name, 'Dlc3SpecnazVympelRpoIcon');
+  assert.equal(d.getLoadout(136, [3038]).icon, option.unitIcon);
+});
+
+test('an explicitly missing HUD asset stays unresolved in its build', async () => {
+  const missing = (await loadVersion('1.1.1')).getWeapon(290);
+  assert.equal(missing.hudIcon, 'FLOKS');
+  assert.equal(missing.icon, null);
+  assert.equal((await loadVersion('1.1.1.1')).getWeapon(290).icon.name, 'Weapon2A80VenaIcon');
 });
 
 test('each catalog keeps its own resupply values', async () => {
